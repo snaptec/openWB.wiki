@@ -1,1 +1,1 @@
-openwb.de
+[openWB](http://openwb.de)
