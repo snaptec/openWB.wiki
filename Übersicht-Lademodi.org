@@ -1,0 +1,24 @@
+|Lademodus||Sofortladen|PV|Min+PV|Standby|Stop|
+|-+-+-+-+-+-+-|
+| *Kurzbeschreibung* ||Laden mit konstantem Strom|Laden anhand des PV-Ertrages|Laden mit Mindeststrom und PV-Ertrag|Nur Nachtladen und Zielladen (LP1)|Nicht laden
+| *Regelstrategie* ||keine Regelung|Regelung auf 0W Einspeisung/Bezug oder individuelle Einstellung|Es wird immer mit mindestens X Ampere geladen. Sollte mehr Leistung von der PV-Anlage erzeugt werden, wird analog PV nachgeregelt.|Es wird nur zu den eingestellten Zeiten mit den jeweiligen Parametern geladen.|Es wird nie geladen.|
+| *Parameter* | /Hinweise/ ||||||
+| *Mindeststromstärke* ||ja, für alle Ladepunkte einheitlich|ja, für Ladepunkte 1,2 individuell|ja, für alle Ladepunkte einheitlich|nur relevant, wenn Lastmanagement eingreift|nein|
+| *Maximalstromstärke* ||ja, für alle Ladepunkte einheitlich|ja, für alle Ladepunkte einheitlich|ja, für alle Ladepunkte einheitlich|ja, für alle Ladepunkte einheitlich|nein|
+| *Soll-Stromstärke* ||ja, für jeden Ladepunkt individuell|wird durch Regelung ermittelt|wird durch Regelung ermittelt||nein|
+| *Begrenzung max. EV-SoC* ||ja, für jeden Ladepunkt individuell|ja, für jeden Ladepunkt individuell|nein|ja, Nachtladen für jeden Ladepunkt individuell, Zielladen LP1|nein|
+| *Begrenzung max. Energie* ||ja, für jeden Ladepunkt individuell|nein|nein|Zielladen LP1|nein|
+| *Berücksichtigung von wechselnden Stromtarifen (z.B. Awattar)* ||ja, für alle Ladepunkte einheitlich|nein|nein||nein|
+| *Ladepunkt sperren nach Abstecken* ||ja, für jeden Ladepunkt individuell|ja, für jeden Ladepunkt individuell, wenn =max. EV-SoC= deaktiviert|ja, für jeden Ladepunkt individuell|ja, für jeden Ladepunkt individuell|nein|
+| *Zielladen* ||nein|nein|nein|ja, für LP1|nein|
+| *Automatische Phasenumschaltung* | /benötigt unterstützte Hardware, z.B. AddOn-Platine/ |ja, für alle Ladepunkte einheitlich, fix 1 oder 3 Phasen|ja, für alle Ladepunkte einheitlich, 1 oder 3 Phasen können automatisch von der Regelung umgeschaltet werden|ja, für alle Ladepunkte einheitlich, fix 1 oder 3 Phasen|ja, für alle Ladepunkte einheitlich, fix 1 oder 3 Phasen|nein|
+| *Schieflastbeachtung* ||ja, optional|ja, optional, im 1-phasigen Automatikmodus der Umschaltung konfigurierbar|ja, optional|ja, optional|nein|
+| *Nachlademodus* ||ja, optional, für jeden Ladepunkt individuell|ja, optional, für jeden Ladepunkt individuell|ja, optional, für jeden Ladepunkt individuell|ja, optional, für jeden Ladepunkt individuell|nein|
+| *EVU Lastmanagement* | /benötigt EVU-Modul/ |ja|nein|nein|ja|nein|
+| *Sperren von Ladepunkten* ||ja, für jeden Ladepunkt individuell|ja, für jeden Ladepunkt individuell, wenn =max. EV-SoC= deaktiviert|ja, für jeden Ladepunkt individuell|ja, für jeden Ladepunkt individuell|nein|
+| *Autolock* | =Awattar= /muss deaktiviert sein/ |ja, optional, für jeden Ladepunkt individuell|ja, optional, für jeden Ladepunkt individuell, wenn =max. SoC= im PV deaktiviert|ja, optional, für jeden Ladepunkt individuell|ja, optional, für jeden Ladepunkt individuell|nein|
+| *CP-Unterbrechung* | /benötigt unterstützte Hardware, z.B. AddOn-Platine/ |ja, optional, je Ladepunkt individuell|ja, optional, je Ladepunkt individuell|ja, optional, je Ladepunkt individuell|ja, optional, je Ladepunkt individuell|nein|
+| *Regelpunkt anpassbar* ||nein (keine Regelung)|ja (Einspeisung, Bezug, individuell, 70%, Speicher)|ja (Einspeisung, Bezug, individuell, Speicher)|nein (keine Regelung)|nein|
+| *Mindest-SoC* ||nein|ja, für jeden Ladepunkt individuell|nein|nein|nein|
+| *Priorisierung EV/Speicher* ||nein|ja, für alle Ladepunkte einheitlich|nein|nein|nein|
+| *Parameter für Speicher anpassbar* ||nein|ja (Ladeleistung-Reserve, erlaubte Entladeleistung, min. Entlade-SoC), für alle Ladepunkte einheitlich|ja (Einschalt-SoC, Ausschalt-SoC), für alle Ladepunkte einheitlich|nein|nein|
