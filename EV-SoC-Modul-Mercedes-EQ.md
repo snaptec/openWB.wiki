@@ -6,6 +6,10 @@ As every User has to create his own account at developer.mercedes-benz.com (BYOC
 * FIN (VIN) of own Car
 * Make sure that your car has "Schnittstelle Drittanbieter: Fahrzeugdaten" active. Got to Mercedes Me App/Garage/Diensteverwaltung/Komfort.
 
+## Find your FIN
+Either use the MercedesMe App and go to "Garage" / "Fahrzeuginformationen". There you find the FIN
+or you login to [MercedesMe](https://www.mercedes-benz.de/passengercars/mercedes-benz-cars/mercedes-me.html) and go to "Meine Fahrzeuge" / "Fahrzeug verwalten". Choose Tab "Fahrzeugdaten" "FahrzeugIdentifizierungsnummer"
+
 ## Steps to get a API Access:
 1. Go to the [Mercedes Developer Site](https://developer.mercedes-benz.com/products/electric_vehicle_status)
 
