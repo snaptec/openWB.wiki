@@ -4,7 +4,7 @@ As every User has to create his own account at developer.mercedes-benz.com (BYOC
 
 * Mercedes Me Account
 * FIN (VIN) of own Car
-* Make sure that your car has "Schnittstelle Drittanbieter: Fahrzeugdaten" active. Got to Mercedes Me App/Garage/Diensteverwaltung/Komfort.
+* Make sure that your car has "Schnittstelle Drittanbieter: Fahrzeugdaten" active. Go to Mercedes Me App/Garage/Diensteverwaltung/Komfort.
 
 ## Find your FIN
 Either use the MercedesMe App and go to "Garage" / "Fahrzeuginformationen". There you find the FIN
