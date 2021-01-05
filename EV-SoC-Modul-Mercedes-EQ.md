@@ -1,5 +1,5 @@
-First Beta of a Mercedes EQ SoC Module ussing the API at https://developer.mercedes-benz.com/products/electric_vehicle_status.
-As every User has to create his own account at developer.mercedes-benz.com (BYOCAR= Bring your own Car), configuration has some traps. I will try to bring a step-by-step documentation in openwb Forum and here.
+First Beta of a Mercedes EQ SoC Module using the API at https://developer.mercedes-benz.com/products/electric_vehicle_status.
+As every User has to create his own account at developer.mercedes-benz.com (BYOCAR= Bring your own Car), configuration has some traps. Find the step-by-step documentation here.
 ## Requirements:
 
 * Mercedes Me Account
