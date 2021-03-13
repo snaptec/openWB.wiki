@@ -80,7 +80,7 @@ Note the Values in "Client ID" and "Client Secret". You will need these and the 
 
     This will open an new Window, reach out to the Mercedes API (if Asked, log in with your Mercedes Me ID)and save the needed Access token inside the openWB Config.
 
-    ![](https://user-images.githubusercontent.com/76627235/103208775-cd1da880-4901-11eb-93b2-51bb85aa565a.png)
+    ![](https://user-images.githubusercontent.com/76627235/111034255-064fba00-8415-11eb-97a2-91f595ea7de6.png)
 
     You can close that empty window.
 
