@@ -55,8 +55,7 @@ The redirect URL must contain the IP Address (marked as IPopenWB) in the picture
 Make sure you use same protocol as used by the openWB (here http://).
 Note the Values in "Client ID" and "Client Secret". You will need these and the according Redirect URL in the openWB LP Configuration
     ![](https://user-images.githubusercontent.com/76627235/111034185-af49e500-8414-11eb-969b-972c460e0439.png)
-    ![](https://user-images.githubusercontent.com/76627235/103207884-b9714280-48ff-11eb-858e-8f19246b8ffb.png)
-
+    
 11. Configure openWB LP (Ladepunkt)
 
     Got to Einstellungen/Modulkonfiguration/Ladepunkte
