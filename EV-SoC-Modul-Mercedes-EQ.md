@@ -68,7 +68,7 @@ Note the Values in "Client ID" and "Client Secret". You will need these and the 
 
 13. Fill the values "Client ID", "Client Secret", "Fahrzeug Ident", "Callback" with the matching Values from Step 10
 
-    ![](https://user-images.githubusercontent.com/76627235/103208579-4a94e900-4901-11eb-858d-b8c3dd5d08a4.png)
+    ![](https://user-images.githubusercontent.com/76627235/111034255-064fba00-8415-11eb-97a2-91f595ea7de6.png)
 
 14. Save the Values
 
