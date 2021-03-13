@@ -82,7 +82,7 @@ Note the Values in "Client ID" and "Client Secret". You will need these and the 
 
     ![](https://user-images.githubusercontent.com/76627235/111034255-064fba00-8415-11eb-97a2-91f595ea7de6.png)
 
-    You will get a Response Window like the window below:
+    You should get a Response Window like the following window below:
     ![](https://user-images.githubusercontent.com/76627235/111034436-f84e6900-8415-11eb-922f-f57c6c820ac1.png)
 
 Finally your configuration is done.
