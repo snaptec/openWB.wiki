@@ -11,9 +11,9 @@ Idealerweise gibt es für jedes Fahrzeug Informationen zu folgenden Punkten:
 ## Allgemeine Beschreibung
 Hier und da müssen einzelne Parameter angepasst werden um in allen Situationen einen sicheren Ladestart zu ermöglichen. Wenn das erfolgt ist klappt das PV-geführte Laden sehr zuverlässig. 
 
-
 ## Welches SoC Modul kann verwendet werden?
 PSA Modul für alle Fahrzeuge, Marke kann hier ausgewählt werden. Leider liefert PSA während des Ladevorgangs leider keinen aktualisierten SoC-Status. Daher sollte im SoC Modul die Option 'Kombiniere PSA SoC Modul und manuelle Berechnung' aktiviert werden. Hier wird beim Ladestart der aktuelle SoC ausgelesen und der Akkustand über die zugeführte Energie berechnet. Klappt mit genauen Zählern, z.b. dem Zähler in der openWB sehr gut, bei weniger genauen Zählern, z.b. eGo, gibt es Unschärfen.
+
 46kWh Akkugröße und 95% Effizienz haben sich bewährt. Im Winter kann die Akkugröße um 1-2kWh herabgesetzt werden da weniger nutzbare Kapazität zur Verfügung steht.
 ## CP Unterbrechung
 CP Unterbrechung ist zwingend notwendig, andernfalls erfolgt kein Ladestart sobald das Auto eingeschlafen ist. Zusätzlich sollte unbedingt die Mindestlaufzeit nach CP-Unterbrechung auf 60s konfiguriert werden. Nach der CP-Unterbrechung benötigt das Auto 20-30s bis die Ladung tatsächlich startet. Fällt in dieser Anlaufzeit die Ladefreigabe, z.b. wegen Unterschreiten des Mindestüberschuss bei nurPV Laden, weg erfolgt keine erneute CP Unterbrechung und die Ladung wird durch die Box nicht mehr gestartet.  
