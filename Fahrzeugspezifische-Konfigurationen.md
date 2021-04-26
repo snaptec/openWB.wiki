@@ -30,7 +30,7 @@ Mangels fernauslesbarem SOC gibt es keins.
 ## CP Unterbrechung
 CP Unterbrechung ist nicht notwendig.
 ## Sonstiges
-Wenn PV-Laden und morgendliches Vorwärmen gewünscht ist, stellt man am besten auch eine Nachtladung ein, damit morgens, wenn per Morgenladen der Strom eingeschaltet wird, die Batterie auch voll ist. Denn mit nicht ganz voller Traktionsbatterie startet der Heizvorgang nicht.
+Wenn PV-Laden und morgendliches Vorwärmen gewünscht ist, stellt man am besten auch eine Nachtladung ein, damit morgens, wenn per Morgenladen der Strom zum Heizen eingeschaltet wird, die Batterie auch voll ist. Denn mit nicht ganz voller Traktionsbatterie startet der Heizvorgang nicht.
 ***
 
 # Tesla (Model 3)
