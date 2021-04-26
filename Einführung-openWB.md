@@ -13,7 +13,7 @@ Ist eine Hausbatterie vorhanden, kann durch dieses Modul der openWB der Ladezust
 ## Ladepunkte
 Hat man mehrere Wallboxen, wird eine openWB als "Master" konfiguriert und diese steuert dann die anderen. Dadurch gibt es nur eine zentrale Stelle, an der man alle Wallboxen steuern und konfigurieren kann.
 
-## EV-SpC
+## EV-SoC
 Die openWB kann die EV-Ladung auch in Abhängigkeit des Ladezustands des EVs steuern. Da die meisten aktuellen EVs eine App-Steuerung bieten, wird diese Schnittstelle genutzt, so sie denn vom Hersteller für Dritte freigegeben ist. Da die Autohersteller durchaus ohne Ankündigung diese Schnittstellen verändern oder gar diesen Dienst einstellen, wird hierfür kein direkter Support von openWB geboten.
 
 ## Smarthome
