@@ -22,6 +22,28 @@ CP Unterbrechung ist zwingend notwendig, andernfalls erfolgt kein Ladestart soba
 
 ***
 
+# Mitsubishi iMiEV, Peugeot Ion, Citroen C-Zero
+## Allgemeine Beschreibung
+Die Drillinge laden unauffällig mit max. 3kW aber doch recht gemütlich. Es wird regelmäßig nachgeladen
+## Welches SoC Modul kann verwendet werden?
+Mangels fernauslesbarem SOC gibt es keins.
+## CP Unterbrechung
+CP Unterbrechung ist nicht notwendig.
+## Sonstiges
+Wenn PV-Laden und morgendliches Vorwärmen gewünscht ist, stellt man am besten auch eine Nachtladung ein, damit morgens, wenn per Morgenladen der Strom eingeschaltet wird, die Batterie auch voll ist. Denn mit nicht ganz voller Traktionsbatterie startet der Heizvorgang nicht.
+***
+
+# Tesla (Model 3)
+## Allgemeine Beschreibung
+Nach anfänglichen Problemen mit dem Aufwecken des Model 3 ist seit 2020 auch keine CP-Unterbrechung mehr notwendig.  
+## Welches SoC Modul kann verwendet werden?
+Tesla
+## CP Unterbrechung
+Nicht notwendig
+## Sonstiges
+
+***
+
 Hier ein Template zum kopieren:
 
 # Marke, ggf. Modell
