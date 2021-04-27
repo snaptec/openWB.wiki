@@ -1,4 +1,3 @@
-# Anschlussschema
 
 In diesem Abschnitt soll die Verkabelung der openWB kurz vorgestellt werden.
 
