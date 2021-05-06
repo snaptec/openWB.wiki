@@ -2,7 +2,7 @@
 
 <a href= https://github.com/snaptec/openWB/wiki/Home>Home</a>
 
-<h3>Erste Schritte mit openWB<h3>
+<h3>Erste Schritte mit openWB</h3>
 <ul>
   <li><a href=https://github.com/snaptec/openWB/wiki/Einführung-openWB>Einführung openWB</a></li>
   <li><a href=https://github.com/snaptec/openWB/wiki/PV-Überschussladen>PV-Überschussladen</a></li>
