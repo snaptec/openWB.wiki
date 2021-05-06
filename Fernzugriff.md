@@ -3,7 +3,7 @@ Grundsätzlich kann nur aus dem lokalen Heimnetz auf die Weboberfläche der Open
 Es gibt aber mehrere Möglichkeiten, um auch von unterwegs per Fernzugriff auf die OpenWB zugreifen zu können. Die einfachste ist die [OpenWB-Cloud](https://github.com/snaptec/openWB/wiki/Fernzugriff#openwb-cloud), diese kann mit nur wenigen Klicks eingerichtet werden.
 
 # Portfreigabe
-Diese Möglichkeit sollte unter keinen Umständen in Verbindung mit OpenWB verwendet werden! Sicherheit lag bei der gewachsenen Struktur von openWB 1.9.xxx nicht unbedingt im Fokus, in Kombination mit der quelloffenen Software lassen sich schnell ein paar Schlupflöcher finden. Deswegen bitte auf eine der folgenden Möglichkeiten zurückgreifen, bis die Sicherheit durch Version 2.x verbessert wurde.
+Diese Möglichkeit sollte unter keinen Umständen in Verbindung mit OpenWB verwendet werden! Sicherheit lag bei der gewachsenen Struktur von openWB 1.9.xxx nicht unbedingt im Fokus, in Kombination mit der quelloffenen Software lassen sich schnell ein paar Schlupflöcher finden. Deswegen bitte auf eine der folgenden Möglichkeiten zurückgreifen, bis die Sicherheit durch Version 2.x verbessert wird.
 
 # VPN
 Eine weitere Möglichkeit ist die Einrichtung eines VPN-Tunnels vom mobilen Gerät ins Heimnetz. Dadurch ist ein sicherer Zugriff auf alle Geräte im lokalen Heimnetz möglich, natürlich auch auf die openWB.
