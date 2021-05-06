@@ -1,5 +1,4 @@
 <h1>openWB-Wiki</h3>
-<hr>
 
 <a href= https://github.com/snaptec/openWB/wiki/Home>Home</a>
 
