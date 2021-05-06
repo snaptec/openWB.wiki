@@ -9,7 +9,7 @@ Diese Möglichkeit sollte unter keinen Umständen in Verbindung mit OpenWB verwe
 Eine weitere Möglichkeit ist die Einrichtung eines VPN-Tunnels vom mobilen Gerät ins Heimnetz. Dadurch ist ein sicherer Zugriff auf alle Geräte im lokalen Heimnetz möglich, natürlich auch auf die openWB.
 
 # OpenWB-Cloud
-Dieser Weg ist für die meisten Anwendungsfälle der wahrscheinlich sinnvollste. Hierbei kann nach einer kurzen  und einfachen Einrichtung über [web.openwb.de](web.openwb.de) auf die Wallbox zugegriffen werden. Das geht allerdings nur lesend, eine Veränderung von Einstellungen ist also nicht möglich. 
+Dieser Weg ist für die meisten Anwendungsfälle der wahrscheinlich sinnvollste. Hierbei kann nach einer kurzen  und einfachen Einrichtung über [web.openwb.de](https://web.openwb.de) auf die Wallbox zugegriffen werden. Das geht allerdings nur lesend, eine Veränderung von Einstellungen ist also nicht möglich. 
 
 ### 1. Website der openWB unter `IPderWallbox/openWB` öffnen (geht natürlich nur im Heimnetz)
 
@@ -22,7 +22,7 @@ Dieser Weg ist für die meisten Anwendungsfälle der wahrscheinlich sinnvollste.
 ### 4. Erneut zu dieser Seite navigieren, jetzt werden hier die Zugangsdaten (Benutzername und Passwort) angezeigt, mit denen man sich auf ‪web.openwb.de‬ anmelden kann.
 <img src="https://user-images.githubusercontent.com/74502558/117348328-5e052180-aeaa-11eb-84b9-635eaa5a3467.jpeg" alt="4. Schritt" width="500x">
 
-### 5.‪ [web.openwb.de](web.openwb.de)‬ aufrufen und den Benutzernamen und das Passwort eingeben.
+### 5.‪ [web.openwb.de](https://web.openwb.de)‬ aufrufen und den Benutzernamen und das Passwort eingeben.
 <img src="https://user-images.githubusercontent.com/74502558/117348832-fef3dc80-aeaa-11eb-8711-b6229762b1e6.jpeg" alt="5. Schritt" width="500x">
 
 ### 6. Die OpenWB-Cloud ist jetzt eingerichtete. Auch diese Seite lässt sich analog zum [hier Beschriebenen](https://github.com/snaptec/openWB/wiki/openWB-%22App%22) mit einer Homebildschirm-Verknüpfung wie eine App verwenden, die dann aber auch außerhalb des eigenen Heimnetzes funktioniert.
