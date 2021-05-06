@@ -22,7 +22,7 @@ Dieser Weg ist für die meisten Anwendungsfälle der wahrscheinlich sinnvollste.
 ### 4. Erneut zu dieser Seite navigieren, jetzt werden hier die Zugangsdaten (Benutzername und Passwort) angezeigt, mit denen man sich auf ‪web.openwb.de‬ anmelden kann.
 <img src="https://user-images.githubusercontent.com/74502558/117348328-5e052180-aeaa-11eb-84b9-635eaa5a3467.jpeg" alt="4. Schritt" width="500x">
 
-### 5. ‪web.openwb.de‬ aufrufen und den Benutzernamen und das Passwort eingeben.
+### 5.‪ [web.openwb.de](web.openwb.de)‬ aufrufen und den Benutzernamen und das Passwort eingeben.
 <img src="https://user-images.githubusercontent.com/74502558/117348832-fef3dc80-aeaa-11eb-8711-b6229762b1e6.jpeg" alt="5. Schritt" width="500x">
 
-### 6. Die OpenWB-Cloud ist jetzt eingerichtete. Auch diese Seite lässt sich analog zum hier Beschriebenen mit einer Homebildschirm-Verknüpfung wie eine App verwenden, die dann aber auch außerhalb des eigenen Heimnetzes funktioniert.
+### 6. Die OpenWB-Cloud ist jetzt eingerichtete. Auch diese Seite lässt sich analog zum [hier Beschriebenen](https://github.com/snaptec/openWB/wiki/openWB-%22App%22) mit einer Homebildschirm-Verknüpfung wie eine App verwenden, die dann aber auch außerhalb des eigenen Heimnetzes funktioniert.
