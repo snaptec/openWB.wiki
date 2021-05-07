@@ -1,4 +1,4 @@
-Nachfolgend sind einige Abkürzungen aufgelistet, die sowohl hier im Wiki als auch in Forum häufig Verwendung finden:
+Nachfolgend sind einige Abkürzungen aufgelistet, die sowohl hier im Wiki als auch im Forum häufig Verwendung finden:
 
 ### Allgemein
 **Abkürzung** | **steht für**
