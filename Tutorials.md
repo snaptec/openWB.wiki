@@ -1,2 +1,2 @@
 Tutorials zur Einrichtung von openWB gibt es auf der [openWB Website](https://openwb.de/main/?page_id=628).<br>
-Neben einer beispielhaften Konfiguration einer [Solaredge-](https://openwb.de/main/?page_id=631) und einer [RCT-Anlage](https://openwb.de/main/?page_id=715) werden hier das [interne Display](https://openwb.de/main/?page_id=646) und das [Webinterface](https://openwb.de/main/?page_id=662) anschaulich erklärt.
+Neben einer beispielhaften Konfiguration einer [Solaredge-](https://openwb.de/main/?page_id=631) und einer [RCT-Anlage](https://openwb.de/main/?page_id=715) werden hier das [interne Display der openWB](https://openwb.de/main/?page_id=646) und das [Webinterface](https://openwb.de/main/?page_id=662) anschaulich erklärt.
