@@ -7,6 +7,7 @@
   <li><a href=https://github.com/snaptec/openWB/wiki/Tutorials>Tutorials</a></li>
   <li><a href=https://github.com/snaptec/openWB/wiki/Einführung-openWB>Einführung openWB</a></li>
   <li><a href=https://github.com/snaptec/openWB/wiki/PV-Überschussladen>PV-Überschussladen</a></li>
+  <li><a href=https://github.com/snaptec/openWB/wiki/Abkürzungen-bei-openWB>Abkürzungen bei openWB</a></li>
 </ul>
 
 <h3>Hardware</h3>
