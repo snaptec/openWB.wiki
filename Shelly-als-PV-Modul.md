@@ -10,7 +10,7 @@ Getestet wurde die Anleitung mit dem einphasigen [Shelly Plug S](https://shelly.
 ### 4. bei `Json Abfrage für Watt` `.meters[0].power` eintragen
 ### 5. bei `Json Abfrage für Wh` nichts eintragen bzw. alles entfernen
 Das ganze Formular sollte jetzt wie folgt aussehen:<br>
-<img src="https://user-images.githubusercontent.com/74502558/117540319-0b914580-b00f-11eb-970e-23d65487c712.png" alt="Formular" width="500x">
+<img src="https://user-images.githubusercontent.com/74502558/117543257-45b51400-b01c-11eb-85c7-048ddfa0448f.png" alt="Formular" width="500x">
 
 ### 6. unten auf `Speichern` drücken
 openWB ist jetzt fertig eingerichtet und verwendet die Leistungsmessung vom Shelly als PV-Modul.
