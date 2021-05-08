@@ -20,5 +20,5 @@ Der Infotext sollte alle weiteren Fragen beantworten:<br>
 <img src="https://user-images.githubusercontent.com/74502558/117550261-ab66c780-b03f-11eb-9490-c49d2b9cce38.jpeg" alt="An Modus 2" width="500x">
 
 # Ladepunkt automatisch sperren
-Damit das Aktivieren eines Ladepunkts vor unbefugten Ladevorgängen schützt, muss noch die Option `Ladepunkt sperren nach Abstecken` in den Einstellungen unter `Einstellungen —> Allgemein` aktiviert werden:<br>
+Damit das Aktivieren eines Ladepunkts auch wirklich vor unbefugten Ladevorgängen schützt, muss noch die Option `Ladepunkt sperren nach Abstecken` in den Einstellungen unter `Einstellungen —> Allgemein` aktiviert werden:<br>
 <img src="https://user-images.githubusercontent.com/74502558/117550189-398e7e00-b03f-11eb-96d5-74382e30736c.jpeg" alt="Ladepunkt automatisch sperren" width="500x">
