@@ -3,8 +3,8 @@ RFID (Radio Frequency Identification) bedeutet „Identifizierung mit Hilfe elek
 Dabei können kontaktlos RFID-Chips oder -Karten an der openWB eingelesen werden. Jeder Chip und jede Karte enthält eine einmalige Kennzahl, welche durch das System erkannt wird.
 
 # Wozu kann RFID bei der openWB verwendet werden?
-Mittels RFID lassen sich Ladepunkte (LP) entsperren bzw. aktivieren. Zusammen mit der Option, dass Ladepunkte nach dem Abstecken des Kabels vom Auto automatisch gesperrt werden, kann die openWB einfach vor unberechtigten Ladevorgängen geschützt werden. 
-Außerdem können RFID-Chips/-Karten verschiedenen Fahrzeuge zugewiesen werden, sodass zwischen mehreren Benutzern einer openWB abgerechnet werden kann. 
+Mittels RFID lassen sich Ladepunkte (LP) entsperren bzw. aktivieren. Zusammen mit der Option, dass Ladepunkte nach dem Abstecken des Kabels vom Auto automatisch gesperrt werden, kann die openWB einfach vor unberechtigten Ladevorgängen geschützt werden. </br>
+Außerdem können RFID-Chips/-Karten verschiedenen Fahrzeuge zugewiesen werden, sodass zwischen mehreren Benutzern einer openWB abgerechnet werden kann. </br>
 Des weiteren können auch verschiedene LP und/ oder Lademodi, wie z. B. „PV-Laden“, zugewiesen werden.
 
 # ToDO: Einrichtung in openWB (Freiwillig vor!)
