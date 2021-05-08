@@ -1,11 +1,7 @@
-Noch in Arbeit…
-
-
 # Was ist ein Shelly?
-[Shelly](https://shelly.cloud/) ist ein Hersteller von verschiedensten Wlan-Zwischensteckern. Neben den typischen Zwischensteckern gibt es auch Modelle die direkt, also ohne Stecker, verkabelt werden. Es gibt einphasige oder dreiphasige Modelle, Modelle mit oder ohne Relay zum Schalten von Verbrauchern und Modelle mit oder ohne Leistungsmessung. <br>
+[Shelly](https://shelly.cloud/) ist ein Hersteller von verschiedensten Wlan-Zwischensteckern. Neben den typischen Zwischensteckern gibt es auch Modelle die direkt, also ohne Stecker, verkabelt werden. Es gibt einphasige und dreiphasige Modelle sowie Modelle mit und ohne Leistungsmessung. <br>
 Im folgenden soll erklärt werden, wie ein solcher Shelly mit Leistungsmessung in openWB als PV-Modul konfiguriert werden kann, z.B. um eine Klein-PV oder auch nur ein Balkonmodul einbinden und visualisieren zu können.
-
-Shelly PlugS/ 1pm als 1- phasiges PV- Modul unter „Json“ einrichten, z. B. zur Integration einer Klein- PV
+Getestet wurde die folgende Anleitung mit dem einphasigen [Shelly Plug S](https://shelly.cloud/products/shelly-plug-s-smart-home-automation-device/) und dem ebenfalls einphasigen [Shelly 1PM](https://shelly.cloud/products/shelly-1pm-smart-home-automation-relay/).
 
 # Anleitung:
 ### 1. unter `Einstellungen —> Modulkonfiguration —> PV` das `PV-Modul 1` oder das `PV-Modul 2` auswählen
