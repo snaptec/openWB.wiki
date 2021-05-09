@@ -1,5 +1,5 @@
 * Welche Lademodi hat die openWB?
-Die openWB hat insgesamt fünf verschiedene Modi. Die folgenden Kurzerläuterungen befinden sich auch auf dem Webinterface der openWB unter =Hilfe=. Eine Tabelle am Ende des Wiki-Eintrags gibt nochmal einen genaueren Überblick darüber, welche Möglichkeiten die verschiedenen Lademodi bieten.
+Die openWB hat insgesamt fünf verschiedene Modi. Die folgenden Kurzerläuterungen befinden sich auch auf dem Webinterface der openWB unter =Hilfe=. Eine [[https://github.com/snaptec/openWB/wiki/Übersicht-Lademodi#lademodi-im-detail][Tabelle am Ende des Wiki-Eintrags]] gibt nochmal einen genaueren Überblick darüber, welche Möglichkeiten die verschiedenen Lademodi bieten.
 *** Sofort
 Die Box beginnt sofort zu laden. Der Ladestrom kann vorgegeben werden, ebenso kann ein Ladelimit definiert werden. Beim Erreichen eines konfigurierten Ladelimits wird die Ladung beendet. Mögliche Ladelimits:
 - Ladezustand (SoC) des Fahrzeugs. Dies erfordert dass ein [[https://github.com/snaptec/openWB/wiki/Einführung-openWB#ev-soc][SoC-Modul]] in den Einstellungen des Ladepunkts konfiguriert ist.
