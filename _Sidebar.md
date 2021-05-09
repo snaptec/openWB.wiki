@@ -1,3 +1,4 @@
+![Logo](https://user-images.githubusercontent.com/74502558/117566809-12749280-b0b9-11eb-9dac-3578b26bbc5f.png)
 <h1>openWB-Wiki</h3>
 
 <a href= https://github.com/snaptec/openWB/wiki/Home>Home</a>
