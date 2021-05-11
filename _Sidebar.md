@@ -19,6 +19,7 @@
 <h3>Software</h3>
 <ul>
   <li><a href=https://github.com/snaptec/openWB/wiki/Übersicht-Lademodi>Übersicht-Lademodi</a></li>
+  <li><a href=https://github.com/snaptec/openWB/wiki/Smarthome>Smarthome</a></li>
   <li><a href=https://github.com/snaptec/openWB/wiki/EV-SoC-Modul-Mercedes-EQ>EV SoC Modul Mercedes EQ</a></li>
   <li><a href=https://github.com/snaptec/openWB/wiki/Fahrzeugspezifische-Konfigurationen>Fahrzeugspezifische Konfigurationen</a></li>
   <li><a href=https://github.com/snaptec/openWB/wiki/RFID>RFID</a></li>
