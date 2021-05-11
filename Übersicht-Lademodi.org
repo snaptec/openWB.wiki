@@ -5,7 +5,7 @@ Die Box beginnt sofort zu laden. Der Ladestrom kann vorgegeben werden, ebenso ka
 - Ladezustand (SoC) des Fahrzeugs. Dies erfordert dass ein [[https://github.com/snaptec/openWB/wiki/Einführung-openWB#ev-soc][SoC-Modul]] in den Einstellungen des Ladepunkts konfiguriert ist.
 - Zugeführte Energiemenge (kWh). Eignet sich z.B. falls kein SoC Modul vorhanden ist.
 *** PV
-Geladen wird bei ausreichendem PV Überschuss. Der Ladestrom wird automatisch angepasst um den vorhandenen PV Überschuss bestmöglich zu nutzen. Die Ladung startet automatisch beim Erreichen der Einschaltschwelle für die Einspeisung und stoppt beim Erreichen der Abschaltschwelle oder beim Erreichen eines konfigurierten maximalen SoC. Je nach Fahrzeug und installierter openWB Variante kann die CP-Unterbrechung genutzt werden um Fahrzeuge für den Ladebeginn aus dem Schlaf aufzuwecken.
+Geladen wird bei ausreichendem [[https://github.com/snaptec/openWB/wiki/PV-Überschussladen][PV-Überschuss]]  . Der Ladestrom wird automatisch angepasst um den vorhandenen PV Überschuss bestmöglich zu nutzen. Die Ladung startet automatisch beim Erreichen der Einschaltschwelle für die Einspeisung und stoppt beim Erreichen der Abschaltschwelle oder beim Erreichen eines konfigurierten maximalen SoC. Je nach Fahrzeug und installierter openWB Variante kann die CP-Unterbrechung genutzt werden um Fahrzeuge für den Ladebeginn aus dem Schlaf aufzuwecken.
 *** Min + PV
 Verhält sich wie PV Laden, jedoch wird sofort mit der konfigurierten Mindeststromstärke geladen. Die Einschalt- und Abschaltschwelle haben keine Wirkung. Eignet sich bei kleineren PV-Anlagen oder stark wechselnder Sonneneinstrahlung um häufige Ladeunterbrechungen zu vermeiden.
 *** Standby
