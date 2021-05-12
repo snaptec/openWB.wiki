@@ -22,12 +22,12 @@ Hier können alle Optionen, wie etwa Display, RFID, Phasenumschaltung usw. frei 
 ### 2. [openWB series2 standard](https://openwb.de/shop/?product=openwb-series-2-standard-2):
 Hierbei handelt es sich im Prinzip um eine relativ schwach konfigurierte custom, die nur die wichtigsten Komponenten enthält.
 ### 3. [openWB series2 standard+](https://openwb.de/shop/?product=openwb-series-2-standard):
-Im Gegensatz zur standard ist diese Wallbox sehr umfangreich konfiguriert. Display, Phasenumschaltung sowie weitere Extras sind bei der standart+ dabei.
+Im Gegensatz zur standard ist diese Wallbox sehr umfangreich konfiguriert. Display, Phasenumschaltung sowie weitere Extras sind bei der standard+ dabei.
 ### 4. [openWB series2 Buchse](https://openwb.de/shop/?product=openwb-series2-buchse):
-Während alle vorherigen Wallboxen mit fest angeschlagem Kabel kommen, verfügt diese Variante über eine Buchse und ist somit besonders für den Betrieb im Freien geeignet. Die Möglichkeit der Phasenumschaltung kann dazu konfiguriert werden. 
+Während alle vorherigen Wallboxen mit fest angeschlagenem Kabel kommen, verfügt diese Variante über eine Buchse und ist somit besonders für den Betrieb im Freien geeignet. Die Möglichkeit der Phasenumschaltung kann dazu konfiguriert werden. 
 ### 5. [openWB series2 Duo](https://openwb.de/shop/?product=openwb-series2-duo):
-Die Duo integriert gleich zwei Ladepunkte in einem Gehäuse. Wichtig zu beachten ist dabei aber, dass die Phasenumschaltung hier aufgrund mangelndem Platz in der Wallbox nicht zur Verfügung steht. Ist diese wichtig, muss stattdessen auf zwei einzelne Wallboxen zurückgegriffen werden. 
+Die Duo integriert gleich zwei Ladepunkte in einem Gehäuse. Wichtig zu beachten ist dabei aber, dass die Phasenumschaltung hier aufgrund mangelndem Platz in der Wallbox nicht zur Verfügung steht. Ist diese wichtig, muss stattdessen auf zwei einzelne openWB Wallboxen zurückgegriffen werden. 
 
-Weiter Informationen stehen im [openWB-Shop](https://openwb.de/shop/) zur Verfügung, diese Vergleich soll nur eine grobe Übersicht bieten.
+Weiter Informationen stehen im [openWB-Shop](https://openwb.de/shop/) zur Verfügung, dieser Vergleich soll nur eine grobe Übersicht bieten.
 
 
