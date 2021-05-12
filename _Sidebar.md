@@ -14,6 +14,7 @@
 <h3>Hardware</h3>
 <ul>
   <li><a href=https://github.com/snaptec/openWB/wiki/Anschlussschema-und-Nennleistung-der-Wallbox>Anschlussschema und Nennleistung der Wallbox</a></li>
+  <li><a href=https://github.com/snaptec/openWB/wiki/Hardware-Übersicht>Hardware-Übersicht</a></li>
 </ul>
 
 <h3>Software</h3>
