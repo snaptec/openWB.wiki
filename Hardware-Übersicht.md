@@ -1,0 +1,33 @@
+# Einführung
+Oft wird im Forum die Frage danach gestellt, zu welcher Wallbox man sinnvollerweise greifen sollte. Im Folgenden soll deswegen auf wichtige Aspekte bei der Wallbox-Auswahl eingegangen werden.
+
+# OpenWB oder ein Drittanbieter?
+Grundsätzlich ist openWB sowohl Software als auch Hardware. Die [hier auf GitHub liegende Open-Source Software OpenWB](https://github.com/snaptec/openWB) ist für die eigentliche Steuerung des Ladens verantwortlich. Um diese Software nutzen zu können gibt verschiedene Möglichkeiten:
+1. openWB [wie hier beschrieben](https://openwb.de/main/wp-content/uploads/2019/07/install_openWB_v2.pdf) selbst auf einem [Raspberry Pi](https://www.raspberrypi.org/) installieren, und dann einen oder mehrere Drittanbieter-Ladepunkte damit steuern. Hier ist aber Linux Erfahrung von Nöten, und natürlich gibt es von openWB keinerlei Support oder Garantie auf selbstinstallierte Systeme.
+2. [Die openWB Standalone](https://openwb.de/shop/?product=openwb-standalone) (im Prinzip ein vorkonfigurierter Raspberry) kaufen und damit einen oder mehrere Drittanbieter-Ladepunkte steuern.
+3. Eine openWB-Wallbox kaufen. Hier ist ein Raspberry und damit die Software bereits integriert. Eine openWB-Wallbox kann als zusätzliche Ladepunkte weitere openWB-Wallboxen ansteuern oder aber auch Drittanbieter-Wallboxen einbinden.
+
+Möchte man also ein „Plug-and-Play“-System, das einfach nur funktioniert, sollte am besten direkt zu openWB-Hardware gegriffen werden.<br>
+Welche Drittanbieter-Ladepunkte in openWB integriert sind lasst sich [hier](https://openwb.de/main/?page_id=31) unter `Module —> Ladepunktanbindung` nachlesen.<br>
+Ebenfalls erwähnenswert ist die Tatsache, dass die openWB-Software durch die Hardware querfinanziert wird. Mit fertigen openWB-Wallboxen unterstützt man das Projekt also mehr als mit einer Standalone, und mit einer Standalone unterstützt man das Projekt mehr als mit einer Selbstinstallation. Alternativ kann aber auch immer gespendet werden, um openWB zu unterstützen.<br>
+Zu beachten ist, dass Drittanbieter-Wallboxen nur an den Ladepunkten 1-3 betrieben werden können. Mit fertigen openWB-Wallboxen dagegen können alle 8 zur Verfügung stehenden Ladepunkte verwendet werden.
+
+
+# openWB-Wallboxen
+OpenWB-Wallboxen sind natürlich am besten in die Software integriert und bieten die meisten Funktionen. Durch die modulare Bauweise sind Reparaturen ohne die gesamte Wallbox auszutauschen möglich, und auch zukünftige Erweiterungen der Wallboxen, etwa auf bidirektionales Laden, stellen grundsätzlich kein Problem dar. <br>
+Ein weiteres Alleinstellungsmerkmal der openWB-Wallboxen ist die [Phasenumschaltung ](https://github.com/snaptec/openWB/wiki/PV-Überschussladen), die aktuell von keiner in openWB integrierten Drittanbieter-Wallbox unterstützt wird. <br>
+ Es stehen insgesamt fünf Konfigurationen zur Verfügung. 
+### 1. [openWB series2 custom](https://openwb.de/shop/?product=openwb-series2):
+Hier können alle Optionen, wie etwa Display, RFID, Phasenumschaltung usw. frei konfiguriert werden.
+### 2. [openWB series2 standard](https://openwb.de/shop/?product=openwb-series-2-standard-2):
+Hierbei handelt es sich im Prinzip um eine relativ schwach konfigurierte custom, die nur die wichtigsten Komponenten enthält.
+### 3. [openWB series2 standard+](https://openwb.de/shop/?product=openwb-series-2-standard):
+Im Gegensatz zur standard ist diese Wallbox sehr umfangreich konfiguriert. Display, Phasenumschaltung sowie weitere Extras sind bei der standart+ dabei.
+### 4. [openWB series2 Buchse](https://openwb.de/shop/?product=openwb-series2-buchse):
+Während alle vorherigen Wallboxen mit fest angeschlagem Kabel kommen, verfügt diese Variante über eine Buchse und ist somit besonders für den Betrieb im Freien geeignet. Die Möglichkeit der Phasenumschaltung kann dazu konfiguriert werden. 
+### 5. [openWB series2 Duo](https://openwb.de/shop/?product=openwb-series2-duo).
+Die Duo integriert gleich zwei Ladepunkte in einem Gehäuse. Wichtig zu beachten ist dabei aber, dass die Phasenumschaltung hier aufgrund mangelndem Platz in der Wallbox nicht zur Verfügung steht. Ist diese wichtig, muss stattdessen auf zwei einzelne Wallboxen zurückgegriffen werden. 
+
+Weiter Informationen stehen im [openWB-Shop](https://openwb.de/shop/), diese Vergleich soll nur eine grobe Übersicht bieten.
+
+
