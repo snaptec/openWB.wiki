@@ -14,7 +14,7 @@ Zu beachten ist, dass Drittanbieter-Wallboxen nur an den Ladepunkten 1-3 betrieb
 
 
 # openWB-Wallboxen
-OpenWB-Wallboxen sind natürlich am besten in die Software integriert und bieten die meisten Funktionen. Durch die modulare Bauweise sind Reparaturen ohne die gesamte Wallbox auszutauschen möglich, und auch zukünftige Erweiterungen der Wallboxen, etwa auf bidirektionales Laden, stellen grundsätzlich kein Problem dar. <br>
+OpenWB-Wallboxen sind natürlich am besten in die Software integriert und bieten die meisten Funktionen. Durch die modulare Bauweise sind Reparaturen  möglich ohne die gesamte Wallbox auszutauschen. Auch zukünftige Erweiterungen der Wallboxen, etwa auf bidirektionales Laden, oder eine Nachrüstung bestimmter Features wie der Phasenumschaltung stellen grundsätzlich kein Problem dar. <br>
 Ein weiteres Alleinstellungsmerkmal der openWB-Wallboxen ist die [Phasenumschaltung](https://github.com/snaptec/openWB/wiki/PV-Überschussladen), die aktuell von keiner in openWB integrierten Drittanbieter-Wallbox unterstützt wird. <br>
  Es stehen insgesamt fünf Konfigurationen zur Verfügung. 
 ### 1. [openWB series2 custom](https://openwb.de/shop/?product=openwb-series2):
