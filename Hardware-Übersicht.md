@@ -1,7 +1,7 @@
 # Einführung
 Oft wird im Forum die Frage danach gestellt, zu welcher Wallbox man sinnvollerweise greifen sollte. Im Folgenden soll deswegen auf wichtige Aspekte bei der Wallbox-Auswahl eingegangen werden.
 
-# OpenWB oder ein Drittanbieter?
+# OpenWB-Wallbox oder ein Drittanbieter?
 Grundsätzlich ist openWB sowohl Software als auch Hardware. Die [hier auf GitHub liegende Open-Source Software OpenWB](https://github.com/snaptec/openWB) ist für die eigentliche Steuerung des Ladens verantwortlich. Um diese Software nutzen zu können gibt es verschiedene Möglichkeiten:
 1. Eine [OpenWB-Wallbox](https://github.com/snaptec/openWB/wiki/Hardware-Übersicht#openwb-wallboxen) kaufen. Hier ist ein Raspberry und damit die Software bereits integriert. Eine openWB-Wallbox kann als zusätzliche Ladepunkte weitere openWB-Wallboxen ansteuern oder aber auch Drittanbieter-Wallboxen einbinden.
 2. [Die openWB Standalone](https://openwb.de/shop/?product=openwb-standalone) (im Prinzip ein vorkonfigurierter Raspberry) kaufen und damit einen oder mehrere Drittanbieter-Ladepunkte steuern.
