@@ -10,8 +10,8 @@ Grundsätzlich ist openWB sowohl Software als auch Hardware. Die [hier auf GitHu
 Möchte man also ein „Plug-and-Play“-System, das einfach nur funktioniert, sollte am besten direkt zu openWB-Hardware gegriffen werden.<br>
 Welche Drittanbieter-Ladepunkte in openWB integriert sind lässt sich [hier](https://openwb.de/main/?page_id=31) unter `Module —> Ladepunktanbindung` nachlesen.<br>
 Ebenfalls erwähnenswert ist die Tatsache, dass die openWB-Software durch die Hardware querfinanziert wird. Mit fertigen openWB-Wallboxen unterstützt man das Projekt also mehr als mit einer Standalone, und mit einer Standalone unterstützt man das Projekt mehr als mit einer Selbstinstallation. Alternativ kann aber auch immer gespendet werden, um openWB zu unterstützen.<br>
-Zu beachten ist, dass Drittanbieter-Wallboxen nur an den Ladepunkten 1-3 betrieben werden können. Mit fertigen openWB-Wallboxen dagegen können alle 8 zur Verfügung stehenden Ladepunkte verwendet werden.
-
+Zu beachten ist, dass Drittanbieter-Wallboxen nur an den Ladepunkten 1-3 betrieben werden können. Mit fertigen openWB-Wallboxen dagegen können alle 8 zur Verfügung stehenden Ladepunkte verwendet werden.<br>
+Ebenfalls eingeschränkt mit Drittanbieter-Wallboxen ist das Lastmanagement: Funktionieren tut dieses zwar auch mit Drittanbieter-Wallboxen, eine Bestätigung für den Netzbetreiber stellt OpenWB allerdings nur bei OpenWB-Wallboxen aus. 
 
 # openWB-Wallboxen
 OpenWB-Wallboxen sind natürlich am besten in die Software integriert und bieten die meisten Funktionen. Durch die modulare Bauweise sind Reparaturen  möglich ohne die gesamte Wallbox auszutauschen. Auch zukünftige Erweiterungen der Wallboxen, etwa auf bidirektionales Laden, oder eine Nachrüstung bestimmter Features wie der Phasenumschaltung stellen grundsätzlich kein Problem dar. <br>
@@ -31,3 +31,6 @@ Die Duo integriert gleich zwei Ladepunkte in einem Gehäuse. Wichtig zu beachten
 Weiter Informationen stehen im [openWB-Shop](https://openwb.de/shop/) zur Verfügung, dieser Vergleich soll nur eine grobe Übersicht bieten.
 
 
+# Smart-WB
+Eine Sonderrolle bei den Drittanbieter-Wallboxen nimmt die "[SmartWB](https://www.evse-wifi.de/produkt/smartwb-wallbox-11kw/)" ein. Aufgrund sehr guter Zusammenarbeit der Entwickler beider Systeme wird diese WB an allen Ladepunkten ab v2.x vollständig unterstützt. Auch das Lastmanagment wird hierbei mit abgedeckt.<br>
+Zur Steuerung wird wie bei allen Drittanbieter-Wallboxen entweder eine OpenWB-Standalone oder mindestens eine OpenWB-Wallbox benötigt.
