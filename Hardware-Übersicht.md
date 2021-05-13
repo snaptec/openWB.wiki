@@ -3,12 +3,12 @@ Oft wird im Forum die Frage danach gestellt, zu welcher Wallbox man sinnvollerwe
 
 # OpenWB oder ein Drittanbieter?
 Grundsätzlich ist openWB sowohl Software als auch Hardware. Die [hier auf GitHub liegende Open-Source Software OpenWB](https://github.com/snaptec/openWB) ist für die eigentliche Steuerung des Ladens verantwortlich. Um diese Software nutzen zu können gibt es verschiedene Möglichkeiten:
-1. openWB [wie hier beschrieben](https://openwb.de/main/wp-content/uploads/2019/07/install_openWB_v2.pdf) selbst auf einem [Raspberry Pi](https://www.raspberrypi.org/) installieren, und dann einen oder mehrere Drittanbieter-Ladepunkte damit steuern. Hier ist aber Linux Erfahrung von Nöten, und natürlich gibt es von openWB keinerlei Support oder Garantie auf selbstinstallierte Systeme.
+1. Eine openWB-Wallbox kaufen. Hier ist ein Raspberry und damit die Software bereits integriert. Eine openWB-Wallbox kann als zusätzliche Ladepunkte weitere openWB-Wallboxen ansteuern oder aber auch Drittanbieter-Wallboxen einbinden.
 2. [Die openWB Standalone](https://openwb.de/shop/?product=openwb-standalone) (im Prinzip ein vorkonfigurierter Raspberry) kaufen und damit einen oder mehrere Drittanbieter-Ladepunkte steuern.
-3. Eine openWB-Wallbox kaufen. Hier ist ein Raspberry und damit die Software bereits integriert. Eine openWB-Wallbox kann als zusätzliche Ladepunkte weitere openWB-Wallboxen ansteuern oder aber auch Drittanbieter-Wallboxen einbinden.
+3. openWB [wie hier beschrieben](https://openwb.de/main/wp-content/uploads/2019/07/install_openWB_v2.pdf) selbst auf einem [Raspberry Pi](https://www.raspberrypi.org/) installieren, und dann einen oder mehrere Drittanbieter-Ladepunkte damit steuern. Hier ist aber Linux Erfahrung von Nöten, und natürlich gibt es von openWB keinerlei Support oder Garantie auf selbstinstallierte Systeme.
 
 Möchte man also ein „Plug-and-Play“-System, das einfach nur funktioniert, sollte am besten direkt zu openWB-Hardware gegriffen werden.<br>
-Welche Drittanbieter-Ladepunkte in openWB integriert sind lasst sich [hier](https://openwb.de/main/?page_id=31) unter `Module —> Ladepunktanbindung` nachlesen.<br>
+Welche Drittanbieter-Ladepunkte in openWB integriert sind lässt sich [hier](https://openwb.de/main/?page_id=31) unter `Module —> Ladepunktanbindung` nachlesen.<br>
 Ebenfalls erwähnenswert ist die Tatsache, dass die openWB-Software durch die Hardware querfinanziert wird. Mit fertigen openWB-Wallboxen unterstützt man das Projekt also mehr als mit einer Standalone, und mit einer Standalone unterstützt man das Projekt mehr als mit einer Selbstinstallation. Alternativ kann aber auch immer gespendet werden, um openWB zu unterstützen.<br>
 Zu beachten ist, dass Drittanbieter-Wallboxen nur an den Ladepunkten 1-3 betrieben werden können. Mit fertigen openWB-Wallboxen dagegen können alle 8 zur Verfügung stehenden Ladepunkte verwendet werden.
 
