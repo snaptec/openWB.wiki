@@ -29,7 +29,7 @@ Weiter Informationen stehen im [openWB-Shop](https://openwb.de/shop/) zur Verfü
 
 
 # Drittanbieter-Wallboxen
-Mit der openWB-Standalone, einer Selbstinstallation oder als zusätzlicher Ladepunkt für openWB-Wallboxen können Drittanbieter-Wallboxen verwendet werden, die dann durch die openWB-Software gesteuert werden.
+Mit der openWB-Standalone, einer Selbstinstallation oder als zusätzlicher Ladepunkt für openWB-Wallboxen können Drittanbieter-Wallboxen verwendet werden, die dann durch die [openWB-Software](https://github.com/snaptec/openWB/wiki/Hardware-Übersicht#die-openwb-software) gesteuert werden.
 Welche Drittanbieter-Ladepunkte in openWB integriert sind lässt sich [hier](https://openwb.de/main/?page_id=31) unter `Module —> Ladepunktanbindung` nachlesen.<br>
 Zu beachten ist, dass Drittanbieter-Wallboxen nur an den Ladepunkten 1-3 betrieben werden können. Mit fertigen openWB-Wallboxen dagegen können alle 8 zur Verfügung stehenden Ladepunkte verwendet werden.<br>
 Ebenfalls eingeschränkt mit Drittanbieter-Wallboxen ist das Lastmanagement: Funktionieren tut dieses zwar auch mit Drittanbieter-Wallboxen, eine Bestätigung für den Netzbetreiber stellt OpenWB allerdings nur bei OpenWB-Wallboxen aus. 
