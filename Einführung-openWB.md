@@ -2,7 +2,7 @@
 Sicherlich kann eine openWB auch ohne PV-Anlage betrieben werden - es gibt durchaus Funktionen, die andere Wallboxen nicht bieten - aber so richtig ihre Stärken ausspielen kann sie erst in Verbindung mit Strom vom Dach. Damit sie eine möglichst große Kompatibilität bieten kann, wird verschiedenste Hardware mittels sogenannter Module mit der openWB verknüpft. Eine Liste aller verfügbaren Module kann [hier auf der openWB-Website](https://openwb.de/main/?page_id=31) eingesehen werden. Für alle Module existieren auch generische Module, mit denen die benötigten Werte per eigener Programmierung in die openWB gespeist werden können.
 
 ## EVU
-Das EVU-Modul liefert den Netzbezug bzw. Einspeisung am Hausanschluss. Damit erkennt die openWB, ob und wieviel PV-Überschuss aktuell vorhanden ist und kann dementsprechend die Ladung der Autos steuern. Das von openWB angebotene EVU-Kit kann hier eingesetzt werden, an diese Daten anders nicht heranzukommen ist. (Das EVU-Kit ist eigentlich nur ein Stromflusszähler mit Netzwerkanschluss)
+Das EVU-Modul liefert den Netzbezug bzw. Einspeisung am Hausanschluss. Damit erkennt die openWB, ob und wieviel PV-Überschuss aktuell vorhanden ist und kann dementsprechend die Ladung der Autos steuern. Viele mit der PV installierten Smartmeter können direkt von OpenWB ausgelesen werden, ansonsten kann das von openWB angebotene EVU-Kit hier eingesetzt werden (Das EVU-Kit ist eigentlich nur ein Stromflusszähler mit Netzwerkanschluss).
 
 ## PV
 Das PV-Modul liefert die aktuelle Leistung der PV-Anlage. Es können aktuell zwei Wechselrichter direkt angesprochen werden. Mit der Kenntnis der PV-Produktion und der Einspeisung/Bezug wird der Hausverbrauch ermittelt. 
