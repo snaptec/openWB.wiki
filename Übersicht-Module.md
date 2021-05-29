@@ -18,4 +18,4 @@ Die openWB kann die EV-Ladung auch in Abhängigkeit des Ladezustands des EVs ste
 
 ## Smarthome-Module
 Die openWB kann darüber hinaus auch netzwerkfähige Geräte schalten, und erfüllt so die Rolle eines zentralen Energiemanagers, der die vorhandene Energie möglichst sinnvoll an alle Verbraucher im Haushalt verteilt. Darüber hinaus können diese Geräte dann auch in die Visualisierung der openWB eingebunden werden.
-Mögliche Smarthome-Module sind etwa Wärmepumpen, Heizstäbe zur Warmwasserbereitung oder ganz generische Funksteckdosen, mit denen dann Großverbraucher wie Waschmaschinen geschaltet werden können. Die Samrthome-Module werden zurzeit stetig erweitert. 
+Mögliche Smarthome-Module sind etwa Wärmepumpen, Heizstäbe zur Warmwasserbereitung oder ganz generische Funksteckdosen, mit denen dann Großverbraucher wie Waschmaschinen geschaltet werden können. Die Smarthome-Module werden zurzeit stetig erweitert. 
