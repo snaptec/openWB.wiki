@@ -1,6 +1,6 @@
 ### Willkommen im openWB Wiki!
 
-Beim Ersten Kontakt mit openWB kommen den meisten Interessenten sicherlich sofort viele Fragen in den Sinn. Denn sowohl das offene Konzepte der openWB in der Software als auch die modulare Bauweise der openWB-Wallboxen sind nicht gerade üblich und ermöglichen eine unglaubliche Vielfalt an Konfigurationsmöglichkeiten und Features - was aber auch durchaus Platz für Verwirrung schafft.<br>
+Beim Ersten Kontakt mit openWB kommen den meisten Interessenten sofort viele Fragen in den Sinn. Denn sowohl das offene Konzepte der openWB in der Software als auch die modulare Bauweise der openWB-Wallboxen sind nicht gerade üblich und ermöglichen eine unglaubliche Vielfalt an Konfigurationsmöglichkeiten und Features - was aber auch durchaus Platz für Verwirrung schafft.<br>
 Dieses größtenteils aus der Community entstammende Forum soll deswegen ein wenig Licht in die vielen Möglichkeiten bringen. <br>
 **Weitere Informationen gibt es auf der [openWB-Website](http://openwb.de) und im [openWB Forum](https://openwb.de/forum).**
 
