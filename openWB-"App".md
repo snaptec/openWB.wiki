@@ -1,5 +1,5 @@
 # Allgemeines
-Für openWB gibt es sowohl unter Android als auch unter iOS keine App im herkömmlichen Sinne, was auf den ersten Blick abschrecken mag. Das ist aber nicht weiter schlimm, da das Webinterface der openWB unter `IPderWallbox/openWB` auf eine übersichtliche und intuitive Bedienung mit dem kleinen Smartphone-Display ausgelegt ist. Gleiches geht ebenfalls mit openWB Cloud sofern dies aktiviert ist, URL hierfür lautet `https://web.openwb.de`.
+Für openWB gibt es sowohl unter Android als auch unter iOS keine App im herkömmlichen Sinne, was auf den ersten Blick abschrecken mag. Das ist aber nicht weiter schlimm, da das Webinterface der openWB unter `IPderWallbox/openWB` auf eine übersichtliche und intuitive Bedienung mit dem kleinen Smartphone-Display ausgelegt ist. Gleiches geht ebenfalls mit openWB Cloud ([Anleitung hier](https://github.com/snaptec/openWB/wiki/Fernzugriff#openwb-cloud)) sofern dies aktiviert ist, URL hierfür lautet `https://web.openwb.de`.
 Da das ständige Eingeben der URL allerdings umständlich ist, kann man für das openWB-Webinterface, wie für jede andere Website, ganz einfach eine Verknüpfung auf dem Homebildschirm anlegen, sodass die openWB-Oberfläche immer nur einen Tipp entfernt ist.
 Im Folgenden wird das Vorgehen sowohl für iOS als auch für Android erläutert:
 
