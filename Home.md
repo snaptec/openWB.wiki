@@ -8,4 +8,5 @@ Dieses größtenteils aus der Community entstammende Forum soll deswegen ein wen
 - [Ist openWB nun ein Hardwarehersteller oder eine Software? <br>Handelt es sich um ein Bastelprojekt oder um ein professionell vertriebenes Produkt?](https://github.com/snaptec/openWB/wiki/Hardware-Übersicht)<br>
 - [Wie verknüpfe ich openWB mit meiner PV-Anlage, meinem Auto oder meinem Smarthome? <br> Was sind sogenannten Module?](https://github.com/snaptec/openWB/wiki/Übersicht-Module)<br>
 - [Was ist PV-Überschussladen? <br>Und was bringt mir da die Phasenumschaltung?](https://github.com/snaptec/openWB/wiki/PV-Überschussladen)<br>
+
 **Damit ist nur das wesentliche benannt, weiter Wiki Eintrage zu den verschiedenen Themengebieten lassen sich übersichtlich durch die Navigationsleiste finden**
