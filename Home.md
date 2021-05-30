@@ -4,7 +4,7 @@ Beim Ersten Kontakt mit openWB kommen den meisten Interessenten sicherlich sofor
 Dieses größtenteils aus der Community entstammende Forum soll deswegen ein wenig Licht in die vielen Möglichkeiten bringen. <br>
 **Weitere Informationen gibt es auf der [openWB-Website](http://openwb.de) und im [openWB Forum](https://openwb.de/forum).**
 
-### Am Anfang ist sicherlich das Einlesen in die folgenden Fragestellungen von Vorteil:
+### Am Anfang ist sicherlich das Einlesen in die folgenden Fragestellungen hilfreich:
 - [Ist openWB nun ein Hardwarehersteller oder eine Software? <br>Handelt es sich um ein Bastelprojekt oder um ein professionell vertriebenes Produkt?](https://github.com/snaptec/openWB/wiki/Hardware-Übersicht)<br>
 - [Wie verknüpfe ich openWB mit meiner PV-Anlage, meinem Auto oder meinem Smarthome? <br> Was sind sogenannten Module?](https://github.com/snaptec/openWB/wiki/Übersicht-Module)<br>
 - [Was ist PV-Überschussladen? <br>Und was bringt mir da die Phasenumschaltung?](https://github.com/snaptec/openWB/wiki/PV-Überschussladen)<br>
