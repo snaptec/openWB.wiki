@@ -1,5 +1,5 @@
 # Allgemeines
-Für openWB gibt es sowohl unter Android als auch unter iOS keine App im herkömmlichen Sinne, was auf den ersten Blick abschrecken mag. Das ist aber nicht weiter schlimm, da das Webinterface der openWB unter `IPderWallbox/openWB` auf eine übersichtliche und intuitive Bedienung mit dem kleinen Smartphone-Display ausgelegt ist.
+Für openWB gibt es sowohl unter Android als auch unter iOS keine App im herkömmlichen Sinne, was auf den ersten Blick abschrecken mag. Das ist aber nicht weiter schlimm, da das Webinterface der openWB unter `IPderWallbox/openWB` auf eine übersichtliche und intuitive Bedienung mit dem kleinen Smartphone-Display ausgelegt ist. Gleiches geht ebenfalls mit openWB Cloud sofern dies aktiviert ist, URL hierfür lautet `https://web.openwb.de`.
 Da das ständige Eingeben der URL allerdings umständlich ist, kann man für das openWB-Webinterface, wie für jede andere Website, ganz einfach eine Verknüpfung auf dem Homebildschirm anlegen, sodass die openWB-Oberfläche immer nur einen Tipp entfernt ist.
 Im Folgenden wird das Vorgehen sowohl für iOS als auch für Android erläutert:
 
@@ -7,7 +7,7 @@ Im Folgenden wird das Vorgehen sowohl für iOS als auch für Android erläutert:
 ### 1. Safari öffnen
 <img src="https://user-images.githubusercontent.com/74502558/117043980-2c575380-ad0e-11eb-861d-e952465f35df.jpg" alt="1. Schritt" width="500x">
 
-### 2. Website der openWB unter `IPderWallbox/openWB` öffnen (geht natürlich nur im Heimnetz)
+### 2. Website der openWB unter `IPderWallbox/openWB` öffnen (geht natürlich nur im Heimnetz). Alternativ falls openWB Web aktiv ist geht natürlich auch `https://web.openwb.de`.
 <img src="https://user-images.githubusercontent.com/74502558/117047384-1ba8dc80-ad12-11eb-8810-80c8e99a7a27.jpg" alt="2. Schritt" width="500x">
 
 ### 3. Auf das Teilen Symbol tippen
@@ -29,7 +29,7 @@ Im Folgenden wird das Vorgehen sowohl für iOS als auch für Android erläutert:
 ### 1. Browser öffnen
 Die nachfolgende Anleitung bezieht sich auf Chrome, es funktioniert aber auch mit anderen Browsern.
 
-### 2. Website der openWB unter `IPderWallbox/openWB` öffnen (geht natürlich nur im Heimnetz)
+### 2. Website der openWB unter `IPderWallbox/openWB` öffnen (geht natürlich nur im Heimnetz). Alternativ falls openWB Web aktiv ist geht natürlich auch `https://web.openwb.de`.
 
 ### 3. Auf die drei Punkte oben recht tippen
 <img src="https://user-images.githubusercontent.com/74502558/117104708-ee454880-ad7c-11eb-8e63-31bcebd659fa.jpeg" alt="3. Schritt" width="500x">
