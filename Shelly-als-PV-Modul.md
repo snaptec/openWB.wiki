@@ -15,8 +15,7 @@ Zur Zeit erfolgt noch keine Summenbildung des Tages-, Monats- und Jahreswerts. D
 Bei Shelly 1PM und Shelly Plug S: `.meters[0].power`<br>
 Bei Shelly 3EM: `.emeters[0].power+.emeters[1].power+.emeters[2].power`
 ### 5. bei `Json Abfrage für Wh` nichts eintragen bzw. alles entfernen
-
-### Das ganze Formular sollte je nach verwendetem Shelly jetzt wie folgt aussehen:<br>
+Das ganze Formular sollte je nach verwendetem Shelly jetzt wie folgt aussehen:<br>
 Bei Shelly 1PM und Shelly Plug S:<br>
 <img src="https://user-images.githubusercontent.com/74502558/117543257-45b51400-b01c-11eb-85c7-048ddfa0448f.png" alt="Formular_1" width="500x"><br>
 Bei Shelly 3EM:<br>
