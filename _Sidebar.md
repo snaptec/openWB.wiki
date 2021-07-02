@@ -18,6 +18,7 @@
   <li><b>PV-Module</b></li>
   <ul>
     <li><a href=https://github.com/snaptec/openWB/wiki/Shelly-als-PV-Modul>Shelly als PV-Modul</a></li>
+    <li><a href=https://github.com/snaptec/openWB/wiki/Modbus-SDM-Zähler-als-PV-Modul>Modbus SDM Zähler als PV-Modul</a></li>
   </ul>
   <li><b>SoC-Module</b></li>
   <ul>
