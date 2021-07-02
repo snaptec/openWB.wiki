@@ -1,5 +1,5 @@
 ### Allgemeines
-Der sogenannte [EVU-Kit](https://openwb.de/shop/?product=openwb-evu-kit) und der [PV- Kit](https://openwb.de/shop/?product=openwb-pv-kit) können über den [openWB-Shop](https://openwb.de/shop/) erworben werden.<br>
+Der sogenannte [EVU-Kit](https://openwb.de/shop/?product=openwb-evu-kit) und der [PV-Kit](https://openwb.de/shop/?product=openwb-pv-kit) können über den [openWB-Shop](https://openwb.de/shop/) erworben werden.<br>
 Diese Kits bestehen i.d.R. aus einem [SDM 630 V2](https://github.com/snaptec/openWB/wiki/SDM-Modbus-Zähler) in Verbindung mit einem [Modbus-Netzwerk-Adapter]() inkl. [Netzteil]().
 
 ### Installation
