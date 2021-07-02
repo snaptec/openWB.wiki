@@ -7,6 +7,8 @@
 <ul>
   <li><a href=https://github.com/snaptec/openWB/wiki/Anschlussschema-und-Nennleistung-der-Wallbox>Anschlussschema und Nennleistung der Wallbox</a></li>
   <li><a href=https://github.com/snaptec/openWB/wiki/Hardware-Übersicht>Hardware-Übersicht</a></li>
+  <li><a href=https://github.com/snaptec/openWB/wiki/SDM-Modbus-Zähler>SDM Modbus Zähler</a></li>
+  <li><a href=https://github.com/snaptec/openWB/wiki/EVU--und-PV-Kit>EVU- und PV-Kit</a></li>
 </ul>
 
 <h3>Software</h3>
