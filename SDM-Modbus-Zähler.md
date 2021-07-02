@@ -1,0 +1,1 @@
+In der openWB kommen die 1- und 3- phasigen geeichten (MID) Messzähler [SDM 120]()  und [SDM 630 V2]() zur Anwendung, wobei der SDM 630 V2 als 3-phasiger Zähler hauptsächlich im EVU- und PV-Modul verwendet wird. Der SDM 120 wird zur 1-phasigen PV-Leistungserfassung eingesetzt.
