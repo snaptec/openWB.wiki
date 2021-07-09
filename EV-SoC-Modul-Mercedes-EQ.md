@@ -58,7 +58,7 @@ Note the Values in "Client ID" and "Client Secret". You will need these and the 
     
 11. Configure openWB LP (Ladepunkt)
 
-    Got to Einstellungen/Modulkonfiguration/Ladepunkte
+    Goto Einstellungen/Modulkonfiguration/Ladepunkte
 
     ![](https://user-images.githubusercontent.com/76627235/103208153-3d2b2f00-4900-11eb-9fdb-1617bbbdb575.png)
 
@@ -78,7 +78,7 @@ Note the Values in "Client ID" and "Client Secret". You will need these and the 
 
 15. Go back to the Ladepunkt and press the "HIER bei Mercedes Me anmelden" link.
 
-    This will open an new Window, reach out to the Mercedes API (if Asked, log in with your Mercedes Me ID)and save the needed Access token inside the openWB Config.
+    This will open an new Window, reach out to the Mercedes API (if asked, log in with your Mercedes Me ID)and save the needed Access token inside the openWB config.
 
     ![](https://user-images.githubusercontent.com/76627235/111034255-064fba00-8415-11eb-97a2-91f595ea7de6.png)
 
