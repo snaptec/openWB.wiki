@@ -32,11 +32,11 @@ Alles außer der Pfad `/openWB/set` bildet den Stand der Einstellungen und der a
 ### c) Daten schreiben
 Je nach was man der Wallbox übergeben möchte, bedarf es eine entsprechende Ansprechadresse (= MQTT-Topic).<br>
 Z.B. Für Änderung des Ladestatus<br>
-Pfad: `~~openWB/set/lp/1/ChargeMode~~ openWB/global/ChargeMode`
+Pfad: ~~openWB/set/lp/1/ChargeMode~~ `openWB/global/ChargeMode`
 
 Der Wert: Werte die eingestellt werden können( 0 = Sofort Laden (Direct), 1 = Min und PV, 2 = Nur PV, 3 = Stop, 4 = Standby)
 
-Also wenn ich nun den Charge Mode z.B. auf `Nur PV` einstellen möchte, dann schreibe ich "manuell" in den Pfad `~~openWB/set/lp/1/ChargeMode~~ openWB/global/ChargeMode` den Wert: `2` rein und sende ihn ab. Ob das nun übertragen wurde und angekommen ist, ist in diesem Fall bei mir (da ich nur einen Ladepunkt habe) unter: `openWB/global/ChargeMode` wieder zu finden.
+Also wenn ich nun den Charge Mode z.B. auf `Nur PV` einstellen möchte, dann schreibe ich "manuell" in den Pfad ~~openWB/set/lp/1/ChargeMode~~ `openWB/global/ChargeMode` den Wert: `2` rein und sende ihn ab. Ob das nun übertragen wurde und angekommen ist, ist in diesem Fall bei mir (da ich nur einen Ladepunkt habe) unter: `openWB/global/ChargeMode` wieder zu finden.
 
 **WICHTIG:**
 _Hinweis 1_: Der Pfad zum Schreiben muss ggf. manuell einmalig in iobroker als neues Objekt angelegt werden, da openWB die `/set/`-Topics nicht selbst published sondern nur liest.<br>
