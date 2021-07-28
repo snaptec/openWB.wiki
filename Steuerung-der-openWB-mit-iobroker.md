@@ -50,3 +50,5 @@ Also wenn ich nun den Charge Mode z.B. auf `Nur PV` einstellen möchte, dann sch
 **WICHTIG:**
 _Hinweis 1_: Der Pfad zum Schreiben muss ggf. manuell einmalig in iobroker als neues Objekt angelegt werden, da openWB die `/set/`-Topics nicht selbst published sondern nur liest.<br>
 _Hinweis 2_: Nach dem Schreiben des Wertes wird dieser "übertragen" und direkt danach als Wert in dem Pfad gelöscht.
+
+Für die Steuerung der openWB aus iobroker/ vis heraus sind einige Blockly Skripte notwendig. Aktuell funktioniert nur ein Teil der mqtt /set topics. Daher ist es aktuell schwierig hier fertige Infos bereit zu stellen. 
