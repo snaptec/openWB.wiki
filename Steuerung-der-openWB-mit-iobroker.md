@@ -25,11 +25,13 @@ Beispiel-Konfiguration:
 
 Unter den MQTT Einstellungen in der Instanz sind die beiden Punkte `Nur bei Änderungen publizieren` & `Eigene States beim Verbinden publizieren` aktiv gesetzt.
 
-**<mqtt adapter mqtt einstellungen screenshot>**
-
 Damit besteht die Verbindung und die Daten von openWB werden im iobroker unter Objekte aufgeführt.
 
 _Hinweis_: es kann vorkommen, dass der mqtt Adapter nicht auf Status grün geht. So lange der Verbindungstest aber erfolgreich ist, ist das nach aktuellem Wissensstand kein Problem
+
+Nun auf "Objekte" wechseln, u.a. sollten folgende Ordner und Datenpunkte erstellt worden sein:<b>
+![](https://user-images.githubusercontent.com/65028008/127338180-32b3c145-fc96-4f8b-ab21-ff361e56ecb3.PNG)
+
 
 ### b) Daten lesen (und damit auch der Rückkanal von gesendeten Änderungen)
 Alles außer der Pfad `/openWB/set` bildet den Stand der Einstellungen und der aktuellen Daten aus der openWB ab. D.h. `set` wird nur zum Schreiben der Werte benutzt, alle anderen zum Abrufen des Status.
