@@ -6,8 +6,8 @@ Der SDM 630 kommt im [PV-Kit](https://github.com/snaptec/openWB/wiki/EVU--und-PV
 Die Grundvoreinstellungen des SDM 120 werden per Taste im Menü des SDM vorgenommen. Dazu im Menü Taste lang drücken, zuerst die entspr. Modbus- ID `id xxx` einstellen, dann Baudrate auf `b 9600` stellen und Parity `Prty n (none)` belassen oder auswählen. Die Übernahme der Einstellungen erfolgt automatisch nach kurzer Wartezeit.<br>
 Zur Einbindung des SDM 120 in die openWB-PV-Module gibt es aktuell zwei Möglichkeiten:
 
-### 1. 1x SDM 120 in Kombination mit EVU- Kit
-Dafür wird der SDM 120 auf Baudrate `9600`, die Modbus-ID `XXX` und Parity `n (none)` eingestellt.<br>
+### 1. 1x SDM 120 in Kombination mit EVU- und PV-Kit
+Dafür wird der SDM 120 auf Baudrate `9600`, die Modbus-ID `116` und Parity `n (none)` eingestellt.<br>
 Im PV1- oder PV2-Modul wird die Auswahl `Zähler an openWB EVU Kit` ausgewählt und gespeichert.<br>
 Der SDM 120 ist damit fertig konfiguriert und in openWB einsatzfähig.
 
