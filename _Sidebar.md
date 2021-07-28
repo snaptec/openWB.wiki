@@ -29,11 +29,12 @@
   <li><a href=https://github.com/snaptec/openWB/wiki/RFID>RFID</a></li>
 </ul>
 
-<h3>Allgemeines</h3>
+<h3>Sonstiges</h3>
 <ul>
   <li><a href=https://github.com/snaptec/openWB/wiki/PV-Überschussladen>PV-Überschussladen</a></li>
   <li><a href=https://github.com/snaptec/openWB/wiki/Tutorials-und-Beispiele>Tutorials und Beispiele</a></li>
   <li><a href=https://github.com/snaptec/openWB/wiki/openWB-%22App%22>openWB “App”</a></li>
   <li><a href=https://github.com/snaptec/openWB/wiki/Fernzugriff>Fernzugriff</a></li>
   <li><a href=https://github.com/snaptec/openWB/wiki/Abkürzungen-bei-openWB>Abkürzungen bei openWB</a></li>
+  <li><a href=https://github.com/snaptec/openWB/wiki/Steuerung-der-openWB-mit-iobroker>Steuerung der openWB mit iobroker</a></li>
 </ul>
