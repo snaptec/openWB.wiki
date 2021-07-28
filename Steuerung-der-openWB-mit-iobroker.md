@@ -15,7 +15,7 @@ Um die openWB steuern zu können kann das [MQTT-Protokoll](https://mqtt.org/) ve
 Auf der openWB Seite muss **keine MQTT Brücke** zusätzlich eingerichtet werden, da iobroker nur aus dem Heimnetz auf openWB zugreift.<br>
 Auf der iobroker Seite muss nur der Adapter `MQTT Broker/Client` verwendet werden, deren Instanz dann als `Client/Subscriber` plus `IP-Adresse der openWB` und dem Port `1883` als Verbindungsparameter eingerichtet wird.
 
-Folgender Adapter sollte genutzt werden:
+Folgender Adapter sollte genutzt werden:<br>
 ![MQTT Adapter](https://user-images.githubusercontent.com/65028008/127337306-d62b2847-80c9-4d1a-9e99-ef83592beb79.PNG)
 
 Beispiel-Konfiguration:
