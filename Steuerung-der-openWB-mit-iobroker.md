@@ -36,6 +36,8 @@ Nun auf "Objekte" wechseln, u.a. sollten folgende Ordner und Datenpunkte erstell
 ### b) Daten lesen (und damit auch der Rückkanal von gesendeten Änderungen)
 Alles außer der Pfad `/openWB/set` bildet den Stand der Einstellungen und der aktuellen Daten aus der openWB ab. D.h. `set` wird nur zum Schreiben der Werte benutzt, alle anderen zum Abrufen des Status.
 
+Eine Erklärung zu den verschiedenen Werten ist hier gelistet: [MQTT Thread](https://openwb.de/forum/viewtopic.php?t=577)
+
 ### c) Daten schreiben
 Je nach was man der Wallbox übergeben möchte, bedarf es eine entsprechende Ansprechadresse (= MQTT-Topic).<br>
 Z.B. Für Änderung des Ladestatus<br>
