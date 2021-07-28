@@ -12,7 +12,6 @@ Im Webinterface des Adapters sind die Einstellungen lt. der folgenden  Screensho
 <img src="https://user-images.githubusercontent.com/74502558/124283388-246c3200-db4c-11eb-90df-e4c05efa8c13.png" alt="Screen 2" width="500x">
 <img src="https://user-images.githubusercontent.com/74502558/124283372-21714180-db4c-11eb-84ba-549e607a00de.png" alt="Screen 3" width="500x"><br>
 <br>
-<img src="https://user-images.githubusercontent.com/74502558/127299738-fe46aa95-f173-43f5-b714-8a9cbd2e9f17.PNG" alt="Anschlussplan" width="500x">
 
 ## Netzteil
 Zur Spannungsversorgung des Modbus-Netzwerk-Adapters EE 11 wird das [5V- Netzteil als Reiheneinbaugerät für den Verteilerschrank](https://openwb.de/shop/?product=netzteil-5v) aus dem openWB-Shop benötigt.
