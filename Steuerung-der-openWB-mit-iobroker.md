@@ -75,3 +75,37 @@ Ich habe für mich noch ein paar Datenpunkte mit entsprechenden Texten gesetzt:
 Die Datenpunkte sind in folgender JSON exportiert:
 [0_userdata.0.EigeneDatenpunkte.openWB.zip](https://github.com/snaptec/openWB/files/6912358/0_userdata.0.EigeneDatenpunkte.openWB.zip)
 
+Die Datenpunkte könnt ihr mit Hilfe der Import Funktion von iobroker importieren (unzip, dann JSON Datei importieren):
+![2](https://user-images.githubusercontent.com/65028008/127764659-5f6165de-b813-4a53-9cd6-4de0cb4df8b0.PNG)
+
+Als Nächstes legt ihr ein neues Blockly Skript an und importiert folgendes (unzip, dann XML importieren):
+[openwbLademodi.zip](https://github.com/snaptec/openWB/files/6912366/openwbLademodi.zip)
+
+Das Ganze sollte dann ca. so aussehen:
+
+![3](https://user-images.githubusercontent.com/65028008/127764691-d6de7b46-1b16-40b8-a4c6-ea87c0078502.PNG)
+
+Es gibt zwei Fälle:
+1. Jemand steuert über das openWB Interface, dann muss VIS das mit bekommen
+2. Jemand steuert über VIS 
+
+Das Ganze ist entsprechend kommentiert. Falls gewünscht können die Text-Datenpunkte (z.B: 0_userdata.0.EigeneDatenpunkte.openWB.AutoEingestecktStatusText) für ein nächtliches/ morgentliches Telegram/ Pushover Push benutzt werden, um sich selbst über den Status zu informieren. Ich habe mir mit der Zeit einiges zusammen gebaut, so dass ich morgens eine Infos über Haus, Wetter etc. erhalte. 
+
+Nun fehlt nur noch der View in Vis, welcher die Werte unter 0_userdata.0.EigeneDatenpunkte.openWB* setzt, so dass das Blockly einen set Befehl an das mqtt topic schicken kann.
+
+Bei mir läuft ein Samsung Galaxy Tab. Der View muss entsprechend eurem Design, Größe etc angepasst werden oder ihr kopiert einfach nur die Widgets.
+
+[openWB VIS view.zip](https://github.com/snaptec/openWB/files/6912372/openWB.VIS.view.zip)
+
+Der View sieht aktuell wie folgt aus:
+![4](https://user-images.githubusercontent.com/65028008/127764767-77c8528a-0eb5-42d4-a1d1-6f79a2ed1dd8.PNG)
+
+Beim Klick/ Tippen auf die Wallbox wird diese aktiviert/ deaktiviert. Danach sind die Lademodi vorhanden. Wird der Ladepunkt deaktiviert, wird der Lademodus auf Stop gesetzt und sämtliche Werte (kWh/ SoC Laden wenns mal geht) genullt.
+
+Die Submodi werden je nach Wahl gezeigt oder verborgen.
+![5](https://user-images.githubusercontent.com/65028008/127764823-6c2cdcf0-bacd-4fe2-b67d-f7c02092009d.PNG)
+
+Ich hoffe es funktioniert bei euch - viel Spaß damit. 
+
+
+
