@@ -48,6 +48,7 @@ Also wenn ich nun den Charge Mode z.B. auf `Nur PV` einstellen möchte, dann sch
 _Hinweis 1_: Der Pfad zum Schreiben muss ggf. manuell einmalig in iobroker als neues Objekt angelegt werden, da openWB die `/set/`-Topics nicht selbst published sondern nur liest.<br>
 _Hinweis 2_: Nach dem Schreiben des Wertes wird dieser "übertragen" und direkt danach als Wert in dem Pfad gelöscht.
 
+# VIS
 ## Beispiele für interessante Daten zum Lesen für vis
 Nachdem die Verbindung steht, können verschiedenste Werte aus mqtt.0.[...] ausgelesen werden. Ggf. heißt die Instanz bei euch mqtt.1, falls Ihr mehrere mqtt Instanzen habt. Interessante Werte sind z.B.
 
@@ -61,4 +62,5 @@ Nachdem die Verbindung steht, können verschiedenste Werte aus mqtt.0.[...] ausg
 8. mqtt.0.openWB.lp.1.kWhChargedSincePlugged - geladen seit eingesteckt etc.
 
 GGf. sind noch weitere Werte aus get/SmartHome etc. interessant.
+
 
