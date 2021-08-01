@@ -1,6 +1,3 @@
-_Text u.a. von [skyflying](https://openwb.de/forum/memberlist.php?mode=viewprofile&u=2895)_<br>
-
-
 ## Was wird hierfür benötigt?
 - openWB mit mind. Software Stand 1.9.244 (siehe [hier](https://openwb.de/forum/viewtopic.php?f=3&t=3547))
 - [iobroker](https://github.com/ioBroker/ioBroker)
@@ -51,4 +48,17 @@ Also wenn ich nun den Charge Mode z.B. auf `Nur PV` einstellen möchte, dann sch
 _Hinweis 1_: Der Pfad zum Schreiben muss ggf. manuell einmalig in iobroker als neues Objekt angelegt werden, da openWB die `/set/`-Topics nicht selbst published sondern nur liest.<br>
 _Hinweis 2_: Nach dem Schreiben des Wertes wird dieser "übertragen" und direkt danach als Wert in dem Pfad gelöscht.
 
-Für die Steuerung der openWB aus iobroker/ vis heraus sind einige Blockly Skripte notwendig. Aktuell funktioniert nur ein Teil der mqtt /set topics. Daher ist es aktuell schwierig hier fertige Infos bereit zu stellen. 
+## Beispiele für interessante Daten zum Lesen für vis
+Nachdem die Verbindung steht, können verschiedenste Werte aus mqtt.0.[...] ausgelesen werden. Ggf. heißt die Instanz bei euch mqtt.1, falls Ihr mehrere mqtt Instanzen habt. Interessante Werte sind z.B.
+
+1. mqtt.0.openWB.lp.1.ChargePointEnabled - Ladepunkt de/aktiviert
+2. mqtt.0.openWB.global.ChargeMode - aktueller Lademodus
+3. mqtt.0.openWB.config.get.pv.chargeSubmode - aktueller Sub Lademodus (Aus, kWh, SoC Laden)
+4. mqtt.0.openWB.lp.1.boolPlugStat - Auto eingesteckt/ nicht eingesteckt
+5. mqtt.0.openWB.lp.1.ChargeStatus - lädt/ lädt nicht
+6. mqtt.0.openWB.lp.1.%Soc - SoC des Autos (falls SoC Modul konfiguriert)
+7. mqtt.0.openWB.lp.1.kWhActualCharged - aktuell geladen
+8. mqtt.0.openWB.lp.1.kWhChargedSincePlugged - geladen seit eingesteckt etc.
+
+GGf. sind noch weitere Werte aus get/SmartHome etc. interessant.
+
