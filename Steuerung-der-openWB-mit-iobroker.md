@@ -61,7 +61,7 @@ Nachdem die Verbindung steht, können verschiedenste Werte aus mqtt.0.[...] ausg
 7. mqtt.0.openWB.lp.1.kWhActualCharged - aktuell geladen
 8. mqtt.0.openWB.lp.1.kWhChargedSincePlugged - geladen seit eingesteckt etc.
 
-GGf. sind noch weitere Werte aus get/SmartHome etc. interessant.
+GGf. sind noch weitere Werte aus get/SmartHome etc. interessant. Eine Liste mit Erklärung gibt es [hier](https://openwb.de/forum/viewtopic.php?t=577) im Forumsbeitrag. 
 
 ## Steuern der openWB via mqtt
 
