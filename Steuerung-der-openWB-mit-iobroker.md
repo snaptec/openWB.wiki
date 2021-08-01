@@ -81,6 +81,8 @@ Die Datenpunkte könnt ihr mit Hilfe der Import Funktion von iobroker importiere
 Als Nächstes legt ihr ein neues Blockly Skript an und importiert folgendes (unzip, dann XML importieren):
 [openwbLademodi.zip](https://github.com/snaptec/openWB/files/6912366/openwbLademodi.zip)
 
+**Vergesst nicht, das Blockly zu aktivieren!**
+
 Das Ganze sollte dann ca. so aussehen:
 
 ![3](https://user-images.githubusercontent.com/65028008/127764691-d6de7b46-1b16-40b8-a4c6-ea87c0078502.PNG)
