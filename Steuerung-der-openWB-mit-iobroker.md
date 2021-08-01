@@ -73,5 +73,5 @@ Ich habe für mich noch ein paar Datenpunkte mit entsprechenden Texten gesetzt:
 ![1](https://user-images.githubusercontent.com/65028008/127764590-4ceec759-bd35-497a-a431-3a0c8d1c94e2.PNG)
 
 Die Datenpunkte sind in folgender JSON exportiert:
-https://github.com/snaptec/openWB/files/6912352
+[0_userdata.0.EigeneDatenpunkte.openWB.zip](https://github.com/snaptec/openWB/files/6912358/0_userdata.0.EigeneDatenpunkte.openWB.zip)
 
