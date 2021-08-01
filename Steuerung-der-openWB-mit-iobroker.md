@@ -107,7 +107,7 @@ Beim Klick/ Tippen auf die Wallbox wird diese aktiviert/ deaktiviert. Danach sin
 Die Submodi werden je nach Wahl gezeigt oder verborgen.
 ![5](https://user-images.githubusercontent.com/65028008/127764823-6c2cdcf0-bacd-4fe2-b67d-f7c02092009d.PNG)
 
-Ich hoffe es funktioniert bei euch - viel Spaß damit. 
+Das Design gefällt mir noch nicht 100%, unser E-Auto ist aber noch nicht da und ich hatte noch keine Zeit was schickeres zu finden. Ich hoffe es funktioniert bei euch - viel Spaß damit. 
 
 
 
