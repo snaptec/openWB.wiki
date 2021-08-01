@@ -104,7 +104,8 @@ Der View sieht aktuell wie folgt aus:
 
 Beim Klick/ Tippen auf die Wallbox wird diese aktiviert/ deaktiviert. Danach sind die Lademodi vorhanden. Wird der Ladepunkt deaktiviert, wird der Lademodus auf Stop gesetzt und sämtliche Werte (kWh/ SoC Laden wenns mal geht) genullt.
 
-Die Submodi werden je nach Wahl gezeigt oder verborgen.
+Die Submodi werden je nach Wahl gezeigt oder verborgen. Wie schon weiter oben geschrieben, funktioniert das Setzen des Sub-Lademodus (kWh Laden/ SoC Laden und Reset) noch nicht, da mir kein set topic bekannt ist, dass den Subchargemode setzt. M.E. kaufen aber sicher die meisten die openWB, um PV only oder Min+PV zu laden. Daher sollte ein Sofortladen wohl eher seltener vorkommen.
+
 ![5](https://user-images.githubusercontent.com/65028008/127764823-6c2cdcf0-bacd-4fe2-b67d-f7c02092009d.PNG)
 
 Das Design gefällt mir noch nicht 100%, unser E-Auto ist aber noch nicht da und ich hatte noch keine Zeit was schickeres zu finden. Ich hoffe es funktioniert bei euch - viel Spaß damit. 
