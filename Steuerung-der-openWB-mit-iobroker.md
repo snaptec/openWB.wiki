@@ -63,4 +63,15 @@ Nachdem die Verbindung steht, können verschiedenste Werte aus mqtt.0.[...] ausg
 
 GGf. sind noch weitere Werte aus get/SmartHome etc. interessant.
 
+## Steuern der openWB via mqtt
+
+Aktuell ist es möglich, die Wallbox bzw. den/ die Ladepunkt(e) zu aktivieren oder deaktivieren. Zudem ist es möglich den Lademodus zu setzen (Sofortladen, Min+PV, PV, Stop, Standby). Ich habe leider noch nicht heraus gefunden, wie Sofortladen (SubchargeMode) erfolgreich gesetzt werden kann.
+
+Zum Steuern der openWB werden in 0_userdata.0 ein paar Datenpunkte benötigt. Die Logik ist so aufgebaut, dass die Vis den eigenen Datenpunkt steuert, ein Blockly diese Datenpunkte auf Änderungen überwacht und entsprechend an mqtt weiter gibt.
+
+Ich habe für mich noch ein paar Datenpunkte mit entsprechenden Texten gesetzt:
+![1](https://user-images.githubusercontent.com/65028008/127764590-4ceec759-bd35-497a-a431-3a0c8d1c94e2.PNG)
+
+Die Datenpunkte sind in folgender JSON exportiert:
+https://github.com/snaptec/openWB/files/6912352
 
