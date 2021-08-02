@@ -36,5 +36,5 @@
   <li><a href=https://github.com/snaptec/openWB/wiki/openWB-%22App%22>openWB “App”</a></li>
   <li><a href=https://github.com/snaptec/openWB/wiki/Fernzugriff>Fernzugriff</a></li>
   <li><a href=https://github.com/snaptec/openWB/wiki/Abkürzungen-bei-openWB>Abkürzungen bei openWB</a></li>
-  <li><a href=https://github.com/snaptec/openWB/wiki/Steuerung-der-openWB-mit-iobroker-&-vis</a></li>
+  <li><a href=https://github.com/snaptec/openWB/wiki/Steuerung-der-openWB-mit-iobroker-&-vis>Steuerung der openWB mit iobroker & vis</a></li>
 </ul>
