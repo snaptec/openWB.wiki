@@ -22,6 +22,9 @@ Beispiel-Konfiguration:
 
 Unter den MQTT Einstellungen in der Instanz sind die beiden Punkte `Nur bei Änderungen publizieren` & `Eigene States beim Verbinden publizieren` aktiv gesetzt.
 
+**Achtung!!** Wenn die MQTT-Adapter-Instanz nicht die erste ist (0), dann muss unter Einstellungen bei `Maske zum Bekanntgeben eigener States` die Instanz-Nummer entsprechend angepasst werden. Sonst wird ein Schreiben der Daten zu openWB nicht funktionieren!
+
+
 Damit besteht die Verbindung und die Daten von openWB werden im iobroker unter Objekte aufgeführt.
 
 _Hinweis_: es kann vorkommen, dass der mqtt Adapter nicht auf Status grün geht. So lange der Verbindungstest aber erfolgreich ist, ist das nach aktuellem Wissensstand kein Problem
