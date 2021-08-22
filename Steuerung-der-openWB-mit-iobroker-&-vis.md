@@ -2,7 +2,7 @@
 - openWB mit mind. Software Stand 1.9.244 (siehe [hier](https://openwb.de/forum/viewtopic.php?f=3&t=3547))
 - [iobroker](https://github.com/ioBroker/ioBroker)
   - mqtt client/server Adapter
-  - eine Visualisierung basierend auf iobroker, um die Steuerung zu realisieren
+  - eine Visualisierung basierend auf iobroker, um die Steuerung zu realisieren (hier werden die icontwo Icons benötigt)
   - ein paar Blockly Skripte
 
 ## Vorgehen
@@ -48,7 +48,7 @@ Pfad: ~~openWB/set/lp/1/ChargeMode~~ `openWB/global/ChargeMode`
 
 Der Wert: Werte die eingestellt werden können( 0 = Sofort Laden (Direct), 1 = Min und PV, 2 = Nur PV, 3 = Stop, 4 = Standby) - Achtung: Das Webinterface hat ggf. eine andere Reihenfolge!
 
-Also wenn ich nun den Charge Mode z.B. auf `Nur PV` einstellen möchte, dann schreibe ich "manuell" in den Pfad ~~openWB/set/lp/1/ChargeMode~~ `openWB/global/ChargeMode` den Wert: `2` und sende ihn ab. Ob das nun übertragen wurde und angekommen ist, ist in diesem Fall bei mir (da ich nur einen Ladepunkt habe) unter: `openWB/global/ChargeMode` wieder zu finden.
+Also wenn nun der Charge Mode z.B. auf `Nur PV` eingestellt werden soll, dann wird "manuell" in den Pfad ~~openWB/set/lp/1/ChargeMode~~ `openWB/global/ChargeMode` den Wert: `2` geschrieben. Ob das nun übertragen wurde und angekommen ist, ist in diesem Fall bei mir (da ich nur einen Ladepunkt habe) unter: `openWB/global/ChargeMode` wieder zu finden.
 
 **WICHTIG:**<br>
 _Hinweis 1_: Der Pfad zum Schreiben muss ggf. manuell einmalig in iobroker als neues Objekt angelegt werden, da openWB die `/set/`-Topics nicht selbst published sondern nur liest.<br>
@@ -73,7 +73,7 @@ GGf. sind noch weitere Werte aus get/SmartHome etc. interessant. Eine Liste mit 
 
 Die Wallbox kann komplett über MQTT gesteuert werden.
 
-Zum Steuern der openWB werden in 0_userdata.0 ein paar Datenpunkte benötigt. Die Logik ist so aufgebaut, dass die Vis den eigenen Datenpunkt steuert, ein Blockly diese Datenpunkte auf Änderungen überwacht und entsprechend an mqtt weiter gibt. Dies ist notwendig, da vis soweit bekannt es nicht ermöglicht, eine Funktion im Blockly mit Übergabeparameter aufrufen zu können. Somit wird über vis ein eigener Datenpunkt gesteuert welche v
+Zum Steuern der openWB für diese Lösung werden in 0_userdata.0 ein paar Datenpunkte benötigt. Die Logik ist so aufgebaut, dass die Vis den eigenen Datenpunkt steuert, ein Blockly diese Datenpunkte auf Änderungen überwacht und entsprechend an mqtt weiter gibt. Dies ist notwendig, da vis soweit bekannt es nicht ermöglicht, eine Funktion im Blockly mit Übergabeparameter aufrufen zu können. Somit wird über vis ein eigener Datenpunkt gesteuert welche vom Blockly überwacht wird (und daraus Aktionen abgeleitet werden).
 
 Ich habe für mich noch ein paar Datenpunkte mit entsprechenden Texten gesetzt:
 ![1](https://user-images.githubusercontent.com/65028008/127764590-4ceec759-bd35-497a-a431-3a0c8d1c94e2.PNG)
@@ -87,7 +87,6 @@ Die Datenpunkte könnt ihr mit Hilfe der Import Funktion von iobroker importiere
 
 Als Nächstes legt ihr ein neues Blockly Skript an und importiert folgendes (XML importieren):
 [openwb lademodi v2.txt](https://github.com/snaptec/openWB/files/7027334/openwb.lademodi.v2.txt)
-
 
 **Vergesst nicht, das Blockly zu aktivieren!**
 
@@ -113,8 +112,6 @@ Der View sieht aktuell wie folgt aus:
 Beim Klick/ Tippen auf die Wallbox wird diese aktiviert/ deaktiviert. Danach sind die Lademodi vorhanden. Wird der Ladepunkt deaktiviert, wird der Lademodus auf Stop gesetzt und sämtliche Werte (kWh/ SoC Laden wenns mal geht) genullt.
 
 Die Submodi werden je nach Wahl gezeigt oder verborgen.
-
-![5](https://user-images.githubusercontent.com/65028008/127764823-6c2cdcf0-bacd-4fe2-b67d-f7c02092009d.PNG)
 
 Das Design gefällt mir noch nicht 100%, unser E-Auto ist aber noch nicht da und ich hatte noch keine Zeit was schickeres zu finden. Ich hoffe es funktioniert bei euch - viel Spaß damit. 
 
