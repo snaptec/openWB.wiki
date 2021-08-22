@@ -8,6 +8,9 @@
 ## Vorgehen
 Um die openWB steuern zu können kann das [MQTT-Protokoll](https://mqtt.org/) verwendet werden. Hiermit lässt sich die openWB auch von iobroker steuern.
 
+## Hinweis
+Das openWB Web Interface steuert ebenfalls die oWB im Hintergrund mit mqtt. Über Status --> mqtt Log lässt sich heraus finden, welches mqtt Topic bei welcher Aktion gesteuert wird. Sollten sich die Topics z.B. wegen Update auf oWB 2.0 ändern, lässt sich dies einfach auslesen.
+
 ### a) Verbindung zwischen openWB & iobroker
 Auf der openWB Seite muss **keine MQTT Brücke** zusätzlich eingerichtet werden, da iobroker nur aus dem Heimnetz auf openWB zugreift.<br>
 Auf der iobroker Seite muss nur der Adapter `MQTT Broker/Client` verwendet werden, deren Instanz dann als `Client/Subscriber` plus `IP-Adresse der openWB` und dem Port `1883` als Verbindungsparameter eingerichtet wird.
@@ -68,21 +71,23 @@ GGf. sind noch weitere Werte aus get/SmartHome etc. interessant. Eine Liste mit 
 
 ## Steuern der openWB via mqtt
 
-Aktuell ist es möglich, die Wallbox bzw. den/ die Ladepunkt(e) zu aktivieren oder deaktivieren. Zudem ist es möglich den Lademodus zu setzen (Sofortladen, Min+PV, PV, Stop, Standby). Ich habe leider noch nicht heraus gefunden, wie Sofortladen (SubchargeMode) erfolgreich gesetzt werden kann.
+Die Wallbox kann komplett über MQTT gesteuert werden.
 
-Zum Steuern der openWB werden in 0_userdata.0 ein paar Datenpunkte benötigt. Die Logik ist so aufgebaut, dass die Vis den eigenen Datenpunkt steuert, ein Blockly diese Datenpunkte auf Änderungen überwacht und entsprechend an mqtt weiter gibt.
+Zum Steuern der openWB werden in 0_userdata.0 ein paar Datenpunkte benötigt. Die Logik ist so aufgebaut, dass die Vis den eigenen Datenpunkt steuert, ein Blockly diese Datenpunkte auf Änderungen überwacht und entsprechend an mqtt weiter gibt. Dies ist notwendig, da vis soweit bekannt es nicht ermöglicht, eine Funktion im Blockly mit Übergabeparameter aufrufen zu können. Somit wird über vis ein eigener Datenpunkt gesteuert welche v
 
 Ich habe für mich noch ein paar Datenpunkte mit entsprechenden Texten gesetzt:
 ![1](https://user-images.githubusercontent.com/65028008/127764590-4ceec759-bd35-497a-a431-3a0c8d1c94e2.PNG)
 
 Die Datenpunkte sind in folgender JSON exportiert:
-[0_userdata.0.EigeneDatenpunkte.openWB.zip](https://github.com/snaptec/openWB/files/6912358/0_userdata.0.EigeneDatenpunkte.openWB.zip)
+[0_userdata.0.EigeneDatenpunkte.openWB.txt](https://github.com/snaptec/openWB/files/7027333/0_userdata.0.EigeneDatenpunkte.openWB.txt)
+(die Text Datei in .json umbenennen.
 
 Die Datenpunkte könnt ihr mit Hilfe der Import Funktion von iobroker importieren (unzip, dann JSON Datei importieren):
 ![2](https://user-images.githubusercontent.com/65028008/127764659-5f6165de-b813-4a53-9cd6-4de0cb4df8b0.PNG)
 
-Als Nächstes legt ihr ein neues Blockly Skript an und importiert folgendes (unzip, dann XML importieren):
-[openwbLademodi.zip](https://github.com/snaptec/openWB/files/6912366/openwbLademodi.zip)
+Als Nächstes legt ihr ein neues Blockly Skript an und importiert folgendes (XML importieren):
+[openwb lademodi v2.txt](https://github.com/snaptec/openWB/files/7027334/openwb.lademodi.v2.txt)
+
 
 **Vergesst nicht, das Blockly zu aktivieren!**
 
@@ -100,14 +105,14 @@ Nun fehlt nur noch der View in Vis, welcher die Werte unter 0_userdata.0.EigeneD
 
 Bei mir läuft ein Samsung Galaxy Tab. Der View muss entsprechend eurem Design, Größe etc angepasst werden oder ihr kopiert einfach nur die Widgets.
 
-[openWB VIS view.zip](https://github.com/snaptec/openWB/files/6912372/openWB.VIS.view.zip)
+[vis view owb.txt](https://github.com/snaptec/openWB/files/7027336/vis.view.owb.txt)
 
 Der View sieht aktuell wie folgt aus:
-![4](https://user-images.githubusercontent.com/65028008/127764767-77c8528a-0eb5-42d4-a1d1-6f79a2ed1dd8.PNG)
+![1](https://user-images.githubusercontent.com/65028008/130355590-7bf7483a-cd59-43ba-bcfe-374310285a8a.PNG)
 
 Beim Klick/ Tippen auf die Wallbox wird diese aktiviert/ deaktiviert. Danach sind die Lademodi vorhanden. Wird der Ladepunkt deaktiviert, wird der Lademodus auf Stop gesetzt und sämtliche Werte (kWh/ SoC Laden wenns mal geht) genullt.
 
-Die Submodi werden je nach Wahl gezeigt oder verborgen. Wie schon weiter oben geschrieben, funktioniert das Setzen des Sub-Lademodus (kWh Laden/ SoC Laden und Reset) noch nicht, da mir kein set topic bekannt ist, dass den Subchargemode setzt. M.E. kaufen aber sicher die meisten die openWB, um PV only oder Min+PV zu laden. Daher sollte ein Sofortladen wohl eher seltener vorkommen.
+Die Submodi werden je nach Wahl gezeigt oder verborgen.
 
 ![5](https://user-images.githubusercontent.com/65028008/127764823-6c2cdcf0-bacd-4fe2-b67d-f7c02092009d.PNG)
 
