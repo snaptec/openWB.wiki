@@ -109,7 +109,7 @@ Bei mir läuft ein Samsung Galaxy Tab. Der View muss entsprechend eurem Design, 
 Der View sieht aktuell wie folgt aus:
 ![1](https://user-images.githubusercontent.com/65028008/130355590-7bf7483a-cd59-43ba-bcfe-374310285a8a.PNG)
 
-Beim Klick/ Tippen auf die Wallbox wird diese aktiviert/ deaktiviert. Danach sind die Lademodi vorhanden. Wird der Ladepunkt deaktiviert, wird der Lademodus auf Stop gesetzt und sämtliche Werte (kWh/ SoC Laden wenns mal geht) genullt.
+Beim Klick/ Tippen auf die Wallbox wird diese aktiviert/ deaktiviert. Danach sind die Lademodi vorhanden. Wird der Ladepunkt deaktiviert, wird der Lademodus auf Stop gesetzt und sämtliche Werte genullt.
 
 Die Submodi werden je nach Wahl gezeigt oder verborgen.
 
