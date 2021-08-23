@@ -35,6 +35,12 @@
         <li><a href=https://github.com/snaptec/openWB/wiki/Einrichtung-eines-Shellys>Shelly</a></li>
       </ul>
     <li><b>Funktionen</b></li>
+      <ul>
+        <li><a href=https://github.com/snaptec/openWB/wiki/Nutzung-PV-%C3%9Cberschuss>Nutzung PV-Überschuss</a></li>
+        <li><a href=https://github.com/snaptec/openWB/wiki/Einschaltdauer>Einschaltdauer</a></li>
+        <li><a href=https://github.com/snaptec/openWB/wiki/Start-um>Start um</a></li>
+        <li><a href=https://github.com/snaptec/openWB/wiki/Anlauferkennung</a></li>
+      </ul>
   </ul>
   <li><a href=https://github.com/snaptec/openWB/wiki/Fahrzeugspezifische-Konfigurationen>Fahrzeugspezifische Konfigurationen</a></li>
   <li><a href=https://github.com/snaptec/openWB/wiki/RFID>RFID</a></li>
