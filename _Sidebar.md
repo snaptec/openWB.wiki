@@ -29,6 +29,13 @@
     <li><a href=https://github.com/snaptec/openWB/wiki/Einstellung:-Geschwindigkeit-Regelintervall>Geschwindigkeit-Regelintervall</a></li>
   </ul>
   <li><a href=https://github.com/snaptec/openWB/wiki/Smarthome>Smarthome</a></li>
+  <ul>
+    <li><b>Geräte</b></li>
+      <ul>
+        <li><a href=https://github.com/snaptec/openWB/wiki/Einrichtung-eines-Shellys>Shelly</a></li>
+      </ul>
+    <li><b>Funktionen</b></li>
+  </ul>
   <li><a href=https://github.com/snaptec/openWB/wiki/Fahrzeugspezifische-Konfigurationen>Fahrzeugspezifische Konfigurationen</a></li>
   <li><a href=https://github.com/snaptec/openWB/wiki/RFID>RFID</a></li>
 </ul>
