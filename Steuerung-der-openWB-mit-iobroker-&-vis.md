@@ -70,7 +70,9 @@ Nachdem die Verbindung steht, können verschiedenste Werte aus mqtt.0.[...] ausg
 GGf. sind noch weitere Werte aus get/SmartHome etc. interessant. Eine Liste mit Erklärung gibt es [hier](https://openwb.de/forum/viewtopic.php?t=577) im Forumsbeitrag. 
 
 ## set Topics zum Steuern der Lademodi etc. via mqtt
-* openWB aktivieren/ deaktivieren: openWB/set/lp_1_/ChargePointEnabled (je nach Anzahl nummer anpassen)
+Hinweis: wird im set Topic eine Wallbox als Nummer angesprochen, muss hier natürlich die richtige gewählt werden (sollte man mehrere openWBs sein eigen nennen)
+
+* openWB aktivieren/ deaktivieren: openWB/set/lp1/ChargePointEnabled 
 * Lademodus wählen: openWB/global/ChargeMode (0 = Sofort Laden (Direct), 1 = Min und PV, 2 = Nur PV, 3 = Stop, 4 = Standby) - lt Doku eigentlich /set/ChargeMode, geht aber nicht
 * Sofortladen Submode setzen: openWB/config/set/sofort/lp/1/chargeLimitation (0 = Aus, 1= kWh Laden, 2= SoC Laden)
 * Sofortladen kWh Laden Anzahl kWh setzen: openWB/config/set/sofort/lp/1/energyToCharge
