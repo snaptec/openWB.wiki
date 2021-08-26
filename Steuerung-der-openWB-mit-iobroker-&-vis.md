@@ -62,25 +62,25 @@ Nachdem die Verbindung steht, können verschiedenste Werte aus mqtt.0.[...] ausg
 
 1. `mqtt.0.openWB.lp.1.ChargePointEnabled` - Ladepunkt de/aktiviert
 2. `mqtt.0.openWB.global.ChargeMode` - aktueller Lademodus
-3. mqtt.0.openWB.config.get.pv.chargeSubmode - aktueller Sub Lademodus (Aus, kWh, SoC Laden)
-4. mqtt.0.openWB.lp.1.boolPlugStat - Auto eingesteckt/ nicht eingesteckt
-5. mqtt.0.openWB.lp.1.ChargeStatus - lädt/ lädt nicht
-6. mqtt.0.openWB.lp.1.%Soc - SoC des Autos (falls SoC Modul konfiguriert)
-7. mqtt.0.openWB.lp.1.kWhActualCharged - aktuell geladen
-8. mqtt.0.openWB.lp.1.kWhChargedSincePlugged - geladen seit eingesteckt etc.
+3. `mqtt.0.openWB.config.get.pv.chargeSubmode` - aktueller Sub Lademodus (Aus, kWh, SoC Laden)
+4. `mqtt.0.openWB.lp.1.boolPlugStat` - Auto eingesteckt/ nicht eingesteckt
+5. `mqtt.0.openWB.lp.1.ChargeStatus` - lädt/ lädt nicht
+6. `mqtt.0.openWB.lp.1.%Soc` - SoC des Autos (falls SoC Modul konfiguriert)
+7. `mqtt.0.openWB.lp.1.kWhActualCharged`- aktuell geladen
+8. `mqtt.0.openWB.lp.1.kWhChargedSincePlugged` - geladen seit eingesteckt etc.
 
 GGf. sind noch weitere Werte aus get/SmartHome etc. interessant. Eine Liste mit Erklärung gibt es [hier](https://openwb.de/forum/viewtopic.php?t=577) im Forumsbeitrag. 
 
 ## set Topics zum Steuern der Lademodi etc. via mqtt
 Hinweis: wird im set Topic eine Wallbox als Nummer angesprochen, muss hier natürlich die richtige gewählt werden (sollte man mehrere openWBs sein eigen nennen)
 
-* openWB aktivieren/ deaktivieren: openWB/set/lp1/ChargePointEnabled 
-* Lademodus wählen: openWB/global/ChargeMode (0 = Sofort Laden (Direct), 1 = Min und PV, 2 = Nur PV, 3 = Stop, 4 = Standby) - lt Doku eigentlich /set/ChargeMode, geht aber nicht
-* Sofortladen Submode setzen: openWB/config/set/sofort/lp/1/chargeLimitation (0 = Aus, 1= kWh Laden, 2= SoC Laden)
-* Sofortladen kWh Laden Anzahl kWh setzen: openWB/config/set/sofort/lp/1/energyToCharge
-* Sofortladen SoC Ziel in %: openWB/config/set/sofort/lp/1/socToChargeTo
-* Ampère, mit denen geladen werden soll (6-32 bei 22kw, 6-16 bei 11kw WB): openWB/config/set/sofort/lp/1/current
-* Reset Sofortladen: openWB/config/set/sofort/lp/1/resetEnergyToCharge
+* openWB aktivieren/ deaktivieren: `openWB/set/lp1/ChargePointEnabled` 
+* Lademodus wählen: `openWB/global/ChargeMode` (0 = Sofort Laden (Direct), 1 = Min und PV, 2 = Nur PV, 3 = Stop, 4 = Standby) - lt Doku eigentlich `/set/ChargeMode`, geht aber nicht
+* Sofortladen Submode setzen: `openWB/config/set/sofort/lp/1/chargeLimitation` (0 = Aus, 1= kWh Laden, 2= SoC Laden)
+* Sofortladen kWh Laden Anzahl kWh setzen: `openWB/config/set/sofort/lp/1/energyToCharge`
+* Sofortladen SoC Ziel in %: `openWB/config/set/sofort/lp/1/socToChargeTo`
+* Ampère, mit denen geladen werden soll (6-32 bei 22kw, 6-16 bei 11kw WB): `openWB/config/set/sofort/lp/1/current`
+* Reset Sofortladen: `openWB/config/set/sofort/lp/1/resetEnergyToCharge`
 
 ## Steuern der openWB via mqtt
 
