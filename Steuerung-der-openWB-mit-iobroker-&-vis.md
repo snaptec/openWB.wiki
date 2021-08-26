@@ -46,7 +46,7 @@ Je nach was man der Wallbox übergeben möchte, bedarf es eine entsprechende Ans
 Z.B. Für Änderung des Ladestatus<br>
 Pfad: ~~openWB/set/lp/1/ChargeMode~~ `openWB/global/ChargeMode`
 
-Der Wert: Werte die eingestellt werden können( 0 = Sofort Laden (Direct), 1 = Min und PV, 2 = Nur PV, 3 = Stop, 4 = Standby) - Achtung: Das Webinterface hat ggf. eine andere Reihenfolge!
+Der Wert: Werte die eingestellt werden können (0 = Sofort Laden (Direct), 1 = Min und PV, 2 = Nur PV, 3 = Stop, 4 = Standby) - Achtung: Das Webinterface hat ggf. eine andere Reihenfolge!
 
 Also wenn nun der Charge Mode z.B. auf `Nur PV` eingestellt werden soll, dann wird "manuell" in den Pfad ~~openWB/set/lp/1/ChargeMode~~ `openWB/global/ChargeMode` den Wert: `2` geschrieben. Ob das nun übertragen wurde und angekommen ist, ist in diesem Fall bei mir (da ich nur einen Ladepunkt habe) unter: `openWB/global/ChargeMode` wieder zu finden.
 
@@ -68,6 +68,15 @@ Nachdem die Verbindung steht, können verschiedenste Werte aus mqtt.0.[...] ausg
 8. mqtt.0.openWB.lp.1.kWhChargedSincePlugged - geladen seit eingesteckt etc.
 
 GGf. sind noch weitere Werte aus get/SmartHome etc. interessant. Eine Liste mit Erklärung gibt es [hier](https://openwb.de/forum/viewtopic.php?t=577) im Forumsbeitrag. 
+
+## set Topics zum Steuern der Lademodi etc. via mqtt
+* openWB aktivieren/ deaktivieren: openWB/set/lp_1_/ChargePointEnabled (je nach Anzahl nummer anpassen)
+* Lademodus wählen: openWB/global/ChargeMode (0 = Sofort Laden (Direct), 1 = Min und PV, 2 = Nur PV, 3 = Stop, 4 = Standby) - lt Doku eigentlich /set/ChargeMode, geht aber nicht
+* Sofortladen Submode setzen: openWB/config/set/sofort/lp/1/chargeLimitation (0 = Aus, 1= kWh Laden, 2= SoC Laden)
+* Sofortladen kWh Laden Anzahl kWh setzen: openWB/config/set/sofort/lp/1/energyToCharge
+* Sofortladen SoC Ziel in %: openWB/config/set/sofort/lp/1/socToChargeTo
+* Ampère, mit denen geladen werden soll (6-32 bei 22kw, 6-16 bei 11kw WB): openWB/config/set/sofort/lp/1/current
+* Reset Sofortladen: openWB/config/set/sofort/lp/1/resetEnergyToCharge
 
 ## Steuern der openWB via mqtt
 
