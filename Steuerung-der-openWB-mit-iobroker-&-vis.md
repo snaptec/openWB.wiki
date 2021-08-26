@@ -1,3 +1,5 @@
+Diese Wiki Seite beschreibt, wie die openWB über mqtt gesteuert werden kann. Weiter unten werden ein paar set und get topics gelistet, falls die openWB via mqtt über einen anderen Broker gesteuert werden soll.
+
 ## Was wird hierfür benötigt?
 - openWB mit mind. Software Stand 1.9.244 (siehe [hier](https://openwb.de/forum/viewtopic.php?f=3&t=3547))
 - [iobroker](https://github.com/ioBroker/ioBroker)
