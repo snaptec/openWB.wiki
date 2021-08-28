@@ -92,14 +92,16 @@ Ich habe für mich noch ein paar Datenpunkte mit entsprechenden Texten gesetzt:
 ![1](https://user-images.githubusercontent.com/65028008/127764590-4ceec759-bd35-497a-a431-3a0c8d1c94e2.PNG)
 
 Die Datenpunkte sind in folgender JSON exportiert:
-[0_userdata.0.EigeneDatenpunkte.openWB.txt](https://github.com/snaptec/openWB/files/7027333/0_userdata.0.EigeneDatenpunkte.openWB.txt)
+[openWBDatenpunkte.txt](https://github.com/snaptec/openWB/files/7070506/openWBDatenpunkte.txt)
+
 (die Text Datei in .json umbenennen.
 
 Die Datenpunkte könnt ihr mit Hilfe der Import Funktion von iobroker importieren (unzip, dann JSON Datei importieren):
 ![2](https://user-images.githubusercontent.com/65028008/127764659-5f6165de-b813-4a53-9cd6-4de0cb4df8b0.PNG)
 
 Als Nächstes legt ihr ein neues Blockly Skript an und importiert folgendes (XML importieren):
-[openwb lademodi v2.txt](https://github.com/snaptec/openWB/files/7027334/openwb.lademodi.v2.txt)
+[openWBBlockly.txt](https://github.com/snaptec/openWB/files/7070504/openWBBlockly.txt)
+
 
 **Vergesst nicht, das Blockly zu aktivieren!**
 
