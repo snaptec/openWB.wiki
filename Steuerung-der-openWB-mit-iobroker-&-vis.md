@@ -11,7 +11,8 @@ Diese Wiki Seite beschreibt, wie die openWB über mqtt am Beispiel iobroker/ vis
 Um die openWB steuern zu können kann das [MQTT-Protokoll](https://mqtt.org/) verwendet werden. Hiermit lässt sich die openWB auch von iobroker steuern.
 
 Nachfolgend eine Übersicht wie die Lösung realisiert wurde:
-![](![1](https://user-images.githubusercontent.com/65028008/131213988-4bcaedfd-f0f1-48f4-ab4b-0af0f4e4f213.PNG))
+![1](https://user-images.githubusercontent.com/65028008/131213988-4bcaedfd-f0f1-48f4-ab4b-0af0f4e4f213.PNG)
+
 
 ## Hinweis
 Das openWB Web Interface steuert ebenfalls die oWB im Hintergrund mit mqtt. Über Status --> mqtt Log lässt sich heraus finden, welches mqtt Topic bei welcher Aktion gesteuert wird. Sollten sich die Topics z.B. wegen Update auf oWB 2.0 ändern, lässt sich dies einfach auslesen.
