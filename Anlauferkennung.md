@@ -51,7 +51,7 @@ Die Spülmaschine soll soweit möglich mit PV-Überschuss laufen. Die Daten der 
 * Wenn gerade mehr als 2200W vorhanden sind, läuft sie direkt los
 * Wenn gerade weniger als 2.200W vorhanden sind, geht die Maschinen aus und wartet
 * Sobald nun für 10 Minuten mind. 2200W Einspeisung vorliegen startet die Maschine und läuft für 3,5h, egal was sonst passiert. Danach geht die Maschine aus
-* Ist die Maschine um 15 Uhr (18:30 Uhr - 3,5h) noch nicht losgelaufen startet die Maschine und läuft für 3,5h, egal was sonst passiert. Danach geht die Maschine aus
+* Ist die Maschine um 15 Uhr (18:30 Uhr - 3,5h) noch nicht losgelaufen startet die Maschine und läuft für 3,5h, egal was sonst passiert. Danach geht die Maschine auf PV-Steuerung und läuft nur weiter, wenn die Einschaltschwelle überschritten wird.
 
 ## Beispiel: Die Spülmaschine extended
 Grundsätzlich gilt das Beispiel von "Spülmaschine klassisch" weiter. Es ist nur eine Änderung gewünscht. Wenn die Maschine einmal gelaufen ist, soll noch ein zweiter Start (dann ohne Anlauferkennung) möglich sein, z.B. wenn man abends Besuch hat.
