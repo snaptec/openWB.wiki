@@ -40,8 +40,8 @@ Die Spülmaschine soll soweit möglich mit PV-Überschuss laufen. Die Daten der 
 * Bei Autoladen ausschalten: Nein
 * **Einschaltschwelle: 2200**
 * **Einschaltverzögerung: 10** (10 Minuten um sicherzugehen, dass es nicht nur eine einzige kleine Wolkenlücke war)
-* **Ausschaltschwelle: 2190** (Siehe "Besonderheit Ausschaltparameter" weiter unten)
-* **Ausschaltverzögerung: 0** (Siehe "Besonderheit Ausschaltparameter" weiter unten)
+* **Ausschaltschwelle: 0**
+* **Ausschaltverzögerung: 3** 
 * Temperatursensoren: 0
 * In Hausverbrauch einrechnen: Ja (Gehört für mich klassisch zu Haushalt)
 * Separate Leistungsmessung für das Gerät: Nein (Der verwendete Shelly Plug S liefert die Werte selbst)
@@ -51,24 +51,16 @@ Die Spülmaschine soll soweit möglich mit PV-Überschuss laufen. Die Daten der 
 * Wenn gerade mehr als 2200W vorhanden sind, läuft sie direkt los
 * Wenn gerade weniger als 2.200W vorhanden sind, geht die Maschinen aus und wartet
 * Sobald nun für 10 Minuten mind. 2200W Einspeisung vorliegen startet die Maschine und läuft für 3,5h, egal was sonst passiert. Danach geht die Maschine aus
-* Ist die Maschine um 15 Uhr (18:30 Uhr - 3,5h) noch nicht losgelaufen startet die Maschine und läuft für 3,5h, egal was sonst passiert. Danach geht die Maschine auf PV-Steuerung und läuft nur weiter, wenn die Einschaltschwelle überschritten wird.
+* Ist die Maschine um 15 Uhr (18:30 Uhr - 3,5h) noch nicht losgelaufen startet die Maschine und läuft für 3,5h, egal was sonst passiert. Danach geht die Maschine auf PV-Steuerung und läuft nur weiter, wenn die Einschaltschwelle überschritten wird. Nachdem die Mindesteinschaltdauer erreicht ist, geht das Gerät in den regulären PV-Modus analog der Ein- und Ausschaltwerte.
 
 ## Beispiel: Die Spülmaschine extended
 Grundsätzlich gilt das Beispiel von "Spülmaschine klassisch" weiter. Es ist nur eine Änderung gewünscht. Wenn die Maschine einmal gelaufen ist, soll noch ein zweiter Start (dann ohne Anlauferkennung) möglich sein, z.B. wenn man abends Besuch hat.
 
 ### Parametrisierung:
-Hierfür müssen nur 2 Parameter verändert werden:
+Hierfür müssen nur 1 Parameter verändert werden:
 
-* **Spätestens fertig um: 23:59** (Um 0 Uhr geht ja der neue Tag los mit neuer Anlauferkennung, solange soll die Maschine aber an bleiben)
-* **Mindesteinschaltdauer: 539** (Maschine muss ja wie wir im Beispiel davor gelernt haben spätestens um 15 Uhr loslaufen. 23:59 Uhr - 15:00 Uhr = 539 Minuten)
+* **Ausschaltverzögerung: 1440**
 
 
 ### Verhalten:
-Das Verhalten ist analog dem aus dem Beispiel "Spülmaschine klassisch). Einziger Unterschied: Die Steckdose schält erst nach rund 9 Stunden ab und ermöglicht so einen zweiten Lauf ohne manuellen Eingriff.
-
-# Besonderheit Ausschaltparameter
-Wenn die Maschine gleich morgens gestartet wird bevor die Sonne scheint sind die Ausschaltparameter egal. Wenn man aber später am Tag die Maschine startet, ist es das nicht.
-
-Ursache: Die Einschaltschwelle aktiviert das Gerät, sobald die Einspeisung vorhanden ist, egal ob das Gerät gestartet wurde. Wenn nun weniger Sonne scheint, bleibt das Gerät aber aktiv, bis die Ausschaltschwelle erreicht wird.
-
-Lösung: Ausschaltverzögerung 0 Sekunden und eine Ausschaltschwelle minimal niedriger wie die Einschaltschwelle sorgt dafür, dass die Maschine von "An" auf "Anlauferkennung" geht, wenn weniger Sonne da ist und die Maschine noch nicht gestartet wurde. Sobald die Maschine läuft, ist die Ausschaltschwelle dann eh egal dank der Mindestlaufzeit.
+Das Verhalten ist analog dem aus dem Beispiel "Spülmaschine klassisch). Einziger Unterschied: Die Maschine geht nach der Mindesteinschaltdauer nicht in den PV-Modus, sondern bleibt an, da die Ausschaltverzögerung nicht erreicht werden kann.
