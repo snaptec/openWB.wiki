@@ -6,6 +6,13 @@ Die Beschreibung bezieht sich auf Smart Home 2.0.
 3. Der verwendeten Netzwerkkomponenten müssen die Übertragungsart des SMA Energy Meter unterstützen (IGMP-Protokoll ab Version 2).
 4. Die Seriennummer des SMA Energy Meter muss bekannt sein. Diese steht auf dem Typenschild.
 
+Als Basis-Test sollte man prüfen ob die Übersichtsseite des SMA Energy Meter angezeigt wird.
+Zitat vom Hersteller ([Dokumentation](https://files.sma.de/downloads/EMETER-20-IA-de-15.pdf)):
+1. Webbrowser aufrufen und in die Adresszeile die Adresse http://SMA„Seriennummer“.local eingeben, z. B.: http://SMA7435667356.local
+Tipp: Die Seriennummer steht auf dem Typenschild des Energy Meters.
+2. Benutzergruppe wählen und Passwort eingeben.Tipp: Standard-Passwort für Benutzergruppe Benutzer lautet „0000“. Standard-Passwort für Benutzergruppe Installateur lautet „1111“.
+
+
 ## Die Einrichtung in der openWB
 Die Einrichtung in openWB gestaltet sich sehr einfach, wenn die oberen Vorarbeiten abgeschlossen sind:
 
