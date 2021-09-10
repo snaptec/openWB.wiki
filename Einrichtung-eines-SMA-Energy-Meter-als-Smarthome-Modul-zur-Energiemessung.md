@@ -34,7 +34,7 @@ Die Einrichtung in openWB gestaltet sich sehr einfach, wenn die oberen Vorarbeit
 11. "Alter Return File": Wenn es nur einen SMA Energy Meter gibt, kann hier ein kleinerer Wert verwendet werden, zB 5. Bei mehreren Energy Metern im Netzwerk kann hier ein höherer Wert verwendet werden, zB 15.
 
 Wenn mehrere SMA Energy Meter im Netzwerk vorhanden sind, kann es sein das bei der laufenden Auswertung keine Datendatei des gewünschten SMA Energy Meter empfangen wird. Diesen Fall behandelt das Softwaremodul und erstellt dann eine Dummy-Datendatei mit 0 Watt aktuellem Verbrauch und dem letzten Wert des Gesamtverbrauchs. 
-Um zu verhindern das fälschlicherweise Dummy-Datendeien erstellt werden, kann hier ein akzeptabler Wert für das Alter der letzten Datendatei des SMA Energy Meter (= "Return File") angegeben werden. Wenn eine korrekte Datendatei empfangen wird, wird diese IMMER verwendet und gespeichert.
+Um zu verhindern das fälschlicherweise Dummy-Datendateien erstellt werden, kann hier ein akzeptabler Wert für das Alter der letzten Datendatei (Sekunden) des SMA Energy Meter (= "Return File") angegeben werden. Wenn eine korrekte Datendatei empfangen wird, wird diese IMMER verwendet und gespeichert.
 
 Ganz nach unten scrollen und "speichern".
 
