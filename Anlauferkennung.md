@@ -58,13 +58,13 @@ Die Spülmaschine soll soweit möglich mit PV-Überschuss laufen. Die Daten der 
 * Ist die Maschine um 15 Uhr (18:30 Uhr - 3,5h) noch nicht losgelaufen startet die Maschine und läuft für 3,5h, egal was sonst passiert. Danach geht die Maschine auf PV-Steuerung und läuft nur weiter, wenn die Einschaltschwelle überschritten wird. Nachdem die Mindesteinschaltdauer erreicht ist, geht das Gerät in den regulären PV-Modus analog der Ein- und Ausschaltwerte.
 
 ## Beispiel: Die Spülmaschine extended
-Grundsätzlich gilt das Beispiel von "Spülmaschine klassisch" weiter. Es ist nur eine Änderung gewünscht. Wenn die Maschine einmal gelaufen ist, soll noch ein zweiter Start (dann ohne Anlauferkennung) möglich sein, z.B. wenn man abends Besuch hat.
+Grundsätzlich gilt das Beispiel von "Spülmaschine klassisch" weiter. Es ist nur eine Änderung gewünscht. Wenn die Maschine gelaufen ist, soll abends noch ein weiterer Start (dann ohne Anlauferkennung) möglich sein, z.B. wenn man Besuch hat.
 
 ### Parametrisierung:
 Hierfür müssen nur 1 Parameter verändert werden:
 
-* **Ausschaltverzögerung: 1440**
+* **Immer an nach: 17:00**
 
 
 ### Verhalten:
-Das Verhalten ist analog dem aus dem Beispiel "Spülmaschine klassisch). Einziger Unterschied: Die Maschine geht nach der Mindesteinschaltdauer nicht in den PV-Modus, sondern bleibt an, da die Ausschaltverzögerung nicht erreicht werden kann.
+Das Verhalten ist analog dem aus dem Beispiel "Spülmaschine klassisch. Einziger Unterschied: Die Maschine geht um 17 Uhr an für die Dauer der maximalen Einschaltdauer, maximal aber bis Mitternacht, da dann der neue Intervall beginnt.
