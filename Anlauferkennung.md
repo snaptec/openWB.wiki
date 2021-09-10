@@ -72,5 +72,5 @@ Das Verhalten ist analog dem aus dem Beispiel "Spülmaschine klassisch. Einziger
 
 # Zusammenfassung: Was passiert, wenn die Maschine einmal gelaufen ist mit Anlauferkennung:
 * Wenn **Anlauferkennung mehrmals pro Tag durchführen: Ja** geht die Maschine wieder auf hören
-* Wenn **Immer an nach:** gesetzt ist, wird um diese Uhrzeit bis Mitternacht angeschaltet
+* Wenn **Immer an nach:** gesetzt ist, wird um diese Uhrzeit bis Mitternacht angeschaltet (Für die maximale Einschaltdauer)
 * Sonst geht die Maschine einfach nach den Einschalt- und Ausschaltbedingungen in den PV-Überschussbetrieb
