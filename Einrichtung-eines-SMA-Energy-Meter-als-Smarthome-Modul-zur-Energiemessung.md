@@ -21,7 +21,7 @@ Zitat vom Hersteller ([Dokumentation](https://files.sma.de/downloads/EMETER-20-I
 Die Einrichtung in openWB gestaltet sich sehr einfach, wenn die oberen Vorarbeiten abgeschlossen sind:
 
 1. Einstellungen -> Smart Home 2.0 aufrufen
-2. Am einfachsten das oberste Gerät, von "Aus" auf "An" schalten
+2. Am einfachsten das oberste Gerät von "Aus" auf "An" ändern
 3. Einen Namen vergeben (Vorgaben unter dem Feld beachten, zB keine Umlaute)
 4. Gerätetyp "http" auswählen (dies dient nur besseren Darstellung)
 5. Unter Leistungs-URL die dummyurl2 angeben: "127.0.0.1/openWB/modules/smarthome/http/dummyurl2.php"
