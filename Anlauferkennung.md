@@ -27,7 +27,7 @@ Die Spülmaschine soll soweit möglich mit PV-Überschuss laufen. Die Daten der 
 * Maximale Leistung im Programm 2.200 Watt
 * Das Spülprogramm dauert 3 Stunden
 * Spätestens um 18 Uhr soll die Maschine fertig sein, damit sie vor dem Abendessen ausgeräumt werden kann
-* Wenn möglich, sollen mehrere Maschinen an einem Tag laufen können
+* Die Maschine läuft einmal am Tag
 
 ### Parametrisierung:
 * Gerät kann schalten: Ja
@@ -44,7 +44,7 @@ Die Spülmaschine soll soweit möglich mit PV-Überschuss laufen. Die Daten der 
 * **Einschaltverzögerung: 10** (10 Minuten um sicherzugehen, dass es nicht nur eine einzige kleine Wolkenlücke war)
 * **Ausschaltschwelle: 0**
 * **Ausschaltverzögerung: 3** 
-* **Anlauferkennung mehrmals pro Tag durchführen: Ja**
+* **Anlauferkennung mehrmals pro Tag durchführen: Nein**
 * Temperatursensoren: 0
 * In Hausverbrauch einrechnen: Ja (Gehört für mich klassisch zu Haushalt)
 * Separate Leistungsmessung für das Gerät: Nein (Der verwendete Shelly Plug S liefert die Werte selbst)
@@ -55,10 +55,26 @@ Die Spülmaschine soll soweit möglich mit PV-Überschuss laufen. Die Daten der 
 * Wenn gerade mehr als 2200W vorhanden sind, läuft sie direkt los und wird grün
 * Wenn gerade weniger als 2.200W vorhanden sind, geht die Maschinen aus und wartet und bleibt blau
 * Sobald nun für 10 Minuten mind. 2200W Einspeisung vorliegen startet die Maschine und läuft für 3,5h, egal was sonst passiert und wird grün
-* Danach geht die Maschine wieder auf hören (Wegen Anlauferkennung mehrmals pro Tag durchführen: Ja, sonst würde sie einfach nach PV-Lage an und ausschalten) und wird blau
+* Danach geht die Maschine in die PV-Regelung mit Einschalt- und Ausschaltbedingungen und wechselt zwischen grün und rot
 * Ist die Maschine um 15 Uhr (18:30 Uhr - 3,5h) noch nicht losgelaufen startet die Maschine und läuft für 3,5h, egal was sonst passiert und wird weiß. Nachdem die Mindesteinschaltdauer erreicht ist, geht das Gerät in den regulären PV-Modus analog der Ein- und Ausschaltwerte (Wechsel grün / rot).
 
-## Beispiel: Die Spülmaschine extended
+## Beispiel: Die Spülmaschine klassisch mehrmals am Tag
+Die Spülmaschine soll abweichend vom klasisch auch mehrmals am Tag optimiert gestertet werden können.
+
+### Parametrisierung:
+Hier muss nur ein PArameter verändert werden:
+* **Anlauferkennung mehrmals pro Tag durchführen: Ja**
+
+### Verhalten:
+* Gerät ist blau
+* Maschine wird gestartet. openWB erkennt daran, dass 5 Sekunden mehr als 10 Watt bezogen wurde, dass sie gestartet wurde
+* Wenn gerade mehr als 2200W vorhanden sind, läuft sie direkt los und wird grün
+* Wenn gerade weniger als 2.200W vorhanden sind, geht die Maschinen aus und wartet und bleibt blau
+* Sobald nun für 10 Minuten mind. 2200W Einspeisung vorliegen startet die Maschine und läuft für 3,5h, egal was sonst passiert und wird grün
+* Danach geht die Maschine wieder auf hören (Wegen Anlauferkennung mehrmals pro Tag durchführen: Ja) und wird wieder blau
+* Ist die Maschine um 15 Uhr (18:30 Uhr - 3,5h) noch nicht losgelaufen startet die Maschine und läuft für 3,5h, egal was sonst passiert und wird weiß. Nachdem die Mindesteinschaltdauer erreicht ist, geht das Gerät wieder auf hören und wird blau.
+
+## Beispiel: Die Spülmaschine extended mit Abendmöglichkeit
 Grundsätzlich gilt das Beispiel von "Spülmaschine klassisch" weiter. Es ist nur eine Änderung gewünscht. Wenn die Maschine gelaufen ist, soll abends noch ein weiterer Start (dann ohne Anlauferkennung) möglich sein, z.B. wenn man Besuch hat.
 
 ### Parametrisierung:
