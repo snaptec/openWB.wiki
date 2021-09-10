@@ -53,7 +53,7 @@ Die Spülmaschine soll soweit möglich mit PV-Überschuss laufen. Die Daten der 
 * Gerät ist blau
 * Maschine wird gestartet. openWB erkennt daran, dass 5 Sekunden mehr als 10 Watt bezogen wurde, dass sie gestartet wurde
 * Wenn gerade mehr als 2200W vorhanden sind, läuft sie direkt los und wird grün
-* Wenn gerade weniger als 2.200W vorhanden sind, geht die Maschinen aus und wartet und bleibt blau
+* Wenn gerade weniger als 2.200W vorhanden sind, geht die Maschinen aus und wartet auf Überschuss (grün / rot) oder bis spätestens fertig Zeit oder immer an Zeit erreicht ist
 * Sobald nun für 10 Minuten mind. 2200W Einspeisung vorliegen startet die Maschine und läuft für 3,5h, egal was sonst passiert und wird grün
 * Danach geht die Maschine in die PV-Regelung mit Einschalt- und Ausschaltbedingungen und wechselt zwischen grün und rot
 * Ist die Maschine um 15 Uhr (18:30 Uhr - 3,5h) noch nicht losgelaufen startet die Maschine und läuft für 3,5h, egal was sonst passiert und wird weiß. Nachdem die Mindesteinschaltdauer erreicht ist, geht das Gerät in den regulären PV-Modus analog der Ein- und Ausschaltwerte (Wechsel grün / rot).
@@ -69,7 +69,7 @@ Hier muss nur ein Parameter verändert werden:
 * Gerät ist blau
 * Maschine wird gestartet. openWB erkennt daran, dass 5 Sekunden mehr als 10 Watt bezogen wurde, dass sie gestartet wurde
 * Wenn gerade mehr als 2200W vorhanden sind, läuft sie direkt los und wird grün
-* Wenn gerade weniger als 2.200W vorhanden sind, geht die Maschinen aus und wartet und bleibt blau
+* Wenn gerade weniger als 2.200W vorhanden sind, geht die Maschinen aus und wartet auf Überschuss (grün / rot) oder bis spätestens fertig Zeit oder immer an Zeit erreicht ist
 * Sobald nun für 10 Minuten mind. 2200W Einspeisung vorliegen startet die Maschine und läuft für 3,5h, egal was sonst passiert und wird grün
 * Danach geht die Maschine wieder auf hören (Wegen Anlauferkennung mehrmals pro Tag durchführen: Ja) und wird wieder blau
 * Ist die Maschine um 15 Uhr (18:30 Uhr - 3,5h) noch nicht losgelaufen startet die Maschine und läuft für 3,5h, egal was sonst passiert und wird weiß. Nachdem die Mindesteinschaltdauer erreicht ist, geht das Gerät wieder auf hören und wird blau.
