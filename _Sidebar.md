@@ -33,6 +33,7 @@
     <li><b>Geräte</b></li>
       <ul>
         <li><a href=https://github.com/snaptec/openWB/wiki/Einrichtung-eines-Shellys>Shelly</a></li>
+        <li><a href=https://github.com/snaptec/openWB/wiki/Einrichtung-eines-SMA-Energy-Meter-als-Smarthome-Modul-zur-Energiemessung>SMA-Energy-Meter</a></li>
       </ul>
     <li><b>Funktionen</b></li>
       <ul>
