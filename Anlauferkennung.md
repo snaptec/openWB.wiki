@@ -68,3 +68,8 @@ Hierfür müssen nur 1 Parameter verändert werden:
 
 ### Verhalten:
 Das Verhalten ist analog dem aus dem Beispiel "Spülmaschine klassisch. Einziger Unterschied: Die Maschine geht um 17 Uhr an für die Dauer der maximalen Einschaltdauer, maximal aber bis Mitternacht, da dann der neue Intervall beginnt.
+
+# Zusammenfassung: Was passiert, wenn die Maschine einmal gelaufen ist mit Anlauferkennung:
+* Wenn **Anlauferkennung mehrmals pro Tag durchführen: Ja** geht die Maschine wieder auf hören
+* Wenn **Immer an nach:** gesetzt ist, wird um diese Uhrzeit bis Mitternacht angeschaltet
+* Sonst geht die Maschine einfach nach den Einschalt- und Ausschaltbedingungen in den PV-Überschussbetrieb
