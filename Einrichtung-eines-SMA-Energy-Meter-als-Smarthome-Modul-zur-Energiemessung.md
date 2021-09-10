@@ -1,5 +1,8 @@
 Die Beschreibung bezieht sich auf Smart Home 2.0.
 
+### Dieser Gerätetyp kann nur zur Leistungsmessung und Visualisierung verwendet werden.
+### Eine Schaltung o.ä. ist nicht möglich da der SMA Energy Meter lediglich ein per Netzwerk abfragbarer Stromzähler ist.
+
 ## Die Vorarbeiten
 1. Der SMA Energy Meter muss elektrisch angeschlossen sein.
 2. Der SMA Energy Meter muss per Netzwerk angeschlossen sein.
