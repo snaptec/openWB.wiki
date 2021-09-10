@@ -18,6 +18,7 @@ Antwort: Ganz einfach. Das Gerät starten und loslaufen lassen. Dann während es
 * Einschaltverzögerung
 * Ausschaltschwelle
 * Ausschaltverzögerung
+* Anlauferkennung mehrmals pro Tag durchführen
 
 # Beispiele:
 ## Beispiel: Die Spülmaschine klassisch
@@ -26,6 +27,7 @@ Die Spülmaschine soll soweit möglich mit PV-Überschuss laufen. Die Daten der 
 * Maximale Leistung im Programm 2.200 Watt
 * Das Spülprogramm dauert 3 Stunden
 * Spätestens um 18 Uhr soll die Maschine fertig sein, damit sie vor dem Abendessen ausgeräumt werden kann
+* Wenn möglich, sollen mehrere Maschinen an einem Tag laufen können
 
 ### Parametrisierung:
 * Gerät kann schalten: Ja
@@ -42,6 +44,7 @@ Die Spülmaschine soll soweit möglich mit PV-Überschuss laufen. Die Daten der 
 * **Einschaltverzögerung: 10** (10 Minuten um sicherzugehen, dass es nicht nur eine einzige kleine Wolkenlücke war)
 * **Ausschaltschwelle: 0**
 * **Ausschaltverzögerung: 3** 
+* **Anlauferkennung mehrmals pro Tag durchführen: Ja**
 * Temperatursensoren: 0
 * In Hausverbrauch einrechnen: Ja (Gehört für mich klassisch zu Haushalt)
 * Separate Leistungsmessung für das Gerät: Nein (Der verwendete Shelly Plug S liefert die Werte selbst)
@@ -50,7 +53,8 @@ Die Spülmaschine soll soweit möglich mit PV-Überschuss laufen. Die Daten der 
 * Maschine wird gestartet. openWB erkennt daran, dass 5 Sekunden mehr als 10 Watt bezogen wurde, dass sie gestartet wurde
 * Wenn gerade mehr als 2200W vorhanden sind, läuft sie direkt los
 * Wenn gerade weniger als 2.200W vorhanden sind, geht die Maschinen aus und wartet
-* Sobald nun für 10 Minuten mind. 2200W Einspeisung vorliegen startet die Maschine und läuft für 3,5h, egal was sonst passiert. Danach geht die Maschine aus
+* Sobald nun für 10 Minuten mind. 2200W Einspeisung vorliegen startet die Maschine und läuft für 3,5h, egal was sonst passiert
+* Danach geht die Maschine wieder auf hören (Wegen Anlauferkennung mehrmals pro Tag durchführen: Ja, sonst würde sie einfach nach PV-Lage an und ausschalten)
 * Ist die Maschine um 15 Uhr (18:30 Uhr - 3,5h) noch nicht losgelaufen startet die Maschine und läuft für 3,5h, egal was sonst passiert. Danach geht die Maschine auf PV-Steuerung und läuft nur weiter, wenn die Einschaltschwelle überschritten wird. Nachdem die Mindesteinschaltdauer erreicht ist, geht das Gerät in den regulären PV-Modus analog der Ein- und Ausschaltwerte.
 
 ## Beispiel: Die Spülmaschine extended
