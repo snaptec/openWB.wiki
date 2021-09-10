@@ -50,12 +50,13 @@ Die Spülmaschine soll soweit möglich mit PV-Überschuss laufen. Die Daten der 
 * Separate Leistungsmessung für das Gerät: Nein (Der verwendete Shelly Plug S liefert die Werte selbst)
 
 ### Verhalten:
+* Gerät ist blau
 * Maschine wird gestartet. openWB erkennt daran, dass 5 Sekunden mehr als 10 Watt bezogen wurde, dass sie gestartet wurde
-* Wenn gerade mehr als 2200W vorhanden sind, läuft sie direkt los
-* Wenn gerade weniger als 2.200W vorhanden sind, geht die Maschinen aus und wartet
-* Sobald nun für 10 Minuten mind. 2200W Einspeisung vorliegen startet die Maschine und läuft für 3,5h, egal was sonst passiert
-* Danach geht die Maschine wieder auf hören (Wegen Anlauferkennung mehrmals pro Tag durchführen: Ja, sonst würde sie einfach nach PV-Lage an und ausschalten)
-* Ist die Maschine um 15 Uhr (18:30 Uhr - 3,5h) noch nicht losgelaufen startet die Maschine und läuft für 3,5h, egal was sonst passiert. Danach geht die Maschine auf PV-Steuerung und läuft nur weiter, wenn die Einschaltschwelle überschritten wird. Nachdem die Mindesteinschaltdauer erreicht ist, geht das Gerät in den regulären PV-Modus analog der Ein- und Ausschaltwerte.
+* Wenn gerade mehr als 2200W vorhanden sind, läuft sie direkt los und wird grün
+* Wenn gerade weniger als 2.200W vorhanden sind, geht die Maschinen aus und wartet und bleibt blau
+* Sobald nun für 10 Minuten mind. 2200W Einspeisung vorliegen startet die Maschine und läuft für 3,5h, egal was sonst passiert und wird grün
+* Danach geht die Maschine wieder auf hören (Wegen Anlauferkennung mehrmals pro Tag durchführen: Ja, sonst würde sie einfach nach PV-Lage an und ausschalten) und wird blau
+* Ist die Maschine um 15 Uhr (18:30 Uhr - 3,5h) noch nicht losgelaufen startet die Maschine und läuft für 3,5h, egal was sonst passiert und wird weiß. Nachdem die Mindesteinschaltdauer erreicht ist, geht das Gerät in den regulären PV-Modus analog der Ein- und Ausschaltwerte (Wechsel grün / rot).
 
 ## Beispiel: Die Spülmaschine extended
 Grundsätzlich gilt das Beispiel von "Spülmaschine klassisch" weiter. Es ist nur eine Änderung gewünscht. Wenn die Maschine gelaufen ist, soll abends noch ein weiterer Start (dann ohne Anlauferkennung) möglich sein, z.B. wenn man Besuch hat.
@@ -67,7 +68,7 @@ Hierfür müssen nur 1 Parameter verändert werden:
 
 
 ### Verhalten:
-Das Verhalten ist analog dem aus dem Beispiel "Spülmaschine klassisch. Einziger Unterschied: Die Maschine geht um 17 Uhr an für die Dauer der maximalen Einschaltdauer, maximal aber bis Mitternacht, da dann der neue Intervall beginnt.
+Das Verhalten ist analog dem aus dem Beispiel "Spülmaschine klassisch. Einziger Unterschied: Die Maschine geht um 17 Uhr an für die Dauer der maximalen Einschaltdauer, maximal aber bis Mitternacht, da dann der neue Intervall beginnt. Gerät wird grün.
 
 # Zusammenfassung: Was passiert, wenn die Maschine einmal gelaufen ist mit Anlauferkennung:
 * Wenn **Anlauferkennung mehrmals pro Tag durchführen: Ja** geht die Maschine wieder auf hören
