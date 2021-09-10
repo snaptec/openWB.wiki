@@ -62,7 +62,7 @@ Die Spülmaschine soll soweit möglich mit PV-Überschuss laufen. Die Daten der 
 Die Spülmaschine soll abweichend vom klasisch auch mehrmals am Tag optimiert gestertet werden können.
 
 ### Parametrisierung:
-Hier muss nur ein PArameter verändert werden:
+Hier muss nur ein Parameter verändert werden:
 * **Anlauferkennung mehrmals pro Tag durchführen: Ja**
 
 ### Verhalten:
