@@ -10,6 +10,7 @@ Zur Zeit erfolgt noch keine Summenbildung des Tages-, Monats- und Jahreswerts. D
 ### 1. unter `Einstellungen —> Modulkonfiguration —> PV` das `PV-Modul 1` oder das `PV-Modul 2` auswählen
 ### 2. unter `PV-Modul` aus der Liste `Json` (bei PV-Modul 1) oder `Json Abfrage` (bei PV-Modul 2) auswählen
 ### 3. bei `WR Url` `http://dieIPdeinesShelly/status` eintragen
+Ist die Abfrage des Shelly mittels Passwort geschützt, die Notation `http://user:passwort@dieIPdeinesShelly/status` verwenden.
 ### 4. `Json Abfrage für Watt` je nach verwendetem Shelly eintragen
 Bei **Shelly 1PM** und **Shelly Plug S**: `.meters[0].power`<br>
 Bei **Shelly 3EM**: `.emeters[0].power+.emeters[1].power+.emeters[2].power`
