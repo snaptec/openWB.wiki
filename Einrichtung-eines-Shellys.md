@@ -11,7 +11,7 @@ Die Einrichtung in openWB gestaltet sich sehr einfach, wenn die oberen Vorarbeit
 2. Am einfachsten das oberste Gerät, das noch auf "Aus" steht "An" schalten
 3. Einen Namen vergeben (Vorgaben unter dem Feld beachten)
 4. Gerätetyp Shelly auswählen
-5. Die IP-Adresse aus den Vorarbeiten einfügen (In unserem Beispiel 192.168.0.112
+5. Die IP-Adresse aus den Vorarbeiten einfügen (in unserem Beispiel 192.168.0.112)
 6. Eine Besonderheit bei Shellys sind die Temperatursensoren. Werden diese über den Parameter Temperatursensoren aktiviert so sind die Temperatur-Werte auf der Startseite und im Logging sichtbar. 
 7. Alle anderen Parameter lassen wir erst einmal so. Diese sind unabhängig vom jeweiligen Gerät und werden in separaten Artikeln beschrieben
 8. Ganz nach unten scrollen und speichern
