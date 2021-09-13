@@ -1,7 +1,7 @@
 Eine openWB-Installation kann manuell oder von einem externen System gesichert werden.<br>
 
 ## Manuelle Sicherung
-Die manuelle Sicherung kann in der Weboberfläche unter "Einstellungen" - "System" - "Backup erstellen" gestartet werden.<br>
+Die manuelle Sicherung kann in der openWB-Weboberfläche unter "Einstellungen" - "System" - "Backup erstellen" gestartet werden.<br>
 Durch Aufruf des Menüpunkts sammelt die openWB alle relevanten Einstellungen sowie historische Logging-Daten und erstellt eine Sicherungsdatei.<br>
 Diese Sicherungsdatei kann lokal auf dem aufrufenden System gespeichert werden.
 
@@ -36,9 +36,11 @@ Folgende Parameter müssen individuell angepasst werden:<br>
 
 Dieses Script erstellt eine Sicherungsdatei und legt diese auf dem hinterlegten Speicherpfad ab. Außerdem wird geprüft wie viele Sicherungsdateien im Speicherpfad bereits gespeichert sind. Wenn mehr als 10 Sicherungsdateien vorhanden sind, werden die ältesten Sicherungsdateien gelöscht bis nur noch 10 Sicherungsdateien vorhanden sind.
 
-### Hinweis:
-Solange weniger als 10 Sicherungsdateien im Speicherpfad existieren, erzeugt das Script einen Fehler. Einfach abwarten bis mindestens 10 Sicherungsdateien im Speicherpfad existieren. :-)<br>
-Dieses Script kann auch auf anderen Linux-Betriebssystemen verwendet werden, hierzu sind ggf. kleine umgebungsspezifische Anpassungen notwendig.<br>
+### Hinweise:<br>
+1. Solange weniger als 10 Sicherungsdateien im Speicherpfad existieren, erzeugt das Script einen Fehler.<br>Einfach abwarten bis mindestens 10 Sicherungsdateien im Speicherpfad existieren. :-)<br>
+2. Außerdem muss der hinterlegte Benutzer in der geplanten Aufgabe auch Schreibberechtigungen für den Speicherpfad besitzen.<br>
+3. Für die Fehleranalyse ist es hilfreich im Aufgabenplaner die Skriptausgabe zu aktivieren (s. oben verlinkte Synology-Dokumentation).<br>
+4. Dieses Script kann auch auf anderen Linux-Betriebssystemen verwendet werden, hierzu sind ggf. umgebungsspezifische Anpassungen notwendig.<br>
 
 ## Automatische Sicherung mit einem Windows-Betriebssystem
 Wenn man auf einem Windows-Betriebssystem eine automatische Sicherung einrichten möchte, kann man dies zB über ein PowerShell-Script realisieren.<br>
