@@ -63,7 +63,8 @@ Ausgeführt wird "powershell.exe" mit diesen Parametern:
 `if ($Result.StatusCode -eq '200') # New backup created?`<br>
 `{`<br>
     `try {`<br>
-        `#$OpenWBBackupDownloadPath = '/openWB/web/backup/backup.tar.gz' # We could also use $Result.Links.href to dynamically fetch location if we wanted to. Does require extra handling if more than one link is provided`
+        `#$OpenWBBackupDownloadPath = '/openWB/web/backup/backup.tar.gz'` <br>
+`# We could also use $Result.Links.href to dynamically fetch location if we wanted to. Does require extra handling if more than one link is provided`<br>
         `if ($Result.Links.Count -gt 1)`<br>
         `{throw "More than one link found in response, cannot proceed."}`<br>
         `$OpenWBBackupDownloadPath = $Result.Links.href`<br>
