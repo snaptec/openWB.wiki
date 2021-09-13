@@ -1,7 +1,7 @@
 Eine openWB-Installation kann manuell oder automatisch von einem externen System gesichert werden.<br>
 
 ## Manuelle Sicherung
-Die manuelle Sicherung kann in der openWB-Weboberfläche unter "Einstellungen" - "System" - "Backup erstellen" gestartet werden.<br>
+Die manuelle Sicherung kann in der openWB-Weboberfläche unter "Einstellungen" - "System" - "Backup erstellen" - "Backup" gestartet werden.<br>
 Durch Aufruf des Menüpunkts sammelt die openWB alle relevanten Einstellungen sowie historische Logging-Daten und erstellt eine Sicherungsdatei.<br>
 Diese Sicherungsdatei kann lokal auf dem aufrufenden System gespeichert werden.
 
