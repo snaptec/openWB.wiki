@@ -33,10 +33,18 @@ OUTPUTDIR=/volume1/backup/Smarthome/openWB_Wallbox` - hier muss der individuelle
 Dieses Skript erstellt eine Sicherungsdatei und legt diese auf dem hinterlegten Speicherpfad ab. Außerdem wird geprüft wie viele Sicherungsdateien im Speicherpfad bereits gespeichert sind. Wenn mehr als 10 Sicherungsdateien vorhanden sind, werden die ältesten Sicherungsdateien gelöscht bis nur noch 10 Sicherungsdateien vorhanden sind.
 
 ### Hinweis:
-Solange weniger als 10 Sicherungsdateien im Speicherpfad existieren, erzeugt das Skript einen Fehler. Einfach abwarten bis mindestens 10 Sicherungsdateien im Speicherpfad existieren.
+Solange weniger als 10 Sicherungsdateien im Speicherpfad existieren, erzeugt das Skript einen Fehler. Einfach abwarten bis mindestens 10 Sicherungsdateien im Speicherpfad existieren.<br>
+Dieses Script kann auch auf anderen Linux-Betriebssystemen verwendet werden, hierzu sind ggf. kleine umgebungsspezifische Anpassungen notwendig.<br>
 
 ## Automatische Sicherung mit einem Windows-Betriebssystem
 Wenn man auf einem Windows-Betriebssystem eine automatische Sicherung einrichten möchte, kann man dies zB über ein PowerShell-Script realisieren.<br>
+Ein PowerShell-Script kann zB über die Aufgabenplanung auf einem Windows-Betriebssystem automatisch gestartet werden.<br>
+Im Reiter Bedingungen noch den Haken bei 'Beenden, wenn Computer in Akkubetrieb wechselt' entfernen und dafür in 'Einstellungen' den Haken bei 'Aufgabe so schnell wie möglich nach einem verpassten Start ausführen' setzen - dann wird das Script auch durchgeführt wenn zum Zeitpunkt des geplanten Backups der Windows-Rechner nicht läuft.
+
+In unserem Beispiel wird das PowerShell-Script mit dem Namen "Get-OpenWBBackup.ps1" lokal auf dem aufrufenden Windows-Rechner abgespeichert.
+
+Ausgeführt wird "powershell.exe" mit diesen Parametern: 
+"-ExecutionPolicy Bypass <Lokaler Speicherort des PowerShell-Scripts>\Get-OpenWBBackup.ps1"
 
 `# Environmental parameters`<br>
 `$OpenWBIP = '192.168.178.51'`<br>
@@ -73,3 +81,4 @@ Wenn man auf einem Windows-Betriebssystem eine automatische Sicherung einrichten
     `Write-Host 'Unexpected return code when asking for backup:' ($Result.StatusCode) ($Result.StatusDescription)   `<br>
 `}`<br>
 <br>
+***
