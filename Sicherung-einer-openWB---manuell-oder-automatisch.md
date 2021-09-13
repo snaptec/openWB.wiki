@@ -12,7 +12,7 @@ Dies geschieht per http-Aufruf dieses Links (zB in einem Browser):<br>
 Zum Beispiel: `http://192.168.10.123/openWB/web/settings/backup.php`<br>
 
 ## Automatische Sicherung mit Hilfe eines Synology NAS
-Wenn man ein Synology NAS im Einsatz hat, kann diese Sicherung auch automatisiert werden.
+Wenn man ein Synology NAS im gleichen Netzwerk verwendet, kann diese Sicherung auch automatisiert werden.
 Dies geschieht mit Hilfe einer "geplanten Aufgabe" im "Aufgabenplaner". [Dokumentation Synology](https://kb.synology.com/de-de/DSM/help/DSM/AdminCenter/system_taskscheduler?version=7)
 
 Hier hinterlegt man ein benutzerdefiniertes Script:
