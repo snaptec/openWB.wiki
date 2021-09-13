@@ -1,4 +1,4 @@
-Eine openWB-Installation kann manuell oder von einem externen System gesichert werden.<br>
+Eine openWB-Installation kann manuell oder automatisch von einem externen System gesichert werden.<br>
 
 ## Manuelle Sicherung
 Die manuelle Sicherung kann in der openWB-Weboberfläche unter "Einstellungen" - "System" - "Backup erstellen" gestartet werden.<br>
@@ -18,7 +18,7 @@ Dies geschieht mit Hilfe einer "geplanten Aufgabe" im "Aufgabenplaner": [Dokumen
 Hier hinterlegt man ein benutzerdefiniertes Script:
 
 `#!/bin/bash`<br>
-`WALLBOXBASEURL=http://123.123.123.123`<br>
+`WALLBOXBASEURL=http://192.168.10.123`<br>
 `OUTPUTDIR=/volume1/backup/Smarthome/openWB_Wallbox`<br>
 <br>
 `curl -sS -o /dev/null $WALLBOXBASEURL/openWB/web/settings/backup.php`<br>
@@ -31,7 +31,7 @@ Hier hinterlegt man ein benutzerdefiniertes Script:
 `fi`<br>
 
 Folgende Parameter müssen individuell angepasst werden:<br>
-`WALLBOXBASEURL=http://123.123.123.123` - hier muss die individuelle IP-Adresse der openWB eingetragen werden<br>
+`WALLBOXBASEURL=http://192.168.10.123` - hier muss die individuelle IP-Adresse der openWB eingetragen werden<br>
 `OUTPUTDIR=/volume1/backup/Smarthome/openWB_Wallbox` - hier muss der individuelle Speicherpfad zum Sicherungsverzeichnis angegeben werden<br>
 
 Dieses Script erstellt eine Sicherungsdatei und legt diese auf dem hinterlegten Speicherpfad ab. Außerdem wird geprüft wie viele Sicherungsdateien im Speicherpfad bereits gespeichert sind. Wenn mehr als 10 Sicherungsdateien vorhanden sind, werden die ältesten Sicherungsdateien gelöscht bis nur noch 10 Sicherungsdateien vorhanden sind.
