@@ -69,7 +69,7 @@ Ausgeführt wird "powershell.exe" mit diesen Parametern:
         `{throw "More than one link found in response, cannot proceed."}`<br>
         `$OpenWBBackupDownloadPath = $Result.Links.href`<br>
         `$BackupURI = "http://" + $OpenWBIP + $OpenWBBackupDownloadPath`<br>
-        `Invoke-WebRequest -Uri $BackupURI -OutFile $LocalBackupPath # Downlaod backup and store locally`<br>
+        `Invoke-WebRequest -Uri $BackupURI -OutFile $LocalBackupPath # Download backup and store locally`<br>
         `Write-Host "Created backup at $LocalBackupPath" # we're done here`<br>
     `}  `<br>
     `catch `<br>
