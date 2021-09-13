@@ -9,4 +9,4 @@ Dieses größtenteils aus der Community entstandende Forum soll deswegen ein wen
 - [Wie verknüpfe ich openWB mit meiner PV-Anlage, meinem Auto oder meinem Smarthome? <br> Was sind sogenannten Module?](https://github.com/snaptec/openWB/wiki/Übersicht-Module)<br>
 - [Was ist PV-Überschussladen? <br>Und was bringt mir da die Phasenumschaltung?](https://github.com/snaptec/openWB/wiki/PV-Überschussladen)<br>
 
-**Damit ist nur das wesentliche benannt, weitere Wiki Eintrage zu den verschiedenen Themengebieten lassen sich übersichtlich durch die Navigationsleiste finden.**
+**Damit ist nur das wesentliche benannt, weitere Wiki Einträge zu den verschiedenen Themengebieten lassen sich übersichtlich durch die Navigationsleiste finden.**
