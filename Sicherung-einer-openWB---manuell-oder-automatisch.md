@@ -12,8 +12,8 @@ Dies geschieht per http-Aufruf dieses Links (zB in einem Browser):<br>
 Zum Beispiel: `http://192.168.10.123/openWB/web/settings/backup.php`<br>
 
 ## Automatische Sicherung mit Hilfe eines Synology NAS
-Wenn man ein Synology NAS im gleichen Netzwerk verwendet, kann diese Sicherung auch automatisiert werden.
-Dies geschieht mit Hilfe einer "geplanten Aufgabe" im "Aufgabenplaner". [Dokumentation Synology](https://kb.synology.com/de-de/DSM/help/DSM/AdminCenter/system_taskscheduler?version=7)
+Wenn man ein Synology NAS im gleichen Netzwerk verwendet, kann die Sicherung einer openWB auch automatisiert werden.<br>
+Dies geschieht mit Hilfe einer "geplanten Aufgabe" im "Aufgabenplaner": [Dokumentation Synology](https://kb.synology.com/de-de/DSM/help/DSM/AdminCenter/system_taskscheduler?version=7)
 
 Hier hinterlegt man ein benutzerdefiniertes Script:
 
@@ -32,12 +32,12 @@ Hier hinterlegt man ein benutzerdefiniertes Script:
 
 Folgende Parameter müssen individuell angepasst werden:<br>
 `WALLBOXBASEURL=http://123.123.123.123` - hier muss die individuelle IP-Adresse der openWB eingetragen werden<br>
-OUTPUTDIR=/volume1/backup/Smarthome/openWB_Wallbox` - hier muss der individuelle Speicherpfad zum Sicherungsverzeichnis angegeben werden<br>
+`OUTPUTDIR=/volume1/backup/Smarthome/openWB_Wallbox` - hier muss der individuelle Speicherpfad zum Sicherungsverzeichnis angegeben werden<br>
 
 Dieses Script erstellt eine Sicherungsdatei und legt diese auf dem hinterlegten Speicherpfad ab. Außerdem wird geprüft wie viele Sicherungsdateien im Speicherpfad bereits gespeichert sind. Wenn mehr als 10 Sicherungsdateien vorhanden sind, werden die ältesten Sicherungsdateien gelöscht bis nur noch 10 Sicherungsdateien vorhanden sind.
 
 ### Hinweis:
-Solange weniger als 10 Sicherungsdateien im Speicherpfad existieren, erzeugt das Script einen Fehler. Einfach abwarten bis mindestens 10 Sicherungsdateien im Speicherpfad existieren.<br>
+Solange weniger als 10 Sicherungsdateien im Speicherpfad existieren, erzeugt das Script einen Fehler. Einfach abwarten bis mindestens 10 Sicherungsdateien im Speicherpfad existieren. :-)<br>
 Dieses Script kann auch auf anderen Linux-Betriebssystemen verwendet werden, hierzu sind ggf. kleine umgebungsspezifische Anpassungen notwendig.<br>
 
 ## Automatische Sicherung mit einem Windows-Betriebssystem
