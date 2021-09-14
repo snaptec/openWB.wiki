@@ -9,7 +9,7 @@ Diese Sicherungsdatei kann lokal auf dem aufrufenden System gespeichert werden.
 Diese Sicherungsfunktionalität kann auch von einem externen System aufgerufen werden.<br>
 Dies geschieht per http-Aufruf dieses Links (zB in einem Browser):<br>
 `http://<IP-Adresse der openWB>/openWB/web/settings/backup.php` bzw. `http://<Hostname der openWB>/openWB/web/settings/backup.php`<br>
-Zum Beispiel: `http://192.168.10.123/openWB/web/settings/backup.php`<br>
+Zum Beispiel: `http://192.168.10.123/openWB/web/settings/backup.php` bzw. `http://openwb.fritz.box/openWB/web/settings/backup.php`<br>
 
 ## Automatische Sicherung mit Hilfe eines Synology NAS
 Wenn man ein Synology NAS im gleichen Netzwerk verwendet, kann die Sicherung einer openWB auch automatisiert werden.<br>
