@@ -40,7 +40,7 @@ Folgende Parameter müssen individuell angepasst werden:<br>
 `WALLBOXBASEURL=http://192.168.10.123`: Hier muss die individuelle IP-Adresse der openWB eingetragen werden<br>
 `OUTPUTDIR=/volume1/backup/Smarthome/openWB_Wallbox`: Hier muss der individuelle Speicherpfad zum Sicherungsverzeichnis auf dem NAS angegeben werden. Der Speicherpfad sollte keine Leerzeichen enthalten.<br><br>
 Wenn Leerzeichen im Speicherpfad enthalten sind, kann der Speicherpfad anders angegeben werden. Hierbei müssen die Leerzeichen mit einem vorangestellten Backslash-Zeichen **\** "entwertet" werden.<br>
-Ein Pfad `/volume1/backup/open WB` wird dann zu `~/volume1/backup/open\ WB/`<br>
+Ein Pfad `/volume1/backup/open WB/` wird dann zu `/volume1/backup/open\ WB/`<br>
 
 Dieses Script erstellt eine Sicherungsdatei und legt diese auf dem hinterlegten Speicherpfad ab. Außerdem wird geprüft wie viele Sicherungsdateien im Speicherpfad bereits gespeichert sind. Wenn mehr als 10 Sicherungsdateien vorhanden sind, werden die ältesten Sicherungsdateien gelöscht bis nur noch 10 Sicherungsdateien vorhanden sind.
 
