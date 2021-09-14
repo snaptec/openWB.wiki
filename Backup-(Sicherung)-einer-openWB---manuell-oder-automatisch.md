@@ -55,7 +55,8 @@ Wenn man auf einem Windows-Betriebssystem eine automatische Sicherung einrichten
 Ein PowerShell-Script kann zB über die Aufgabenplanung auf einem Windows-Betriebssystem automatisch gestartet werden.<br>
 Im Reiter Bedingungen noch den Haken bei 'Beenden, wenn Computer in Akkubetrieb wechselt' entfernen und dafür in 'Einstellungen' den Haken bei 'Aufgabe so schnell wie möglich nach einem verpassten Start ausführen' setzen - dann wird das Script auch durchgeführt wenn zum Zeitpunkt des geplanten Backups der Windows-Rechner nicht läuft.
 
-Hier findet sich ein PowerShell Script welches heruntergeladen und in einem beliebigen Ordner als Get-OpenWBBackup.ps1 gespeichert wird. Beim ersten Aufruf fragt das Script nach der IP Adresse der openWB und erstellt automatisch den geplanten Task im Windows Taskplaner um eine automatische Sicherung alle 30 Tage durchzuführen: https://openwb.de/forum/viewtopic.php?p=35525#p35525<br>
+Hier findet sich ein PowerShell Script welches heruntergeladen und in einem beliebigen Ordner als Get-OpenWBBackup.ps1 gespeichert wird: https://openwb.de/forum/viewtopic.php?p=35525#p35525<br>
+Beim ersten Aufruf fragt das Script nach der IP Adresse der openWB und erstellt automatisch den geplanten Task im Windows Taskplaner um eine automatische Sicherung alle 30 Tage durchzuführen. Der Rechner muss hierzu nicht laufen, ein verpasstes Backup wird nachgeholt sobald der Rechner wieder eingeschaltet wurde
 
 Eine sofortige Sicherung startet das Script mit dem Parameter -RunOnce. Weitere Optionen finden sich mit `Get-Help Get-OpenWbBackup`
 
