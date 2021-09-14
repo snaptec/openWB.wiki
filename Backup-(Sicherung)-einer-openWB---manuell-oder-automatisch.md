@@ -20,7 +20,7 @@ Hier hinterlegt man ein benutzerdefiniertes Script:
 `#!/bin/bash`<br>
 `WALLBOXBASEURL=http://192.168.10.123`<br>
 `WALLBOXFILE='/openWB/web/backup/backup.tar.gz'`<br>
-`OUTPUTDIR=/volume1/backup/openWB_Wallbox`<br>
+`OUTPUTDIR=/volume1/backup/openWB_Wallbox/`<br>
 `OUTPUTFILE=${OUTPUTDIR}openWB_backup_$(date +%Y-%m-%d_%H-%M-%S).tar.gz`<br>
 
 `echo "Starte openWB Backup"`<br>
