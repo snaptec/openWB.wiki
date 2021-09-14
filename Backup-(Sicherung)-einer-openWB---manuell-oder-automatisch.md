@@ -19,25 +19,31 @@ Hier hinterlegt man ein benutzerdefiniertes Script:
 
 `#!/bin/bash`<br>
 `WALLBOXBASEURL=http://192.168.10.123`<br>
+`WALLBOXFILE='/openWB/web/backup/backup.tar.gz'`<br>
 `OUTPUTDIR=/volume1/backup/Smarthome/openWB_Wallbox`<br>
-<br>
-`curl -sS -o /dev/null $WALLBOXBASEURL/openWB/web/settings/backup.php`<br>
+`OUTPUTFILE=${OUTPUTDIR}openWB_backup_$(date +%Y-%m-%d_%H-%M-%S).tar.gz`<br>
+
+`echo "Starte openWB Backup"`<br>
+`#curl -sS -o /dev/null ${WALLBOXBASEURL}/openWB/web/settings/backup.php`<br>
 `if [ $? -eq 0 ]`<br>
 `then`<br>
-  `curl -sS -o $OUTPUTDIR/openWB_backup_$(date +%Y-%m-%d_%H-%M-%S).tar.gz $WALLBOXBASEURL/openWB/web/backup/backup.tar.gz`<br>
-`ls "$OUTPUTDIR"/openWB_backup_* | head -n -10 | xargs -d '\n' rm`<br>
+  `echo "Download openWB Backupdatei ${OUTPUTFILE}"`<br>
+  `curl -sS -o "${OUTPUTFILE}" ${WALLBOXBASEURL}${WALLBOXFILE}`<br>
+  `echo "Bereinigung alte openWB Backupdateien"`<br>
+`#ls "${OUTPUTDIR}"/openWB_backup_* | head -n -10 | xargs -d '\n' rm`<br>
 `else`<br>
-  `echo "Failed to create backup"`<br>
+  `echo "Fehler beim Erzeugen des openWB Backups"`<br>
 `fi`<br>
+`echo "openWB Backup beendet"`<br>
 
 Folgende Parameter müssen individuell angepasst werden:<br>
-`WALLBOXBASEURL=http://192.168.10.123` - hier muss die individuelle IP-Adresse der openWB eingetragen werden<br>
-`OUTPUTDIR=/volume1/backup/Smarthome/openWB_Wallbox` - hier muss der individuelle Speicherpfad zum Sicherungsverzeichnis angegeben werden<br>
+`WALLBOXBASEURL=http://192.168.10.123`: Hier muss die individuelle IP-Adresse der openWB eingetragen werden<br>
+`OUTPUTDIR=/volume1/backup/Smarthome/openWB_Wallbox`: Hier muss der individuelle Speicherpfad zum Sicherungsverzeichnis auf dem NAS angegeben werden. Der Speicherpfad sollte keine Leerzeichen enthalten.<br>
 
 Dieses Script erstellt eine Sicherungsdatei und legt diese auf dem hinterlegten Speicherpfad ab. Außerdem wird geprüft wie viele Sicherungsdateien im Speicherpfad bereits gespeichert sind. Wenn mehr als 10 Sicherungsdateien vorhanden sind, werden die ältesten Sicherungsdateien gelöscht bis nur noch 10 Sicherungsdateien vorhanden sind.
 
 ### Hinweise:<br>
-1. Solange weniger als 10 Sicherungsdateien im Speicherpfad existieren, erzeugt das Script einen Fehler.<br>Einfach abwarten bis mindestens 10 Sicherungsdateien im Speicherpfad existieren. :-)<br>
+1. Solange weniger als 10 Sicherungsdateien im Speicherpfad existieren, erzeugt das Script einen Fehler "`rm: missing operand`".<br>Einfach abwarten bis mindestens 10 Sicherungsdateien im Speicherpfad existieren. :-)<br>
 2. Außerdem muss der hinterlegte Benutzer in der geplanten Aufgabe auch Schreibberechtigungen für den Speicherpfad besitzen.<br>
 3. Für die Fehleranalyse ist es hilfreich im Aufgabenplaner die Skriptausgabe zu aktivieren (s. oben verlinkte Synology-Dokumentation).<br>
 4. Dieses Script kann auch auf anderen Linux-Betriebssystemen verwendet werden, hierzu sind ggf. umgebungsspezifische Anpassungen notwendig.<br>
