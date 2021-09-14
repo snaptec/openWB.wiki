@@ -8,7 +8,7 @@ Diese Sicherungsdatei kann lokal auf dem aufrufenden System gespeichert werden.
 ## Starten einer Sicherung von einem externen System
 Diese Sicherungsfunktionalität kann auch von einem externen System aufgerufen werden.<br>
 Dies geschieht per http-Aufruf dieses Links (zB in einem Browser):<br>
-`http://<IP-Adresse der openWB>/openWB/web/settings/backup.php`<br>
+`http://<IP-Adresse der openWB>/openWB/web/settings/backup.php` bzw. `http://<Hostname der openWB>/openWB/web/settings/backup.php`<br>
 Zum Beispiel: `http://192.168.10.123/openWB/web/settings/backup.php`<br>
 
 ## Automatische Sicherung mit Hilfe eines Synology NAS
@@ -37,9 +37,9 @@ Hier hinterlegt man ein benutzerdefiniertes Script:
 `echo "openWB Backup beendet"`<br>
 
 Folgende Parameter müssen individuell angepasst werden:<br>
-`WALLBOXBASEURL=http://192.168.10.123`: Hier muss die individuelle IP-Adresse der openWB eingetragen werden<br>
-`OUTPUTDIR=/volume1/backup/Smarthome/openWB_Wallbox`: Hier muss der individuelle Speicherpfad zum Sicherungsverzeichnis auf dem NAS angegeben werden. Der Speicherpfad sollte keine Leerzeichen enthalten.<br><br>
-Wenn Leerzeichen im Speicherpfad enthalten sind, kann der Speicherpfad anders angegeben werden. Hierbei müssen die Leerzeichen mit einem vorangestellten Backslash-Zeichen \ "entwertet" werden.<br>
+`WALLBOXBASEURL=http://192.168.10.123`: Hier muss die individuelle IP-Adresse oder Hostname der openWB eingetragen werden<br>
+`OUTPUTDIR=/volume1/backup/Smarthome/openWB_Wallbox/`: Hier muss der individuelle Speicherpfad zum Sicherungsverzeichnis auf dem NAS angegeben werden. Wichtig ist letzte / am Ende! Der Speicherpfad sollte keine Leerzeichen enthalten.<br><br>
+Wenn Leerzeichen im Speicherpfad enthalten sind, muss der Speicherpfad anders angegeben werden. Hierbei müssen die Leerzeichen mit einem vorangestellten Backslash-Zeichen \ "entwertet" werden.<br>
 Ein Speicherpfad `/volume1/backup/open WB/` wird dann zu `/volume1/backup/open\ WB/`<br>
 
 Dieses Script erstellt eine Sicherungsdatei und legt diese auf dem hinterlegten Speicherpfad ab. Außerdem wird geprüft wie viele Sicherungsdateien im Speicherpfad bereits gespeichert sind. Wenn mehr als 10 Sicherungsdateien vorhanden sind, werden die ältesten Sicherungsdateien gelöscht bis nur noch 10 Sicherungsdateien vorhanden sind.
