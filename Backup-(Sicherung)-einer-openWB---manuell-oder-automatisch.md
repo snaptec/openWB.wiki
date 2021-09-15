@@ -17,20 +17,20 @@ Dies geschieht mit Hilfe einer "geplanten Aufgabe" im "Aufgabenplaner": [Dokumen
 
 Hier hinterlegt man ein benutzerdefiniertes Script:
 
-`#!/bin/bash`<br>
+`!/bin/bash`<br>
 `WALLBOXBASEURL=http://192.168.10.123`<br>
 `WALLBOXFILE='/openWB/web/backup/backup.tar.gz'`<br>
 `OUTPUTDIR=/volume1/backup/openWB_Wallbox/`<br>
 `OUTPUTFILE=${OUTPUTDIR}openWB_backup_$(date +%Y-%m-%d_%H-%M-%S).tar.gz`<br>
 
 `echo "Starte openWB Backup"`<br>
-`#curl -sS -o /dev/null ${WALLBOXBASEURL}/openWB/web/settings/backup.php`<br>
+`curl -sS -o /dev/null ${WALLBOXBASEURL}/openWB/web/settings/backup.php`<br>
 `if [ $? -eq 0 ]`<br>
 `then`<br>
   `echo "Download openWB Backupdatei ${OUTPUTFILE}"`<br>
   `curl -sS -o "${OUTPUTFILE}" ${WALLBOXBASEURL}${WALLBOXFILE}`<br>
   `echo "Bereinigung alte openWB Backupdateien"`<br>
-`#ls "${OUTPUTDIR}"/openWB_backup_* | head -n -10 | xargs -d '\n' rm`<br>
+`ls "${OUTPUTDIR}"/openWB_backup_* | head -n -10 | xargs -d '\n' rm`<br>
 `else`<br>
   `echo "Fehler beim Erzeugen des openWB Backups"`<br>
 `fi`<br>
