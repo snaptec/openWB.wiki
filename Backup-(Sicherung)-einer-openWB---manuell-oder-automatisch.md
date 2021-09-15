@@ -17,7 +17,7 @@ Dies geschieht mit Hilfe einer "geplanten Aufgabe" im "Aufgabenplaner": [Dokumen
 
 Hier hinterlegt man ein benutzerdefiniertes Script:
 
-`!/bin/bash`<br>
+`#!/bin/bash`<br>
 `WALLBOXBASEURL=http://192.168.10.123`<br>
 `WALLBOXFILE='/openWB/web/backup/backup.tar.gz'`<br>
 `OUTPUTDIR=/volume1/backup/openWB_Wallbox/`<br>
