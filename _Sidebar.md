@@ -27,7 +27,7 @@
   <li><b>Einstellungen</b></li>
   <ul>
     <li><a href=https://github.com/snaptec/openWB/wiki/Einstellung:-Geschwindigkeit-Regelintervall>Geschwindigkeit-Regelintervall</a></li>
-    <li><a href=https://github.com/snaptec/openWB/wiki/Einstellung:-1p3-Umschaltung-und-CP-Unterbrechung></a></li>
+    <li><a href=https://github.com/snaptec/openWB/wiki/Einstellung:-1p3-Umschaltung-und-CP-Unterbrechung>1p3-Umschaltung und CP-Unterbrechung</a></li>
   </ul>
   <li><a href=https://github.com/snaptec/openWB/wiki/Smarthome>Smarthome</a></li>
   <ul>
