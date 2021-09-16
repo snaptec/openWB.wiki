@@ -9,9 +9,9 @@ Um die Batterie zu schonen und den Ruheenergieverbrauch zu senken, "schlafen" El
 
 ## Wie geht das technisch?
 Der "Control Pilot" oder abgekürzt CP ist einer der beiden Steuerungspins in einem Typ2-Stecker. Über ihn wird der vom Auto angeforderte und von der Wallbox angebotene Ladestrom verhandelt.
-Ist die CP-Unterbrechung für den Ladepunkt aktiviert wird nach erteilter Ladefreigabe 30-40s (?) gewartet ob eine Ladung begonnen wird. Ist das nicht der Fall wird CP für die eingestellte Zeit auf Masse gelegt. Dies weckt dann die allermeisten Autos aus dem Schlaf aus und sorgt für den Ladestart. 
+Ist die CP-Unterbrechung für den Ladepunkt aktiviert wird nach erteilter Ladefreigabe 50s gewartet ob eine Ladung begonnen wird. Ist das nicht der Fall wird CP für die eingestellte Zeit auf Masse gelegt. Dies simuliert das Abstecken des Ladekabels und weckt dann die allermeisten Autos aus dem Schlaf aus und sorgt für den Ladestart. 
 
 ## Was bedeutet Ladung nach "Ladung nach CP-Unterbrechung aktiv halten"?
-Diese Funktion braucht man nur dann, wenn ein Auto sich nach dem Ladestart Zeit lässt, um mit der eigentlichen Ladung zu starten. Bei den PSA Modellen (Peugeot, Opel & Co) ist das leider so - hier vergehen nach der CP-Unterbrechung nochmal 30-40s bis dann die Ladung wirklich startet. Diese Option verhindert, dass in dieser Zeit die Ladung wieder unterbrochen wird, weil z.b. der notwendige Überschuss mittlerweile nicht mehr vorhanden ist. Das ist eigentlich nur bei PSA Modellen notwendig.
+Diese Funktion braucht man nur dann, wenn ein Auto sich nach dem Ladestart Zeit lässt, um mit der eigentlichen Ladung zu starten. Bei den PSA Modellen (Peugeot, Opel & Co) ist das leider so - hier vergehen nach der CP-Unterbrechung nochmal 30-40s bis dann die Ladung wirklich startet. Diese Option verhindert, dass in dieser Zeit die Ladung wieder unterbrochen wird, weil z.b. der notwendige Überschuss mittlerweile nicht mehr vorhanden ist. Das ist eigentlich nur bei PSA Modellen notwendig. 
 
 
