@@ -17,30 +17,56 @@ Dies geschieht mit Hilfe einer "geplanten Aufgabe" im "Aufgabenplaner": [Dokumen
 
 Hier hinterlegt man ein benutzerdefiniertes Script:
 
-`#!/bin/bash`<br>
-`WALLBOXBASEURL=http://192.168.10.123`<br>
-`WALLBOXFILE='/openWB/web/backup/backup.tar.gz'`<br>
-`OUTPUTDIR=/volume1/backup/openWB_Wallbox/`<br>
-`OUTPUTFILE=${OUTPUTDIR}openWB_backup_$(date +%Y-%m-%d_%H-%M-%S).tar.gz`<br>
-
-`echo "Starte openWB Backup"`<br>
-`curl -sS -o /dev/null ${WALLBOXBASEURL}/openWB/web/settings/backup.php`<br>
-`if [ $? -eq 0 ]`<br>
-`then`<br>
-  `echo "Download openWB Backupdatei ${OUTPUTFILE}"`<br>
-  `curl -sS -o "${OUTPUTFILE}" ${WALLBOXBASEURL}${WALLBOXFILE}`<br>
-  `echo "Bereinigung alte openWB Backupdateien"`<br>
-`ls "${OUTPUTDIR}"/openWB_backup_* | head -n -10 | xargs -d '\n' rm`<br>
-`else`<br>
-  `echo "Fehler beim Erzeugen des openWB Backups"`<br>
-`fi`<br>
-`echo "openWB Backup beendet"`<br>
-
-Folgende Parameter müssen individuell angepasst werden:<br>
-`WALLBOXBASEURL=http://192.168.10.123`: Hier muss die individuelle IP-Adresse oder Hostname der openWB eingetragen werden<br>
+#!/bin/bash<br>
+WALLBOXBASEURL=http://192.168.10.123<br>
+WALLBOXFILE='/openWB/web/backup/backup.tar.gz'<br>
+OUTPUTDIR=/volume1/backup/openWB_Wallbox/<br>
+OUTPUTFILE=${OUTPUTDIR}openWB_backup_$(date +%Y-%m-%d_%H-%M-%S).tar.gz<br>
+<br>
+USERNAME=''<br>
+PASSWORD=''<br>
+<br>
+logging() {<br>
+        timestamp=`date +"%Y-%m-%d %H:%M:%S"`<br>
+        echo "$timestamp: $1 "<br>
+}<br>
+<br>
+<br>
+logging "========= Starte openWB Backup ==================="<br>
+if [ -z ${USERNAME} ]<br>
+then<br>
+        curl -sS -o /dev/null $WALLBOXBASEURL/openWB/web/settings/backup.php<br>
+        ret=$?<br>
+else<br>
+        if [ -z ${PASSWORD} ]<br>
+        then<br>
+                logging "ERROR: Es wurde ein Benutzer aber kein Passwort angegeben: Kein Backup möglich!"<br>
+                exit<br>
+        fi<br>
+        curl -sS -o /dev/null -u ${USERNAME}:${PASSWORD} $WALLBOXBASEURL/openWB/web/settings/backup.php<br>
+        ret=$?<br>
+fi<br>
+if [ ${ret} -eq 0 ]<br>
+then<br>
+        logging "Download openWB Backupdatei ${OUTPUTFILE}"<br>
+        curl -sS -o "${OUTPUTFILE}" ${WALLBOXBASEURL}${WALLBOXFILE}<br>
+        logging "Bereinigung alte openWB Backupdateien"<br>
+        ls "${OUTPUTDIR}"/openWB_backup_* | head -n -10 | xargs -d '\n' rm<br>
+else<br>
+        logging "Fehler beim Erzeugen des openWB Backups"<br>
+fi<br>
+logging "========= openWB Backup beendet ==================="<br>
+<br>
+<br>
+<br>
+### Folgende Parameter müssen individuell angepasst werden:<br>
+`WALLBOXBASEURL=http://192.168.10.123`: Hier muss die individuelle IP-Adresse oder Hostname der openWB eingetragen werden<br><br>
 `OUTPUTDIR=/volume1/backup/Smarthome/openWB_Wallbox/`: Hier muss der individuelle Speicherpfad zum Sicherungsverzeichnis auf dem NAS angegeben werden. Wichtig ist letzte / am Ende! Der Speicherpfad sollte keine Leerzeichen enthalten.<br><br>
 Wenn Leerzeichen im Speicherpfad enthalten sind, muss der Speicherpfad anders angegeben werden. Hierbei müssen die Leerzeichen mit einem vorangestellten Backslash-Zeichen \ "entwertet" werden.<br>
-Ein Speicherpfad `/volume1/backup/open WB/` wird dann zu `/volume1/backup/open\ WB/`<br>
+Ein Speicherpfad `/volume1/backup/open WB/` wird dann zu `/volume1/backup/open\ WB/`<br><br>
+`USERNAME=''`: Wenn in der openWB ein Zugriff per Benutzer und Passwort eingerichtet wurde, muss hier der entsprechende Benutzer eingetragen werden.<br><br>
+`PASSWORD=''`: Wenn in der openWB ein Zugriff per Benutzer und Passwort eingerichtet wurde, muss hier das entsprechende Passwort eingetragen werden.<br>
+<br>
 
 Dieses Script erstellt eine Sicherungsdatei und legt diese auf dem hinterlegten Speicherpfad ab. Außerdem wird geprüft wie viele Sicherungsdateien im Speicherpfad bereits gespeichert sind. Wenn mehr als 10 Sicherungsdateien vorhanden sind, werden die ältesten Sicherungsdateien gelöscht bis nur noch 10 Sicherungsdateien vorhanden sind.
 
