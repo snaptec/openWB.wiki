@@ -23,6 +23,7 @@ Die Einrichtung in openWB gestaltet sich sehr einfach, wenn die oberen Vorarbeit
 1. Einstellungen -> Smart Home 2.0 aufrufen
 2. Am einfachsten das oberste Gerät von "Aus" auf "An" ändern
 3. Einen Namen vergeben (Vorgaben unter dem Feld beachten, zB keine Umlaute)
+4. Gerätetyp "Kein Gerät"
 <br>_NOCH NICHT UNTERSTÜTZT - 4. Gerätetyp "http" auswählen (dies dient nur besseren Darstellung)_
 <br>_NOCH NICHT UNTERSTÜTZT - 5. Unter Leistungs-URL die dummyurl2 angeben: "127.0.0.1/openWB/modules/smarthome/http/dummyurl2.php"
 => Damit wird das Gerät als eingeschaltet dargestellt. Der Verbrauch wird vom SMA Energy Meter ausgelesen und angezeigt._
