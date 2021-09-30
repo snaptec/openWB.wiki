@@ -21,21 +21,21 @@ Anhängig von der Einstellung "Geschwindigkeit Regelintervall" wartet die openWB
 
 ## Warum benötigt es jetzt die Einstellung?
 
-In den meisten Fällen ist nach den 10 Sekunden bereits Schritt 5 aus dem Beispiel passiert worden. In dem Fall ist alles gut und der Paramter sollte nicht verstellt werden.
+In den meisten Fällen ist nach den 10 Sekunden bereits Schritt 5 aus dem Beispiel passiert worden. In dem Fall ist alles gut und der Parameter sollte nicht verstellt werden.
 
-Es gibt aber Konstellationen und Settings, wo das nicht klappt. Manche Fahrzeuge sind eher träge bis sie reagieren oder wie schnell sie die volle Watt-Zahl abnehmen. Manchmal liegt es auch an der weiteren Hardware. Mancher EVu sendet nur alle paar Sekunden zum Beispiel. Hierdurch kann folgendes passieren:
+Es gibt aber Konstellationen, wo das nicht klappt. Manche Fahrzeuge sind eher träge bis sie reagieren oder wie schnell sie die volle Watt-Zahl abnehmen. Manchmal liegt es auch an der weiteren Hardware. Mancher EVU-Zähler sendet nur alle paar Sekunden zum Beispiel. Hierdurch kann folgendes passieren:
 Ein Beispiel:
-1. EVU meldet 2KW Einspeisung
-2. Einschaltschwelle 1-phasig mit 1,5KW und die Einschaltverzögerung von 60 Sekunden ist erreicht
-3. Die openWB gibt 9A Ladestrom frei (220V * 9A = 1,98KW)
+1. EVU meldet 2 kW Einspeisung
+2. Einschaltschwelle 1-phasig mit 1,5 kW und die Einschaltverzögerung von 60 Sekunden ist erreicht
+3. Die openWB gibt 9 A Ladestrom frei (220 V * 9 A = 1,98 kW)
 4. Das Fahrzeug verarbeitet die Freigabe und beginnt zu laden
-5. Die 10 Sekunden sind bereits abgelaufen. Die openWB sieht im EVU immer noch die 2KW. Also hat sie rechnerisch die bereits freigegebenen 1,98KW + 2KW EVU zur Verfügung. Dadruch kann 3 Phasig 6A ((220V * 6A * 3Phasen = 3,96KW) freigegeben werden.
+5. Die 10 Sekunden sind bereits abgelaufen. Die openWB sieht im EVU immer noch die 2 kW. Also hat sie rechnerisch die bereits freigegebenen 1,98 kW + 2 kW EVU zur Verfügung. Dadurch kann 3 Phasig 6 A ((220 V * 6 A * 3 Phasen = 3,96 kW) freigegeben werden.
 6. Das Fahrzeug verarbeitet die Freigabe und erhöht die Lademenge
-7. Der EVU meldet plötzlich Netzbezug von 1,96KW
-8. openWB regelt wieder runter auf 9A Ladestrom
+7. Der EVU meldet plötzlich Netzbezug von 1,96 kW
+8. openWB regelt wieder runter auf 9 A Ladestrom
 9. ...
 
-Man sieht hier das Problem. Die openWB wird in so einem Setting bei 10 Sekunden wild hin und her regeln und nicht den richtigen Wert treffen.
+Man sieht hier das Problem. Die openWB wird in so einer Konstellation bei 10 Sekunden wild hin und her regeln und nicht den richtigen Wert treffen.
 
 Die 10 Sekunden werden mit der Einstellung "Geschwindigkeit Regelintervall" verändert:
 * Normal - 10 Sekunden (Default-Wert)
@@ -50,8 +50,8 @@ Wenn man aber wie weiter oben beschrieben das ständige Hin- und Herregeln hat, 
 
 Der Parameter wirkt sich auch auf andere Einstellungen aus, die entsprechend angepasst werden müssen. Diese sind:
 * Einstellungen -> Verschiedenes -> Web-Theme Optionen -> Zeitintervall für den Live Graphen der Hauptseite
-* Ladeeinstellungen -> PV & Min+PV -> Allgemeine PV-Laden-Eisntellungen -> Einschaltverzögerung
-* Ladeeinstellungen -> PV & Min+PV -> Allgemeine PV-Laden-Eisntellungen -> Abschaltverzögerung
+* Ladeeinstellungen -> PV & Min+PV -> Allgemeine PV-Laden-Einstellungen -> Einschaltverzögerung
+* Ladeeinstellungen -> PV & Min+PV -> Allgemeine PV-Laden-Einstellungen -> Abschaltverzögerung
 
 Dies sind Zeitwerte, die sich im Verhältnis des Regelintervalls anders als angezeigt verhalten:
 * Bei Langsam benötigen sie doppelt so lange wie angezeigt um zu greifen
