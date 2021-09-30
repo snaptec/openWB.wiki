@@ -46,3 +46,14 @@ Die Statistiken sind am ersten Tag der Konfiguration noch nicht aussagefähig da
 Wenn zum Zeitpunkt der Konfiguration der SMA Energy Meter nicht sendet/ausgeschaltet ist, werden logischerweise keine Werte angezeigt. Dann wird auch noch kein Gesamtverbrauch angezeigt.<br>
 Dies kann zB bei einer Wärmepumpe passieren welche zeitweise ausgeschaltet wird.
 Analog hierzu ist der Gesamtverbrauch nach einem Neustart der openWB bei ausgeschaltetem SMA Energy Meter nicht aussagekräftig da bei einem Neustart keine historischen Datendateien mehr vorhanden sind.
+
+### Fehleranalyse
+Es werden immer Logdateien mitgeschrieben. Falls etwas nicht klappt, kann man hier oft den Fehler erkennen bzw. eingrenzen.<br>
+<br>
+Es gibt ein generelles Log für alle Smarthome-Module und ein Log für dieses Modul "SMA Energy Meter als Smarthome Modul zur Energiemessung - smaem".<br>
+Der Aufruf erfolgt einfach im Browser mit Angabe der IP-Adresse oder des Namens der openWB.<br>
+<br>
+Beispiel: Die openWB hat die IP-Adresse 192.168.178.123 und den Host-Namen "openwb".<br>
+<br>
+smarthome.log: http://192.168.178.123/openWB/ramdisk/smarthome.log oder http://openwb/openWB/ramdisk/smarthome.log<br>
+smaem.log": http://192.168.178.123/openWB/ramdisk/smaem.log oder http://openwb/openWB/ramdisk/smaem.log
