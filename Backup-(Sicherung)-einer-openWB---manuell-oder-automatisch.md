@@ -17,48 +17,44 @@ Dies geschieht mit Hilfe einer "geplanten Aufgabe" im "Aufgabenplaner": [Dokumen
 
 Hier hinterlegt man ein benutzerdefiniertes Script:
 
-#!/bin/bash<br>
-WALLBOXBASEURL=http://192.168.10.123<br>
-WALLBOXFILE='/openWB/web/backup/backup.tar.gz'<br>
-OUTPUTDIR=/volume1/backup/openWB_Wallbox/<br>
-OUTPUTFILE=${OUTPUTDIR}openWB_backup_$(date +%Y-%m-%d_%H-%M-%S).tar.gz<br>
-<br>
-USERNAME=''<br>
-PASSWORD=''<br>
-<br>
-logging() {<br>
-        timestamp=`date +"%Y-%m-%d %H:%M:%S"`<br>
-        echo "$timestamp: $1 "<br>
-}<br>
-<br>
-<br>
-logging "========= Starte openWB Backup ==================="<br>
-if [ -z ${USERNAME} ]<br>
-then<br>
-        curl -sS -o /dev/null $WALLBOXBASEURL/openWB/web/settings/backup.php<br>
-        ret=$?<br>
-else<br>
-        if [ -z ${PASSWORD} ]<br>
-        then<br>
-                logging "ERROR: Es wurde ein Benutzer aber kein Passwort angegeben: Kein Backup möglich!"<br>
-                exit<br>
-        fi<br>
-        curl -sS -o /dev/null -u ${USERNAME}:${PASSWORD} $WALLBOXBASEURL/openWB/web/settings/backup.php<br>
-        ret=$?<br>
-fi<br>
-if [ ${ret} -eq 0 ]<br>
-then<br>
-        logging "Download openWB Backupdatei ${OUTPUTFILE}"<br>
-        curl -sS -o "${OUTPUTFILE}" ${WALLBOXBASEURL}${WALLBOXFILE}<br>
-        logging "Bereinigung alte openWB Backupdateien"<br>
-        ls "${OUTPUTDIR}"/openWB_backup_* | head -n -10 | xargs -d '\n' rm<br>
-else<br>
-        logging "Fehler beim Erzeugen des openWB Backups"<br>
-fi<br>
-logging "========= openWB Backup beendet ==================="<br>
-<br>
-<br>
-<br>
+```bash
+#!/bin/bash
+WALLBOXBASEURL=http://192.168.10.123
+WALLBOXFILE='/openWB/web/backup/backup.tar.gz'
+OUTPUTDIR=/volume1/backup/openWB_Wallbox/
+OUTPUTFILE="${OUTPUTDIR}openWB_backup_$(date +%Y-%m-%d_%H-%M-%S).tar.gz"
+
+USERNAME=''
+PASSWORD=''
+
+logging() {
+  timestamp=date +"%Y-%m-%d %H:%M:%S"
+  echo "$timestamp: $1"
+}
+
+logging "========= Starte openWB Backup ==================="
+if [ -z "$USERNAME" ]; then
+  curl -sS -o /dev/null "$WALLBOXBASEURL/openWB/web/settings/backup.php"
+  ret=$?
+else
+  if [ -z "$PASSWORD" ]; then
+    logging "ERROR: Es wurde ein Benutzer aber kein Passwort angegeben: Kein Backup möglich!"
+    exit
+  fi
+  curl -sS -o /dev/null -u "${USERNAME}:${PASSWORD}" "$WALLBOXBASEURL/openWB/web/settings/backup.php"
+  ret=$?
+fi
+if [ ${ret} -eq 0 ]; then
+  logging "Download openWB Backupdatei ${OUTPUTFILE}"
+  curl -sS -o "${OUTPUTFILE}" "${WALLBOXBASEURL}${WALLBOXFILE}"
+  logging "Bereinigung alte openWB Backupdateien"
+  ls "${OUTPUTDIR}"/openWB_backup_* | head -n -10 | xargs -d '\n' rm
+else
+  logging "Fehler beim Erzeugen des openWB Backups"
+fi
+logging "========= openWB Backup beendet ==================="
+```
+
 ### Folgende Parameter müssen individuell angepasst werden:<br>
 `WALLBOXBASEURL=http://192.168.10.123`: Hier muss die individuelle IP-Adresse oder Hostname der openWB eingetragen werden<br><br>
 `OUTPUTDIR=/volume1/backup/Smarthome/openWB_Wallbox/`: Hier muss der individuelle Speicherpfad zum Sicherungsverzeichnis auf dem NAS angegeben werden. Wichtig ist letzte / am Ende! Der Speicherpfad sollte keine Leerzeichen enthalten.<br><br>
