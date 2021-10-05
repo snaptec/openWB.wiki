@@ -89,40 +89,40 @@ In unserem Beispiel wird das PowerShell-Script mit dem Namen "Get-OpenWBBackup.p
 Ausgeführt wird "powershell.exe" mit diesen Parametern: 
 "-ExecutionPolicy Bypass <Lokaler Speicherort des PowerShell-Scripts>\Get-OpenWBBackup.ps1"
 
-`# Environmental parameters`<br>
-`$OpenWBIP = '192.168.178.51'`<br>
-`$LocalBackupFolder = "$Env:UserProfile" + '\Documents\'`<br>
-<br>
-`# Generate backup file name, change optional`<br>
-`$LocalBackupFileName = ("OpenWB-backup-" + (get-date -format u) + ".tar.gz").Replace(":","-")`<br>
-`$LocalBackupPath = $LocalBackupFolder + $LocalBackupFileName`<br>
-<br>
-`# Path definitions, no need to change them unless openWB changes location of those files`<br>
-`$OpenWBBackupPath = '/openWB/web/tools/backup.php'`<br>
-`$URIToCall = "http://" + $OpenWBIP + $OpenWBBackupPath`<br>
-<br>
-`$Result = Invoke-WebRequest -uri $URIToCall #create backup`<br>
-<br>
-`if ($Result.StatusCode -eq '200') # New backup created?`<br>
-`{`<br>
-    `try {`<br>
-        `#$OpenWBBackupDownloadPath = '/openWB/web/backup/backup.tar.gz'` <br>
-`# We could also use $Result.Links.href to dynamically fetch location if we wanted to. Does require extra handling if more than one link is provided`<br>
-        `if ($Result.Links.Count -gt 1)`<br>
-        `{throw "More than one link found in response, cannot proceed."}`<br>
-        `$OpenWBBackupDownloadPath = $Result.Links.href`<br>
-        `$BackupURI = "http://" + $OpenWBIP + $OpenWBBackupDownloadPath`<br>
-        `Invoke-WebRequest -Uri $BackupURI -OutFile $LocalBackupPath # Download backup and store locally`<br>
-        `Write-Host "Created backup at $LocalBackupPath" # we're done here`<br>
-    `}  `<br>
-    `catch `<br>
-    `{`<br>
-        `Write-Host "Backup created but couldn't be downloaded." `<br>
-    `}`<br>
-`}`<br>
-`else `<br>
-`{`<br>
-    `Write-Host 'Unexpected return code when asking for backup:' ($Result.StatusCode) ($Result.StatusDescription)   `<br>
-`}`<br>
-<br>
+```# Environmental parameters
+$OpenWBIP = '192.168.178.51'
+$LocalBackupFolder = "$Env:UserProfile" + '\Documents\'
+
+# Generate backup file name, change optional
+$LocalBackupFileName = ("OpenWB-backup-" + (get-date -format u) + ".tar.gz").Replace(":","-")`<br>
+$LocalBackupPath = $LocalBackupFolder + $LocalBackupFileName`<br>
+
+# Path definitions, no need to change them unless openWB changes location of those files`<br>
+$OpenWBBackupPath = '/openWB/web/tools/backup.php'`<br>
+$URIToCall = "http://" + $OpenWBIP + $OpenWBBackupPath`<br>
+
+$Result = Invoke-WebRequest -uri $URIToCall #create backup`<br>
+
+if ($Result.StatusCode -eq '200') # New backup created?`<br>
+{
+    try {
+        #$OpenWBBackupDownloadPath = '/openWB/web/backup/backup.tar.gz'
+# We could also use $Result.Links.href to dynamically fetch location if we wanted to. Does require extra handling if more than one link is provided
+        if ($Result.Links.Count -gt 1)
+        {throw "More than one link found in response, cannot proceed."}
+        $OpenWBBackupDownloadPath = $Result.Links.href
+        $BackupURI = "http://" + $OpenWBIP + $OpenWBBackupDownloadPath
+        Invoke-WebRequest -Uri $BackupURI -OutFile $LocalBackupPath # Download backup and store locally
+        Write-Host "Created backup at $LocalBackupPath" # we're done here
+    }  
+    catch 
+    {
+        Write-Host "Backup created but couldn't be downloaded." 
+    }
+}
+else 
+{
+    Write-Host 'Unexpected return code when asking for backup:' ($Result.StatusCode) ($Result.StatusDescription)   
+}
+```
 ***
