@@ -1,7 +1,7 @@
-Liegt die von einem Gerät benötigte Leistung unter der Einschaltschwelle des Autoladens, bekommt implizit der smarthome-Verbraucher Priorität, da dieser zuerst eingeschaltet wird und somit den Überschuss verbraucht. Simples Ausschalten von Verbrauchern bei erkannte Autoladung eine zu einfache Lösung, da insbesondere bei großen PV-Anlagen noch verbleibende Überschuss eingespeist wird, anstatt damit die smarthome-Verbraucher zu betreiben.
+Liegt die von einem Gerät benötigte Leistung unter der Einschaltschwelle des Autoladens, bekommt implizit der Smarthome-Verbraucher Priorität, da dieser zuerst eingeschaltet wird und somit den Überschuss verbraucht. Simples Ausschalten von Verbrauchern bei erkannter möglicher Autoladung ist eine zu einfache Lösung, da insbesondere bei großen PV-Anlagen der noch verbleibende Überschuss dann eingespeist wird, anstatt damit die Smarthome-Verbraucher zu betreiben.
 
 # Zweck:
-Der Verbraucher wird abgeschaltet, wenn seine aufgenommene Leistung besser der Ladung eines EVs zu Gute kommen würde.    
+Der Verbraucher wird abgeschaltet, wenn seine aufgenommene Leistung besser der Ladung eines EVs zu Gute kommen würde. Wenn das Auto nicht allen Strom laden kann, wird er wieder eingeschaltet.   
 
 # Die notwendigen Parameter:
 * Bei Autoladen reduzieren Ja / Nein
