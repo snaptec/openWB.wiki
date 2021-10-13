@@ -24,4 +24,4 @@ Ein Heizlüfter soll PV-Überschuss verbrauchen, wenn die Leistung nicht für EV
 * Ausschaltverzögerung: 0 (Keinen Netzbezug erlauben)
 
 ### Verhalten:
-Bei einem Überschuss von 800W wird der Heizlüfter eingeschaltet. Steigt der Überschuss auf 2000W wird der Heizlüfter ausgeschaltet und der gesamte Überschuss wird der Autoladung zur Verfügung gestellt. Steigt der Überschuss noch weiter, so dass auch mit Autoladung wieder ein Überschuss von 800 erreicht wird, wird der Heizlüfter wieder eingeschaltet. Fällt hingegen der Überschuss auf 1200W, stoppt das Autoladen nach 6 Minuten und der Heizlüfter wird wieder eingeschaltet. 
+Bei einem Überschuss von 800W wird der Heizlüfter eingeschaltet. Steigt der Überschuss auf 1500W wird der Heizlüfter ausgeschaltet und der gesamte Überschuss wird der Autoladung zur Verfügung gestellt. Steigt der Überschuss noch weiter, so dass auch mit Autoladung wieder ein Überschuss von 800 erreicht wird, wird der Heizlüfter wieder eingeschaltet. Fällt hingegen der Überschuss auf unter 1500W, stoppt das Autoladen nach 6 Minuten und der Heizlüfter wird wieder eingeschaltet, so denn noch ein Überschuss von 800W vorhanden ist. 
