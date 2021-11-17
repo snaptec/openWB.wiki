@@ -14,7 +14,8 @@
 <h3>Software</h3>
 <ul>
   <li><a href=https://github.com/snaptec/openWB/wiki/Übersicht-Lademodi>Übersicht Lademodi</a></li>
-  <li><a href=https://github.com/snaptec/openWB/wiki/Übersicht-Module >Übersicht Module</a></li>
+  <li><a href=https://github.com/snaptec/openWB/wiki/Übersicht-Module>Übersicht Module</a></li>
+  <li><a href=https://github.com/snaptec/openWB/wiki/Lastmanagement-und-Loadsharing>Loadsharing</a></li>
   <li><b>PV-Module</b></li>
   <ul>
     <li><a href=https://github.com/snaptec/openWB/wiki/Shelly-als-PV-Modul>Shelly als PV-Modul</a></li>
