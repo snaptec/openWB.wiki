@@ -1,13 +1,13 @@
 # Problemstellung
 Wenn man sich die in einem Haushalt üblichen Verbraucher von der Leistungsseite anschaut, stellt man schnell fest, dass eine Wallbox zu den Großverbrauchern zählt.
 - Licht: dank LED nur noch ein paar Watt. (Das ging zu Zeiten von Halogenstrahlern schon mal in die 200-400 Watt)
-- Staubsauger: 1000 Watt
-- Wasserkocher: 1000 oder 1500 Watt
-- Wärmepumpe: 2000-4000Watt
-- Saunaofen: bis 90000 Watt
+- Staubsauger: 700 - 1000 Watt
+- Wasserkocher: 1000 - 1500 Watt
+- Wärmepumpe: 2000 - 4000Watt
+- Saunaofen: bis 9000 Watt
 - Elektroherd: Üblicherweise sind die dreiphasig angeschlossen: Eine Phase für den Backofen, eine für die beiden mittleren Kochfelder und die letzte dann für das ganz kleine und das ganz große Kochfeld. Insgesamt 11kW
 
-Eine Wallbox mit 11kW Ladeleistung ist also in der Region eines voll angedrehten Elektroherds, eine mit 22kW stellt in einem normalen Haushalt die absolute Spitzenlast. Und das im Gegensatz zum Elektroherd über Stunden und nicht nur eine halbe Stunde während des Kochens. Der Hausanschluss ist üblicherweise so dimensioniert, dass er alles mit einer 11kW-Wallbox verkraftet: Bis zu 30kW sind bei einzeln stehenden Häusern üblich, es können je nach örtlichen Gegebenheiten (Trafostation im Neubaugebiet) auch mal weniger sein. Bei Mehrfamilienhäusern ist es üblicherweise so, dass für die der ersten Wohnung folgenden, absteigend weniger Leistung bereit gestellt wird (1: 13,05kW, 2: 8,55kW, 3: 6,30kW, 4: 3,61kW, ...) Ein Dreifamilienhaus bekommt also nicht etwa 3x30kW sondern nur 13,05 + 8,55 + 6,30 kW = 27,90 kW. Also hat dieses Dreifamilienhaus den selben Hausanschluss wie ein Einfamilienhaus. Und wenn man in diesen Zahlen nun eine Wallbox oder gar zweien davon gegenüberstellt, wird schnell klar, warum der Stromversorger (genauer der Verteilnetzbetreiber) nicht gänzlich unbegründet Vorbehalte äußert.
+Eine Wallbox mit 11kW Ladeleistung ist also in der Region eines voll angedrehten Elektroherds, eine mit 22kW stellt in einem normalen Haushalt die absolute Spitzenlast. Und das im Gegensatz zum Elektroherd über Stunden und nicht nur eine halbe Stunde während des Kochens. Der Hausanschluss ist üblicherweise so dimensioniert, dass er alles mit einer 11kW-Wallbox verkraftet: Bis zu 30kW sind bei einzeln stehenden Häusern üblich, es können je nach örtlichen Gegebenheiten (etwas klein dimensionierte Trafostation im Neubaugebiet) auch mal weniger sein. Bei Mehrfamilienhäusern ist es üblicherweise so, dass für die der ersten Wohnung folgenden, absteigend weniger Leistung bereit gestellt wird (1: 13,05kW, 2: 8,55kW, 3: 6,30kW, 4: 3,61kW, ...) Ein Dreifamilienhaus bekommt also nicht etwa 3x30kW sondern nur 13,05 + 8,55 + 6,30 kW = 27,90 kW. Also hat dieses Dreifamilienhaus den selben Hausanschluss wie ein Einfamilienhaus. Und wenn man in diesen Zahlen nun eine Wallbox oder gar zweien davon gegenüberstellt, wird schnell klar, warum der Stromversorger (genauer der Verteilnetzbetreiber) nicht gänzlich unbegründet Vorbehalte äußert.
 
 Dem kann man nun auf zwei Wegen begegnen:
 
