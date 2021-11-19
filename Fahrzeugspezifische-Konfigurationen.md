@@ -49,7 +49,7 @@ CP Unterbrechung ist nicht notwendig.
 Wenn PV-Laden und morgendliches Vorwärmen gewünscht ist, stellt man am besten auch eine Nachtladung ein, damit morgens, wenn per Morgenladen der Strom zum Heizen eingeschaltet wird, die Batterie auch voll ist. Denn mit nicht ganz voller Traktionsbatterie startet der Heizvorgang nicht.
 ***
 
-# Tesla (Model 3)
+# Tesla (Model 3/Model Y)
 ## Allgemeine Beschreibung
 Nach anfänglichen Problemen mit dem Aufwecken des Model 3 ist seit 2020 auch keine CP-Unterbrechung mehr notwendig.  
 ## Welches SoC Modul kann verwendet werden?
