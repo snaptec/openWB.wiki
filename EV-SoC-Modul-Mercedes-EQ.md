@@ -52,7 +52,7 @@ or you login to [MercedesMe](https://www.mercedes-benz.de/passengercars/mercedes
     You will get an "App ID", "Client ID" and "Client Secret". You'll have to fill in the Value(s) for rediect URL(s).
 The redirect URL must contain the IP Address (marked as IPopenWB) in the picture. You can also add additional Redirect URLs for example with a hostname (place the hostname of your openWB instead of hostname) as you see in the second line.
 **The Callback URL (callback_lp.php) works for LP1 and LP2.**
-Make sure you use same protocol as used by the openWB (here http://).
+**Make sure you use same protocol as used by the openWB (http://)**.
 Note the Values in "Client ID" and "Client Secret". You will need these and the according Redirect URL in the openWB LP Configuration
     ![](https://user-images.githubusercontent.com/76627235/111034185-af49e500-8414-11eb-969b-972c460e0439.png)
     
