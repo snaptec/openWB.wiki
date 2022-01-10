@@ -19,13 +19,13 @@ Hier hinterlegt man ein benutzerdefiniertes Script:
 
 ```bash
 #!/bin/bash
-WALLBOXBASEURL=http://192.168.10.123
-WALLBOXFILE='/openWB/web/backup/backup.tar.gz'
-OUTPUTDIR=/volume1/backup/openWB_Wallbox
+WALLBOXBASEURL="http://192.168.10.123"
+WALLBOXFILE="/openWB/web/backup/backup.tar.gz"
+OUTPUTDIR="/volume1/backup/openWB_Wallbox"
 OUTPUTFILE="${OUTPUTDIR}/openWB_backup_$(date +%Y-%m-%d_%H-%M-%S).tar.gz"
 
-USERNAME=''
-PASSWORD=''
+USERNAME=""
+PASSWORD=""
 
 logging() {
   timestamp=$(date +"%Y-%m-%d %H:%M:%S")
@@ -56,13 +56,10 @@ logging "========= openWB Backup beendet ==================="
 ```
 
 ### Folgende Parameter müssen individuell angepasst werden:<br>
-`WALLBOXBASEURL=http://192.168.10.123`: Hier muss die individuelle IP-Adresse oder Hostname der openWB eingetragen werden<br><br>
-`OUTPUTDIR=/volume1/backup/Smarthome/openWB_Wallbox`: Hier muss der individuelle Speicherpfad zum Sicherungsverzeichnis auf dem NAS angegeben werden. Wichtig ist letzte / am Ende! Der Speicherpfad sollte keine Leerzeichen enthalten.<br><br>
-Wenn Leerzeichen im Speicherpfad enthalten sind, muss der Speicherpfad anders angegeben werden. Hierbei müssen die Leerzeichen mit einem vorangestellten Backslash-Zeichen \ "entwertet" werden.<br>
-Ein Speicherpfad `/volume1/backup/open WB/` wird dann zu `/volume1/backup/open\ WB/`<br><br>
-`USERNAME=''`: Wenn in der openWB ein Zugriff per Benutzer und Passwort eingerichtet wurde, muss hier der entsprechende Benutzer eingetragen werden.<br><br>
-`PASSWORD=''`: Wenn in der openWB ein Zugriff per Benutzer und Passwort eingerichtet wurde, muss hier das entsprechende Passwort eingetragen werden.<br>
-<br>
+- `WALLBOXBASEURL="http://192.168.10.123"`: Hier muss die individuelle IP-Adresse oder Hostname der openWB eingetragen werden
+- `OUTPUTDIR="/volume1/backup/Smarthome/openWB_Wallbox"`: Hier muss der individuelle Speicherpfad zum Sicherungsverzeichnis auf dem NAS angegeben werden ohne Schrägstrich am Ende.
+- `USERNAME=""`: Wenn in der openWB ein Zugriff per Benutzer und Passwort eingerichtet wurde, muss hier der entsprechende Benutzer eingetragen werden.
+- `PASSWORD=""`: Wenn in der openWB ein Zugriff per Benutzer und Passwort eingerichtet wurde, muss hier das entsprechende Passwort eingetragen werden.
 
 Dieses Script erstellt eine Sicherungsdatei und legt diese auf dem hinterlegten Speicherpfad ab. Außerdem wird geprüft wie viele Sicherungsdateien im Speicherpfad bereits gespeichert sind. Wenn mehr als 10 Sicherungsdateien vorhanden sind, werden die ältesten Sicherungsdateien gelöscht bis nur noch 10 Sicherungsdateien vorhanden sind.
 
