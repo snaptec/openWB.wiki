@@ -134,5 +134,17 @@ Die Submodi werden je nach Wahl gezeigt oder verborgen.
 
 Das Design gefällt mir noch nicht 100%, unser E-Auto ist aber noch nicht da und ich hatte noch keine Zeit was schickeres zu finden. Ich hoffe es funktioniert bei euch - viel Spaß damit. 
 
+## **Alternative VIS - basic-iframe und openWB Display Anzeige**
+
+Neben der oben beschriebenen, sehr individuellen Nutzung der MQTT Datenpunkte, kann man aber auch im VIS ein "basic-iframe" mit der folgenden URL füttern.
+
+http://<IP_Adresse-der-openWB>/openWB/web/display/display.php
+
+Dieses führt dazu, das dass Anzeigedisplay, welches in openWB unter "Einstellungen->Verschiedenes->Display", ausgewählt wurde, angezeigt wird. Alle Elemente in diesem Display sind voll bedienbar.
+
+Hier die Ansicht "Color", welche ab 1.9.254 BETA oder spätere Nightly Versionen verfügbar ist.
+
+![2022-02-24 20_14_34-vis](https://user-images.githubusercontent.com/44617472/155592683-d4878da8-7ab1-40e6-a79a-260c7fbdf434.png)
+
 
 
