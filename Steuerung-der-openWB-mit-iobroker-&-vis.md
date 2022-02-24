@@ -138,7 +138,7 @@ Das Design gefällt mir noch nicht 100%, unser E-Auto ist aber noch nicht da und
 
 Neben der oben beschriebenen, sehr individuellen Nutzung der MQTT Datenpunkte, kann man aber auch im VIS ein "basic-iframe" mit der folgenden URL füttern.
 
-http://<IP_Adresse-der-openWB>/openWB/web/display/display.php
+`http://<IP_Adresse-der-openWB>/openWB/web/display/display.php`
 
 Dieses führt dazu, das dass Anzeigedisplay, welches in openWB unter "Einstellungen->Verschiedenes->Display", ausgewählt wurde, angezeigt wird. Alle Elemente in diesem Display sind voll bedienbar.
 
