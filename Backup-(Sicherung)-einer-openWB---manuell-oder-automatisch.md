@@ -8,8 +8,8 @@ Diese Sicherungsdatei kann lokal auf dem aufrufenden System gespeichert werden.
 ## Starten einer Sicherung von einem externen System
 Diese Sicherungsfunktionalität kann auch von einem externen System aufgerufen werden.<br>
 Dies geschieht per http-Aufruf dieses Links (zB in einem Browser):<br>
-`http://<IP-Adresse der openWB>/openWB/web/tools/backup.php` bzw. `http://<Hostname der openWB>/openWB/web/tools/backup.php`<br>
-Zum Beispiel: `http://192.168.10.123/openWB/web/tools/backup.php` bzw. `http://openwb.fritz.box/openWB/web/tools/backup.php`<br>
+`http://<IP-Adresse der openWB>/openWB/web/settings/backup.php` bzw. `http://<Hostname der openWB>/openWB/web/settings/backup.php`<br>
+Zum Beispiel: `http://192.168.10.123/openWB/web/settings/backup.php` bzw. `http://openwb.fritz.box/openWB/web/settings/backup.php`<br>
 
 ## Automatische Sicherung mit Hilfe eines Synology NAS
 Wenn man ein Synology NAS im gleichen Netzwerk verwendet, kann die Sicherung einer openWB auch automatisiert werden.<br>
@@ -34,14 +34,14 @@ logging() {
 
 logging "========= Starte openWB Backup ==================="
 if [ -z "$USERNAME" ]; then
-  curl -sS -o /dev/null "$WALLBOXBASEURL/openWB/web/tools/backup.php"
+  curl -sS -o /dev/null "$WALLBOXBASEURL/openWB/web/settings/backup.php"
   ret=$?
 else
   if [ -z "$PASSWORD" ]; then
     logging "ERROR: Es wurde ein Benutzer aber kein Passwort angegeben: Kein Backup möglich!"
     exit
   fi
-  curl -sS -o /dev/null -u "${USERNAME}:${PASSWORD}" "$WALLBOXBASEURL/openWB/web/tools/backup.php"
+  curl -sS -o /dev/null -u "${USERNAME}:${PASSWORD}" "$WALLBOXBASEURL/openWB/web/settings/backup.php"
   ret=$?
 fi
 if [ ${ret} -eq 0 ]; then
@@ -95,7 +95,7 @@ $LocalBackupFileName = ("OpenWB-backup-" + (get-date -format u) + ".tar.gz").Rep
 $LocalBackupPath = $LocalBackupFolder + $LocalBackupFileName`<br>
 
 # Path definitions, no need to change them unless openWB changes location of those files`<br>
-$OpenWBBackupPath = '/openWB/web/tools/backup.php'`<br>
+$OpenWBBackupPath = '/openWB/web/settings/backup.php'`<br>
 $URIToCall = "http://" + $OpenWBIP + $OpenWBBackupPath`<br>
 
 $Result = Invoke-WebRequest -uri $URIToCall #create backup`<br>
