@@ -52,7 +52,8 @@
 
 <h3>Sonstiges</h3>
 <ul>
-  <li><a href=https://github.com/snaptec/openWB/wiki/PV-Überschussladen>PV-Überschussladen</a></li>
+  <li><a href=https://github.com/snaptec/openWB/wiki/PV-Überschussladen>PV-Überschussladen</a></li> 
+  <li><a href=https://github.com/snaptec/openWB/wiki/Laden-aus-der-Hausbatterie>Das EV aus der Hausbatterie laden</a></li>
   <li><a href=https://github.com/snaptec/openWB/wiki/Tutorials-und-Beispiele>Tutorials und Beispiele</a></li>
   <li><a href=https://github.com/snaptec/openWB/wiki/openWB-%22App%22>openWB “App”</a></li>
   <li><a href=https://github.com/snaptec/openWB/wiki/Fernzugriff>Fernzugriff</a></li>
