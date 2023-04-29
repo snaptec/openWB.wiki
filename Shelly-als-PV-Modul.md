@@ -12,7 +12,8 @@ Zur Zeit erfolgt noch keine Summenbildung des Tages-, Monats- und Jahreswerts. D
 ### 3. bei `WR Url` `http://dieIPdeinesShelly/status` eintragen
 Ist die Abfrage des Shelly mittels Passwort geschützt, die Notation `http://user:passwort@dieIPdeinesShelly/status` verwenden.
 ### 4. `Json Abfrage für Watt` je nach verwendetem Shelly eintragen
-Bei **Shelly 1PM** und **Shelly Plug S**: `.meters[0].power`<br>
+Bei **Shelly 1PM**, **Shelly Plug S** und **Shelly 2.5** auf dem **1. Kanal**: `.meters[0].power`<br>
+Bei **Shelly 2.5** auf dem **2. Kanal**: `.meters[1].power`<br>
 Bei **Shelly 3EM**: `.emeters[0].power+.emeters[1].power+.emeters[2].power`
 ### 5. bei `Json Abfrage für Wh` nichts eintragen bzw. alles entfernen
 Das ganze Formular sollte je nach verwendetem Shelly jetzt wie folgt aussehen:<br>
