@@ -1,4 +1,3 @@
-# Unbefugte Nutzung verhindern
 Auch wenn es nicht häufig vorkommen sollte, dass ein Fremder stundenlang an einem privaten Ladepunkt sein Auto lädt, bietet die openWB mehrere Möglichkeiten, das zu verhindern.
 
 ## Bedienung per Handy/Tablet/PC
