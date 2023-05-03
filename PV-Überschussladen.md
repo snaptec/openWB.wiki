@@ -16,3 +16,5 @@ Ist zu der PV-Anlage auch noch ein Hausspeicher vorhanden, so gibt es ein paar m
 ## Regelung des Ladestroms 
 Damit der gesamte PV-Überschuss ins Auto geladen wird, muss die openWB diesen kennen. Sie erkennt ihn, indem sie den Hausanschluss überwacht: wird eingespeist, wird der Ladestrom erhöht und bei Bezug wird der Ladestrom verringert. Die Kenntnis der aktuellen PV-Produktion oder auch Entladung der eventuell vorhandenen Hausbatterie wird nicht für die Berechnung des zur Verfügung stehenden Ladestroms verwendet. Mit Hilfe dieser Messwerte wird lediglich der Hausverbrauch bestimmt.
 
+Der so bestimmte Ladestrom wird dem Auto angeboten - wieviel es davon nimmt, ist dem dortigen Batterie Managementsystem vorbehalten. In der openWB ist ein Zähler verbaut, der den vom Auto aufgenommenen Strom misst. Dieser gemessene Wert wird wird als aktuelle Ladeleistung in der openWB angezeigt. Neben der Ladeleistung wird noch die Anzahl genutzter Phasen angezeigt. Auch das entspricht dem Messwert und nicht der Stellung der oben angesprochenen Umschaltung.
+
