@@ -11,4 +11,4 @@ Hat die openWB ein Display, kann dieses über eine PIN vor Bedienung durch Fremd
 Man kann die openWB auch mit Chipkartenleser bestellen oder selbst nachrüsten. Dann kann man mit diesen Chips den Ladevorgang an der openWB starten. Die Chipkartennummer wird im Ladelog vermerkt.
  
 # openWB pro mit Software 2.0
-Die openWB pro kann mit der openWB 2.0 beim Einstecken des Ladekabels das Auto erkennen. Die nachfolgende Logik entspricht dann der Freigabe per RFID. Eine Übersicht der funktionierenden Autos [findet sich hier]: (https://openwb.de/forum/viewtopic.php?t=6604) 
+Die openWB pro kann mit der openWB 2.0 beim Einstecken des Ladekabels das Auto erkennen. Die nachfolgende Logik entspricht dann der Freigabe per RFID. Eine Übersicht der funktionierenden Autos [findet sich hier](https://openwb.de/forum/viewtopic.php?t=6604) 
