@@ -1,3 +1,7 @@
+# This Module is no longer working. Mercedes decided to sundown the API in 2023
+
+
+
 First Beta of a Mercedes EQ SoC Module using the API at https://developer.mercedes-benz.com/products/electric_vehicle_status.
 As every User has to create his own account at developer.mercedes-benz.com (BYOCAR= Bring your own Car), configuration has some traps. Find the step-by-step documentation here.
 ## Requirements:
