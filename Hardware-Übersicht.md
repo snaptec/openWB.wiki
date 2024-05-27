@@ -34,5 +34,5 @@ Welche Drittanbieter-Ladepunkte in openWB integriert sind lässt sich [hier](htt
 Zu beachten ist, dass Drittanbieter-Wallboxen nur an den Ladepunkten 1-3 betrieben werden können. Mit fertigen openWB-Wallboxen dagegen können alle 8 zur Verfügung stehenden Ladepunkte verwendet werden.<br>
 Ebenfalls eingeschränkt mit Drittanbieter-Wallboxen ist das Lastmanagement: Funktionieren tut dieses zwar auch mit Drittanbieter-Wallboxen, eine Bestätigung für den Netzbetreiber stellt OpenWB allerdings nur bei OpenWB-Wallboxen aus. 
 
-Eine Sonderrolle bei den Drittanbieter-Wallboxen nimmt die "[SmartWB](https://www.evse-wifi.de/produkt/smartwb-wallbox-11kw/)" ein. Aufgrund sehr guter Zusammenarbeit der Entwickler beider Systeme wird diese WB an allen Ladepunkten ab v2.x vollständig unterstützt. Auch das Lastmanagment wird hierbei mit abgedeckt.<br>
+Eine Sonderrolle bei den Drittanbieter-Wallboxen nimmt die "[SmartWB](https://shop.evse-wifi.de/produkt/smartwb-wallbox-11kw/)" ein. Aufgrund sehr guter Zusammenarbeit der Entwickler beider Systeme wird diese WB an allen Ladepunkten ab v2.x vollständig unterstützt. Auch das Lastmanagment wird hierbei mit abgedeckt.<br>
 Zur Steuerung wird wie bei allen Drittanbieter-Wallboxen entweder eine OpenWB-Standalone oder mindestens eine OpenWB-Wallbox benötigt.
