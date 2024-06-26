@@ -59,6 +59,6 @@
   <li><a href=https://github.com/snaptec/openWB/wiki/Fernzugriff>Fernzugriff</a></li>
   <li><a href=https://github.com/snaptec/openWB/wiki/Stromklau>Stromklau</a></li>
   <li><a href=https://github.com/snaptec/openWB/wiki/Abkürzungen-bei-openWB>Abkürzungen bei openWB</a></li>
-  <li><a href=https://github.com/snaptec/openWB/wiki/Steuerung-der-openWB-mit-iobroker-&-vis>Steuerung der openWB mit iobroker & vis</a></li>
+  <li><a href=https://github.com/snaptec/openWB/wiki/Steuerung-der-openWB-(v1.9.x)-mit-iobroker-&-vis>Steuerung der openWB mit iobroker & vis</a></li>
   <li><a href=https://github.com/snaptec/openWB/wiki/Backup-(Sicherung)-einer-openWB---manuell-oder-automatisch>Backup (Sicherung) einer openWB</a></li>
 </ul>
